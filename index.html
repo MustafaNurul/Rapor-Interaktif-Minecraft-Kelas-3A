@@ -1,0 +1,2414 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://1drv.ms" crossorigin />
+  <link rel="dns-prefetch" href="https://1drv.ms" />
+</head>
+<body style="margin:0;padding:8px;background:#e0f4ff;">
+<!-- MULAI SALIN DARI BARIS DI BAWAH INI UNTUK BLOGGER (TAMPILAN HTML) -->
+<div id="mc-rapor-3a" data-mc3a-app="1"></div>
+<script type="text/javascript">
+(function () {
+  "use strict";
+  var ROOT_ID = "mc-rapor-3a";
+  var STYLE_ID = "mc3a-injected-style";
+  var FONT_ID = "mc3a-injected-fonts";
+  var PRELOAD_ID = "mc3a-preload-start";
+  var BANNER_PRELOAD_ID = "mc3a-preload-banner";
+  var TOAST_ID = "mc3a-toast-global";
+  var AMP = String.fromCharCode(38);
+  var LT = String.fromCharCode(60);
+  var GT = String.fromCharCode(62);
+  var START_IMG_ORIG = "https://1drv.ms/i/c/3ca058dd2ba62073/IQSLAznEKcfdQaX3oHOIDvdyAdrtOn4sddxnmXCDHm2esNI";
+  var BANNER_IMG_BASE = "https://1drv.ms/i/c/3ca058dd2ba62073/IQTu5bHiKo6MT6KZ60Zf8wCgAVdybLgq0oRe9k2gPBvlSC0";
+  var BANNER_IMG_ORIG = BANNER_IMG_BASE + "?width=2701" + AMP + "height=1912";
+  var START_IMG_W = (function () {
+    try {
+      var vw = window.innerWidth || 800;
+      var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      var target = Math.round(vw * dpr);
+      if (target <= 540) return 540;
+      if (target <= 768) return 720;
+      return 1080;
+    } catch (e) {
+      return 720;
+    }
+  })();
+  var BANNER_IMG_W = START_IMG_W <= 540 ? 520 : START_IMG_W <= 768 ? 720 : 960;
+  var BANNER_IMG_H = Math.round((BANNER_IMG_W * 1912) / 2701);
+  var START_IMG_FAST = START_IMG_ORIG + "?width=" + START_IMG_W;
+  var BANNER_IMG_FAST = BANNER_IMG_BASE + "?width=" + BANNER_IMG_W + AMP + "height=" + BANNER_IMG_H;
+  var EARLY_PRELOAD_IMG = null;
+  var EARLY_PRELOAD_BANNER = null;
+  /* MULAI UNDUH & DEKODE SEMUA GAMBAR SEGERA (0MS) SEBELUM DOM SELESAI */
+  function earlyPreloadImages() {
+    try {
+      var head = document.head || document.getElementsByTagName("head")[0] || document.documentElement;
+      if (head && !document.getElementById(PRELOAD_ID)) {
+        var hosts = ["https://1drv.ms", "https://public.bn.files.1drv.com", "https://api.onedrive.com"];
+        for (var i = 0; i < hosts.length; i++) {
+          var pc = document.createElement("link");
+          pc.rel = "preconnect";
+          pc.href = hosts[i];
+          head.appendChild(pc);
+          var dp = document.createElement("link");
+          dp.rel = "dns-prefetch";
+          dp.href = hosts[i];
+          head.appendChild(dp);
+        }
+        var pl = document.createElement("link");
+        pl.id = PRELOAD_ID;
+        pl.rel = "preload";
+        pl.as = "image";
+        pl.href = START_IMG_FAST;
+        try { pl.setAttribute("fetchpriority", "high"); } catch (e1) {}
+        head.appendChild(pl);
+      }
+      if (head && !document.getElementById(BANNER_PRELOAD_ID)) {
+        var plb = document.createElement("link");
+        plb.id = BANNER_PRELOAD_ID;
+        plb.rel = "preload";
+        plb.as = "image";
+        plb.href = BANNER_IMG_FAST;
+        try { plb.setAttribute("fetchpriority", "high"); } catch (e1b) {}
+        head.appendChild(plb);
+      }
+      if (typeof Image !== "undefined" && !EARLY_PRELOAD_IMG) {
+        EARLY_PRELOAD_IMG = new Image();
+        try { EARLY_PRELOAD_IMG.fetchPriority = "high"; } catch (e2) {}
+        EARLY_PRELOAD_IMG.decoding = "sync";
+        EARLY_PRELOAD_IMG.src = START_IMG_FAST;
+        if (typeof EARLY_PRELOAD_IMG.decode === "function") {
+          EARLY_PRELOAD_IMG.decode().catch(function () {});
+        }
+      }
+      if (typeof Image !== "undefined" && !EARLY_PRELOAD_BANNER) {
+        EARLY_PRELOAD_BANNER = new Image();
+        try { EARLY_PRELOAD_BANNER.fetchPriority = "high"; } catch (e3) {}
+        EARLY_PRELOAD_BANNER.decoding = "async";
+        EARLY_PRELOAD_BANNER.src = BANNER_IMG_FAST;
+        if (typeof EARLY_PRELOAD_BANNER.decode === "function") {
+          EARLY_PRELOAD_BANNER.decode().catch(function () {});
+        }
+      }
+    } catch (e) {}
+  }
+  earlyPreloadImages();
+  /* PEMBANGKIT EMOJI DAN SIMBOL 100% ASCII MURNI (KEBAL ENCODING &#XXXX; BLOGGER) */
+  function u() {
+    var out = "";
+    for (var i = 0; i < arguments.length; i++) {
+      var c = arguments[i];
+      if (c > 0xFFFF) {
+        c -= 0x10000;
+        out += String.fromCharCode(0xD800 + (c >> 10), 0xDC00 + (c & 0x3FF));
+      } else {
+        out += String.fromCharCode(c);
+      }
+    }
+    return out;
+  }
+  var E = {
+    sun: u(0x2600, 0xFE0F), moon: u(0x1F319), spkOn: u(0x1F50A), spkOff: u(0x1F507),
+    star: u(0x2B50), spark: u(0x2728), dia: u(0x1F48E), yHeart: u(0x1F49B),
+    bHeart: u(0x1F499), gHeart: u(0x1F49A), rHeart: u(0x2764, 0xFE0F), wHeart: u(0x1F90D),
+    pHeart: u(0x1F49C), flower: u(0x1F338), daisy: u(0x1F33C), bolt: u(0x26A1),
+    party: u(0x1F389), glowStar: u(0x1F31F), shield: u(0x1F6E1, 0xFE0F), trophy: u(0x1F3C6),
+    rocket: u(0x1F680), paint: u(0x1F3A8), books: u(0x1F4DA), boat: u(0x26F5),
+    run: u(0x1F3C3), lock: u(0x1F512), school: u(0x1F3EB), blueBook: u(0x1F4D8),
+    cal: u(0x1F4C5), bag: u(0x1F392), clip: u(0x1F4CB), chart: u(0x1F4CA),
+    swords: u(0x2694, 0xFE0F), game: u(0x1F3AE), pointDown: u(0x1F447), badgeId: u(0x1F4DB),
+    idBtn: u(0x1F194), nums: u(0x1F522), pin: u(0x1F4CC), bulb: u(0x1F4A1),
+    memo: u(0x1F4DD), pick: u(0x26CF, 0xFE0F), trend: u(0x1F4C8), check: u(0x2705),
+    medal: u(0x1F3C5), sunflw: u(0x1F33B), park: u(0x1F3DE, 0xFE0F), openBook: u(0x1F4D6),
+    smile: u(0x1F60A), qMark: u(0x2753), write: u(0x270D, 0xFE0F), ant: u(0x1F41C),
+    shake: u(0x1F91D), soap: u(0x1F9FC), veg: u(0x1F96C), beach: u(0x1F3D6, 0xFE0F),
+    mega: u(0x1F4E3), rock: u(0x26F0, 0xFE0F), donut: u(0x1F369), apple: u(0x1F34E),
+    candy: u(0x1F36C), money: u(0x1F4B0), clock: u(0x23F0), melon: u(0x1F349),
+    blueSq: u(0x1F7E6), ruler: u(0x1F4CF), compass: u(0x1F9ED), barrier: u(0x1F6A7),
+    tree: u(0x1F333), wave: u(0x1F30A), slime: u(0x1F7E2), dizzy: u(0x1F4AB),
+    gift: u(0x1F381), portal: u(0x1F300), steps: u(0x1F463), crown: u(0x1F451),
+    retry: u(0x1F504), target: u(0x1F3AF), key: u(0x1F511), island: u(0x1F3DD, 0xFE0F),
+    joy: u(0x1F579, 0xFE0F), up: u(0x2B06, 0xFE0F), left: u(0x2B05, 0xFE0F), right: u(0x27A1, 0xFE0F),
+    down: u(0x2B07, 0xFE0F), map: u(0x1F5FA, 0xFE0F), wood: u(0x1FAB5), palm: u(0x1F334),
+    rainbow: u(0x1F308), fire: u(0x1F525), home: u(0x1F3E0), dot: u(0x2022), ndash: u(0x2013),
+    gte: u(0x2265), arrowR: u(0x2192), triUp: u(0x25B2), play: u(0x25B6), reset: u(0x21BA)
+  };
+  var SUBJECTS = [
+    {
+      key: "pai", short: "PAI", full: "Pendidikan Agama Islam", group: "Utama",
+      avgStr: "77,08", avgNum: 77.08, color: "#10b981", bg: "#d1fae5", icon: "lantern",
+      saran: "Rajinlah mengulang bacaan ibadah dan kisah teladan agar nilai PAI semakin bersinar di Semester 2."
+    },
+    {
+      key: "pkn", short: "Pend. Pancasila", full: "Pendidikan Pancasila", group: "Utama",
+      avgStr: "89,77", avgNum: 89.77, color: "#f43f5e", bg: "#ffe4e6", icon: "shield",
+      saran: "Terus praktikkan sikap disiplin, sopan santun, dan gotong royong di rumah maupun sekolah di Semester 2."
+    },
+    {
+      key: "bina", short: "Bina", full: "Bahasa Indonesia", group: "Utama",
+      avgStr: "84,50", avgNum: 84.50, color: "#fb923c", bg: "#ffedd5", icon: "book",
+      saran: "Luangkan waktu membaca buku cerita seru setiap hari supaya pemahaman Bahasa Indonesia makin hebat di Semester 2."
+    },
+    {
+      key: "mtk", short: "MTK", full: "Matematika", group: "Utama",
+      avgStr: "91,96", avgNum: 91.96, color: "#06b6d4", bg: "#cffafe", icon: "diamond",
+      saran: "Sering berlatih soal hitung-hitungan santai setiap hari agar logika Matematikamu semakin tajam di Semester 2."
+    },
+    {
+      key: "ipas", short: "IPAS", full: "IPAS (IPA & IPS)", group: "Utama",
+      avgStr: "87,77", avgNum: 87.77, color: "#65a30d", bg: "#ecfccb", icon: "grass",
+      saran: "Ayo terus eksplorasi alam sekitar dan rajin membaca rangkuman IPAS supaya makin siap di Semester 2."
+    },
+    {
+      key: "seni", short: "Seni Budaya", full: "Seni Budaya", group: "Seni",
+      avgStr: "95,81", avgNum: 95.81, color: "#a855f7", bg: "#f3e8ff", icon: "paint",
+      saran: "Salurkan terus imajinasi dan kreativitasmu melalui karya gambar maupun musik di Semester 2."
+    },
+    {
+      key: "pjok", short: "PJOK", full: "PJOK (Olahraga)", group: "Utama",
+      avgStr: "79,77", avgNum: 79.77, color: "#eab308", bg: "#fef9c3", icon: "apple",
+      saran: "Jaga selalu kebugaran tubuhmu dengan olahraga rutin dan pola makan sehat agar siap menghadapi tantangan di Semester 2."
+    },
+    {
+      key: "eng", short: "ENG", full: "Bahasa Inggris", group: "Utama",
+      avgStr: "81,88", avgNum: 81.88, color: "#3b82f6", bg: "#dbeafe", icon: "compass",
+      saran: "Yuk hafalkan 3 kosakata Bahasa Inggris baru setiap hari sambil bermain supaya makin percaya diri di Semester 2."
+    },
+    {
+      key: "quran", short: "Pend. Al Quran", full: "Pendidikan Al Quran", group: "Muatan Lokal",
+      avgStr: "77,38", avgNum: 77.38, color: "#14b8a6", bg: "#ccfbf1", icon: "emerald",
+      saran: "Istiqomahlah mengaji setiap selesai salat dan perhatikan tajwidnya agar semakin lancar di Semester 2."
+    },
+    {
+      key: "bjr", short: "BJR", full: "Bahasa Banjar", group: "Muatan Lokal",
+      avgStr: "87,73", avgNum: 87.73, color: "#f59e0b", bg: "#fef3c7", icon: "boat",
+      saran: "Rajinlah berlatih kosakata dan cerita khas Banjar bersama keluarga agar semakin mahir di Semester 2."
+    }
+  ];
+  var CAT_POTENSI = "Kamu memiliki potensi untuk meraih prestasi yang lebih baik. Teruslah belajar dengan rajin, lebih fokus, dan jangan takut bertanya. Semester depan Bapak yakin nilai kamu bisa lebih dari ini. Semangat!";
+  var CAT_SEMANGAT = "Teruslah semangat belajar dan jangan mudah menyerah. Tingkatkan semangat, kedisiplinan, dan keberanianmu dalam belajar. Bapak percaya kamu bisa menjadi lebih baik. Semester depan Bapak yakin nilai kamu bisa lebih dari ini. Semangat!";
+  var CAT_BANGGA = "Kamu memiliki sikap sopan santun yang baik dan semangat belajar yang luar biasa. Prestasimu sangat membanggakan. Pertahankan prestasimu. Semester depan Bapak yakin nilai kamu bisa lebih dari ini. Semangat!";
+  var CAT_BAIK = "Kamu sudah menunjukkan semangat belajar dan sikap yang baik. Teruslah rajin belajar, tingkatkan prestasimu, dan jangan mudah puas dengan hasil yang diperoleh. Semester depan Bapak yakin nilai kamu bisa lebih dari ini. Semangat!";
+  var STUDENTS = [
+    { no: 1,  nama: "AHMAD FIKRI ARZHA",       nisn: "3170912458", nis: "3199", s: [73, 88, 80, 95, 93, 95, 78, 79, 73, 86], jumlah: 840, rata: "84,00", rataNum: 84.00, ket: "-", catatan: CAT_POTENSI },
+    { no: 2,  nama: "AHMAD ZHIDAN",            nisn: "3160886981", nis: "3173", s: [60, 75, 71, 70, 71, 95, 76, 75, 65, 78], jumlah: 736, rata: "73,60", rataNum: 73.60, ket: "-", catatan: CAT_SEMANGAT },
+    { no: 3,  nama: "AINUN",                   nisn: "3173472801", nis: "3201", s: [60, 70, 75, 92, 75, 95, 80, 70, 65, 81], jumlah: 763, rata: "76,30", rataNum: 76.30, ket: "-", catatan: CAT_SEMANGAT },
+    { no: 4,  nama: "AISHA NADHIRA",           nisn: "3189695479", nis: "3148", s: [88, 98, 94, 97, 97, 95, 80, 97, 88, 90], jumlah: 924, rata: "92,40", rataNum: 92.40, ket: "-", catatan: CAT_BANGGA },
+    { no: 5,  nama: "AL FARIZI",               nisn: "3174056575", nis: "3174", s: [76, 95, 82, 88, 83, 95, 78, 80, 76, 94], jumlah: 847, rata: "84,70", rataNum: 84.70, ket: "-", catatan: CAT_POTENSI },
+    { no: 6,  nama: "ARINI RAFANDA",           nisn: "3185160401", nis: "3175", s: [85, 94, 84, 93, 98, 95, 85, 85, 85, 96], jumlah: 900, rata: "90,00", rataNum: 90.00, ket: "-", catatan: CAT_BAIK },
+    { no: 7,  nama: "AULIA NUR KARIMAH",       nisn: "3173112858", nis: "3152", s: [88, 92, 92, 96, 95, 98, 78, 80, 88, 92], jumlah: 899, rata: "89,90", rataNum: 89.90, ket: "-", catatan: CAT_BAIK },
+    { no: 8,  nama: "DAVIN ADIYASTA",          nisn: "3179512718", nis: "3178", s: [78, 96, 85, 98, 94, 98, 80, 92, 78, 90], jumlah: 889, rata: "88,90", rataNum: 88.90, ket: "-", catatan: CAT_BAIK },
+    { no: 9,  nama: "ELVINA NAYMA",            nisn: "3182439436", nis: "3230", s: [94, 98, 95, 94, 97, 98, 90, 98, 90, 95], jumlah: 949, rata: "94,90", rataNum: 94.90, ket: "-", catatan: CAT_BANGGA },
+    { no: 10, nama: "HIKMAH ARSYILA",          nisn: "3176612782", nis: "3180", s: [76, 93, 88, 95, 87, 95, 80, 78, 76, 90], jumlah: 858, rata: "85,80", rataNum: 85.80, ket: "-", catatan: CAT_POTENSI },
+    { no: 11, nama: "LANIKA ZOYA ALIFIYA",     nisn: "3177691639", nis: "3155", s: [82, 91, 88, 90, 83, 95, 80, 81, 82, 90], jumlah: 862, rata: "86,20", rataNum: 86.20, ket: "-", catatan: CAT_POTENSI },
+    { no: 12, nama: "MUHAMAD NOOR RASYID",     nisn: "3189405012", nis: "3162", s: [90, 91, 81, 85, 91, 95, 76, 73, 90, 90], jumlah: 862, rata: "86,20", rataNum: 86.20, ket: "-", catatan: CAT_POTENSI },
+    { no: 13, nama: "MUHAMMAD ADAM ALFARIZI",  nisn: "3173288975", nis: "3156", s: [70, 83, 77, 79, 77, 95, 76, 76, 70, 77], jumlah: 780, rata: "78,00", rataNum: 78.00, ket: "-", catatan: CAT_SEMANGAT },
+    { no: 14, nama: "MUHAMMAD AHYANI AKBAR",   nisn: "3173173161", nis: "3206", s: [69, 88, 84, 89, 87, 95, 76, 79, 70, 88], jumlah: 825, rata: "82,50", rataNum: 82.50, ket: "-", catatan: CAT_POTENSI },
+    { no: 15, nama: "MUHAMMAD AZKHA AL FATIH", nisn: "3177510061", nis: "3209", s: [72, 94, 90, 94, 86, 95, 80, 84, 72, 85], jumlah: 852, rata: "85,20", rataNum: 85.20, ket: "-", catatan: CAT_POTENSI },
+    { no: 16, nama: "MUHAMMAD DZIKRI HAMIZAN", nisn: "3171982503", nis: "3158", s: [84, 95, 95, 96, 97, 98, 80, 97, 84, 96], jumlah: 922, rata: "92,20", rataNum: 92.20, ket: "-", catatan: CAT_BANGGA },
+    { no: 17, nama: "MUHAMMAD FAIZ ARKHAN",    nisn: "3176045548", nis: "3210", s: [68, 71, 77, 97, 72, 95, 82, 73, 70, 80], jumlah: 785, rata: "78,50", rataNum: 78.50, ket: "-", catatan: CAT_SEMANGAT },
+    { no: 18, nama: "MUHAMMAD HAFIZ PRATAMA",  nisn: "3180760029", nis: "3161", s: [70, 88, 80, 90, 81, 95, 78, 75, 70, 84], jumlah: 811, rata: "81,10", rataNum: 81.10, ket: "-", catatan: CAT_SEMANGAT },
+    { no: 19, nama: "MUHAMMAD IRFAN ZAKI",     nisn: "3171936715", nis: "3213", s: [75, 95, 77, 93, 85, 95, 80, 74, 74, 90], jumlah: 838, rata: "83,80", rataNum: 83.80, ket: "-", catatan: CAT_POTENSI },
+    { no: 20, nama: "NOR SIFA AULIA",          nisn: "3173007206", nis: "3216", s: [84, 94, 89, 96, 91, 95, 80, 85, 84, 96], jumlah: 894, rata: "89,40", rataNum: 89.40, ket: "-", catatan: CAT_BAIK },
+    { no: 21, nama: "NUR RAISA AQILA",         nisn: "3180292234", nis: "3387", s: [90, 98, 95, 97, 98, 98, 85, 92, 90, 94], jumlah: 937, rata: "93,70", rataNum: 93.70, ket: "-", catatan: CAT_BANGGA },
+    { no: 22, nama: "NUR SYAFA RAMADINA",      nisn: "3187059294", nis: "3233", s: [72, 88, 76, 96, 93, 95, 78, 75, 72, 76], jumlah: 821, rata: "82,10", rataNum: 82.10, ket: "-", catatan: CAT_POTENSI },
+    { no: 23, nama: "NURHAYATI NAJLA",         nisn: "3178398845", nis: "3388", s: [70, 92, 91, 93, 85, 95, 80, 73, 70, 90], jumlah: 839, rata: "83,90", rataNum: 83.90, ket: "-", catatan: CAT_POTENSI },
+    { no: 24, nama: "RAISA PUTRI",             nisn: "3168905999", nis: "3318", s: [89, 93, 82, 89, 95, 98, 80, 87, 89, 94], jumlah: 896, rata: "89,60", rataNum: 89.60, ket: "-", catatan: CAT_BAIK },
+    { no: 25, nama: "RINAYA RIZKY MUFIA",      nisn: "3175481373", nis: "3218", s: [71, 98, 97, 97, 97, 98, 82, 97, 71, 89], jumlah: 897, rata: "89,70", rataNum: 89.70, ket: "-", catatan: CAT_BANGGA },
+    { no: 26, nama: "WILDAN FATHONY",          nisn: "3170859327", nis: "3195", s: [70, 76, 72, 92, 74, 95, 76, 74, 70, 70], jumlah: 769, rata: "76,90", rataNum: 76.90, ket: "-", catatan: CAT_SEMANGAT }
+  ];
+  var GAME_LITERASI = [
+    {
+      ico: E.sunflw, cat: "Literasi",
+      story: "Saat liburan sekolah, Rani membantu ibu menyiram tanaman bunga di halaman rumah setiap pagi. Tanaman menjadi segar dan indah.",
+      q: "Apa yang dilakukan Rani setiap pagi saat liburan?",
+      opts: ["Menyiram tanaman bunga", "Menonton televisi seharian", "Tidur sampai siang", "Bermain di pinggir jalan"],
+      ans: 0,
+      exp: "Dalam cerita disebutkan Rani membantu ibu menyiram tanaman bunga setiap pagi."
+    },
+    {
+      ico: E.park, cat: "Literasi",
+      story: "Di dekat rumah Dika ada taman bermain yang bersih. Semua anak membuang sampah pada tempatnya.",
+      q: "Mengapa taman bermain di dekat rumah Dika selalu bersih?",
+      opts: ["Karena tidak ada yang bermain", "Karena anak-anak membuang sampah di tempatnya", "Karena hujan turun terus", "Karena tamannya ditutup"],
+      ans: 1,
+      exp: "Taman menjadi bersih karena semua anak disiplin membuang sampah pada tempatnya."
+    },
+    {
+      ico: E.openBook, cat: "Literasi",
+      story: "Lawan kata disebut juga antonim. Contohnya: besar lawannya kecil.",
+      q: "Lawan kata dari 'rajin' adalah ....",
+      opts: ["Pintar", "Cepat", "Malas", "Ramah"],
+      ans: 2,
+      exp: "Lawan kata (antonim) dari rajin adalah malas."
+    },
+    {
+      ico: E.smile, cat: "Literasi",
+      story: "Persamaan kata disebut juga sinonim. Contohnya: indah sama artinya dengan cantik.",
+      q: "Persamaan kata dari 'gembira' adalah ....",
+      opts: ["Sedih", "Senang", "Takut", "Marah"],
+      ans: 1,
+      exp: "Gembira memiliki arti yang sama dengan senang atau bahagia."
+    },
+    {
+      ico: E.qMark, cat: "Literasi",
+      story: "Kalimat tanya digunakan untuk menanyakan sesuatu kepada orang lain.",
+      q: "Kalimat 'Di mana kamu berlibur kemarin...' harus diakhiri dengan tanda ....",
+      opts: ["Tanda titik (.)", "Tanda koma (,)", "Tanda tanya (?)", "Tanda seru (!)"],
+      ans: 2,
+      exp: "Karena menanyakan tempat dengan kata 'Di mana', kalimat diakhiri tanda tanya (?)."
+    },
+    {
+      ico: E.write, cat: "Literasi",
+      story: "Huruf kapital dipakai pada awal kalimat, nama orang, dan nama kota.",
+      q: "Penulisan kalimat yang benar adalah ....",
+      opts: ["budi pergi ke banjarbaru.", "Budi pergi ke banjarbaru.", "budi pergi ke Banjarbaru.", "Budi pergi ke Banjarbaru."],
+      ans: 3,
+      exp: "Nama orang (Budi) dan nama kota (Banjarbaru) harus diawali huruf kapital."
+    },
+    {
+      ico: E.ant, cat: "Literasi",
+      story: "Semut bekerja mengumpulkan makanan bersama-sama sebelum musim hujan tiba. Saat hujan turun, mereka tidak kelaparan.",
+      q: "Sikap baik dari semut yang patut kita tiru adalah ....",
+      opts: ["Suka bermalas-malasan", "Rajin dan suka bekerja sama", "Suka mengambil milik teman", "Mudah menyerah"],
+      ans: 1,
+      exp: "Semut rajin menyiapkan makanan bersama-sama sebelum hujan tiba."
+    },
+    {
+      ico: E.shake, cat: "Literasi",
+      story: "Berbicara sopan membuat teman dan keluarga merasa dihargai.",
+      q: "Jika tidak sengaja menjatuhkan pensil teman, kamu sebaiknya berkata ....",
+      opts: ["Biarkan saja di lantai.", "Maaf, aku tidak sengaja.", "Bukan salahku!", "Ambil sendiri pensilmu."],
+      ans: 1,
+      exp: "Mengucapkan 'Maaf, aku tidak sengaja' adalah contoh sikap sopan dan bertanggung jawab."
+    },
+    {
+      ico: E.soap, cat: "Literasi",
+      story: "Cucilah tangan pakai sabun sebelum makan agar kuman hilang dan tubuh tetap sehat.",
+      q: "Menurut kalimat tersebut, kapan kita harus mencuci tangan?",
+      opts: ["Sebelum makan", "Saat sedang tidur", "Setelah menonton film", "Saat hujan deras"],
+      ans: 0,
+      exp: "Petunjuk tersebut mengajak kita mencuci tangan pakai sabun sebelum makan."
+    },
+    {
+      ico: E.veg, cat: "Literasi",
+      story: "Ayo lengkapi kalimat sederhana berikut dengan tempat yang tepat!",
+      q: "Ibu membeli sayur bayam, tomat, dan wortel di ....",
+      opts: ["Bengkel", "Pasar", "Bandara", "Perpustakaan"],
+      ans: 1,
+      exp: "Sayuran segar seperti bayam, tomat, dan wortel biasa dibeli di pasar."
+    },
+    {
+      ico: E.beach, cat: "Literasi",
+      story: "Saat berwisata ke pantai, angin bertiup sepoi-sepoi dan ombak berkejaran dengan tenang.",
+      q: "Suasana pantai dalam cerita tersebut terasa ....",
+      opts: ["Menakutkan", "Sejuk dan menyenangkan", "Sangat gelap", "Bising sekali"],
+      ans: 1,
+      exp: "Angin sepoi-sepoi dan ombak tenang menggambarkan suasana sejuk dan menyenangkan."
+    },
+    {
+      ico: E.mega, cat: "Literasi",
+      story: "Kalimat ajakan biasanya diawali kata 'Ayo' atau 'Mari'.",
+      q: "Kalimat 'Ayo kita membaca buku cerita bersama...' tepat diakhiri dengan ....",
+      opts: ["Tanda seru (!)", "Tanda tanya (?)", "Tanda koma (,)", "Tanda titik dua (:)"],
+      ans: 0,
+      exp: "Kalimat ajakan yang bersemangat paling tepat diakhiri dengan tanda seru (!)."
+    }
+  ];
+  var GAME_NUMERASI = [
+    {
+      ico: E.rock, cat: "Numerasi",
+      story: "Saat liburan, Edo mengumpulkan 25 batu cantik di pagi hari dan 14 batu lagi di sore hari.",
+      q: "Berapa jumlah semua batu cantik milik Edo?",
+      opts: ["37 batu", "39 batu", "41 batu", "29 batu"],
+      ans: 1,
+      exp: "25 + 14 = 39. Jadi jumlah semua batu Edo adalah 39 batu."
+    },
+    {
+      ico: E.donut, cat: "Numerasi",
+      story: "Ibu membuat 48 kue donat lezat. Sebanyak 15 donat dibagikan kepada tetangga.",
+      q: "Berapa sisa kue donat Ibu sekarang?",
+      opts: ["33 donat", "35 donat", "23 donat", "43 donat"],
+      ans: 0,
+      exp: "48 - 15 = 33. Sisa kue donat Ibu adalah 33 buah."
+    },
+    {
+      ico: E.apple, cat: "Numerasi",
+      story: "Siti membeli 4 kantong apel. Setiap kantong berisi 5 buah apel segar.",
+      q: "Berapa jumlah seluruh apel yang dibeli Siti?",
+      opts: ["9 apel", "15 apel", "20 apel", "25 apel"],
+      ans: 2,
+      exp: "4 x 5 = 20 (sama dengan 5 + 5 + 5 + 5 = 20 apel)."
+    },
+    {
+      ico: E.candy, cat: "Numerasi",
+      story: "Kakak mempunyai 18 permen dan ingin membaginya sama rata kepada 3 adiknya.",
+      q: "Berapa permen yang diterima setiap adik?",
+      opts: ["4 permen", "5 permen", "6 permen", "9 permen"],
+      ans: 2,
+      exp: "18 dibagi 3 sama dengan 6, karena 3 x 6 = 18."
+    },
+    {
+      ico: E.nums, cat: "Numerasi",
+      story: "Ingat nilai tempat bilangan: ratusan, puluhan, dan satuan.",
+      q: "Pada bilangan 347, angka 4 menempati nilai tempat ....",
+      opts: ["Ratusan", "Puluhan", "Satuan", "Ribuan"],
+      ans: 1,
+      exp: "Pada bilangan 347: angka 3 = ratusan, angka 4 = puluhan, angka 7 = satuan."
+    },
+    {
+      ico: E.money, cat: "Numerasi",
+      story: "Di toko alat tulis, harga 1 buku gambar Rp3.000 dan 1 pensil Rp2.000.",
+      q: "Berapa total uang yang harus dibayar jika membeli keduanya?",
+      opts: ["Rp4.000", "Rp5.000", "Rp6.000", "Rp1.000"],
+      ans: 1,
+      exp: "Rp3.000 + Rp2.000 = Rp5.000."
+    },
+    {
+      ico: E.clock, cat: "Numerasi",
+      story: "Dina mulai membaca buku cerita pukul 08.00 pagi dan selesai pukul 10.00 pagi.",
+      q: "Berapa lama Dina membaca buku cerita?",
+      opts: ["1 jam", "2 jam", "3 jam", "4 jam"],
+      ans: 1,
+      exp: "Dari pukul 08.00 sampai pukul 10.00 lamanya 10 - 8 = 2 jam."
+    },
+    {
+      ico: E.melon, cat: "Numerasi",
+      story: "Sebuah semangka dipotong menjadi 4 bagian yang sama besar. Adik memakan 1 potong.",
+      q: "Pecahan yang menunjukkan bagian semangka yang dimakan adik adalah ....",
+      opts: ["1/2", "1/3", "1/4", "2/4"],
+      ans: 2,
+      exp: "1 bagian dari 4 potong sama besar ditulis sebagai pecahan 1/4 (seperempat)."
+    },
+    {
+      ico: E.star, cat: "Numerasi",
+      story: "Ayo berlatih perkalian cepat!",
+      q: "Hasil dari 6 x 3 adalah ....",
+      opts: ["12", "15", "18", "21"],
+      ans: 2,
+      exp: "6 x 3 = 6 + 6 + 6 = 18."
+    },
+    {
+      ico: E.blueSq, cat: "Numerasi",
+      story: "Ubin lantai dan papan catur berbentuk bangun datar persegi.",
+      q: "Berapa jumlah sisi yang dimiliki bangun datar persegi?",
+      opts: ["3 sisi", "4 sisi", "5 sisi", "6 sisi"],
+      ans: 1,
+      exp: "Bangun datar persegi memiliki 4 sisi yang sama panjang."
+    },
+    {
+      ico: E.ruler, cat: "Numerasi",
+      story: "Panjang pita merah milik Lani adalah 1 meter.",
+      q: "Berapa panjang pita merah tersebut dalam satuan sentimeter (cm)?",
+      opts: ["10 cm", "50 cm", "100 cm", "1.000 cm"],
+      ans: 2,
+      exp: "1 meter sama dengan 100 sentimeter (1 m = 100 cm)."
+    },
+    {
+      ico: E.rocket, cat: "Numerasi",
+      story: "Perhatikan pola bilangan loncat 5 berikut: 5, 10, 15, 20, ....",
+      q: "Bilangan selanjutnya untuk melengkapi pola tersebut adalah ....",
+      opts: ["22", "24", "25", "30"],
+      ans: 2,
+      exp: "Setiap langkah ditambah 5, jadi 20 + 5 = 25."
+    }
+  ];
+  var ADV_MAPS = [
+    {
+      name: "Pulau 1: Hutan Rumput Cerah",
+      hint: "Buka 3 Peti Harta, hindari Slime hijau, lalu masuk ke Portal!",
+      rows: [
+        "P..T.GE",
+        ".T...T.",
+        "..C....",
+        "T..W.C.",
+        "G.....T",
+        "..C.H.."
+      ],
+      slimes: [
+        { x: 4, y: 2, axis: "x", dir: 1, min: 3, max: 5 }
+      ]
+    },
+    {
+      name: "Pulau 2: Sungai Jembatan Kayu",
+      hint: "Seberangi jembatan kayu, kumpulkan 3 Peti Harta, dan waspadai 2 Slime!",
+      rows: [
+        "P.GW..E",
+        ".T.W.T.",
+        ".C.B.C.",
+        "T..W..G",
+        "..HW.T.",
+        ".G.B.C."
+      ],
+      slimes: [
+        { x: 4, y: 2, axis: "y", dir: 1, min: 1, max: 4 },
+        { x: 1, y: 4, axis: "x", dir: 1, min: 0, max: 2 }
+      ]
+    },
+    {
+      name: "Pulau 3: Istana Berlian Liburan",
+      hint: "Misi puncak! Buka 4 Peti Harta di Istana Berlian untuk menjadi Legenda!",
+      rows: [
+        "P.CTG.E",
+        ".W...W.",
+        "G..T..C",
+        ".WC.HW.",
+        "...T...",
+        "C.G...G"
+      ],
+      slimes: [
+        { x: 3, y: 1, axis: "x", dir: 1, min: 2, max: 4 },
+        { x: 3, y: 5, axis: "x", dir: -1, min: 1, max: 5 }
+      ]
+    }
+  ];
+  var state = {
+    started: false,
+    activeTab: "rapor",
+    selectedNo: null,
+    sfxOn: true,
+    nightMode: false,
+    avatarStyleIdx: 0,
+    simScores: [],
+    game: {
+      mode: null,
+      questions: [],
+      idx: 0,
+      score: 0,
+      correct: 0,
+      streak: 0,
+      bestStreak: 0,
+      answered: false,
+      picked: -1,
+      finished: false
+    },
+    adv: {
+      level: 0,
+      px: 0,
+      py: 0,
+      facing: "right",
+      hp: 3,
+      xp: 0,
+      gems: 0,
+      steps: 0,
+      chestsOpened: 0,
+      chestsTotal: 0,
+      grid: [],
+      slimes: [],
+      qPool: [],
+      qCursor: 0,
+      modalQ: null,
+      stageClear: false,
+      victory: false,
+      gameOver: false,
+      log: ""
+    }
+  };
+  var audioCtx = null;
+  var toastTimer = null;
+  /* SUNTIK GOOGLE FONTS & CSS ISOLASI KETAT KE HEAD (ANTI BOCOR DI BLOGGER) */
+  function injectAssets() {
+    var head = document.head || document.getElementsByTagName("head")[0] || document.documentElement;
+    earlyPreloadImages();
+    if (!document.getElementById(FONT_ID)) {
+      var lnk = document.createElement("link");
+      lnk.id = FONT_ID;
+      lnk.rel = "stylesheet";
+      lnk.href = "https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700" + AMP + "family=Silkscreen:wght@400;700" + AMP + "family=VT323" + AMP + "display=swap";
+      head.appendChild(lnk);
+    }
+    if (!document.getElementById(STYLE_ID)) {
+      var css = [
+        "@keyframes mc3a-cloud{0%{transform:translate3d(-15%,0,0)}100%{transform:translate3d(115%,0,0)}}",
+        "@keyframes mc3a-bee{0%,100%{transform:translate3d(0,0,0) rotate(-3deg)}50%{transform:translate3d(10px,-8px,0) rotate(4deg)}}",
+        "@keyframes mc3a-float{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-6px,0)}}",
+        "@keyframes mc3a-pop{0%{transform:scale(0.96);opacity:0}100%{transform:scale(1);opacity:1}}",
+        "@keyframes mc3a-jelly{0%{transform:scale(1)}35%{transform:scale(1.12,0.9)}65%{transform:scale(0.95,1.07)}100%{transform:scale(1)}}",
+        "@keyframes mc3a-sparkle{0%{transform:translate3d(0,0,0) scale(1) rotate(0deg);opacity:1}100%{transform:translate3d(var(--dx),var(--dy),0) scale(0.15) rotate(160deg);opacity:0}}",
+        "@keyframes mc3a-twinkle{0%,100%{opacity:0.35;transform:scale(0.85)}50%{opacity:1;transform:scale(1.2)}}",
+        "@keyframes mc3a-shimmer{0%{transform:translateX(-120%) skewX(-20deg)}100%{transform:translateX(260%) skewX(-20deg)}}",
+        "@keyframes mc3a-sun{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(0,-5px,0) scale(1.06)}}",
+        "@keyframes mc3a-chest{0%,100%{transform:translate3d(0,0,0) rotate(0deg)}25%{transform:translate3d(0,-6px,0) rotate(-3deg)}75%{transform:translate3d(0,-4px,0) rotate(3deg)}}",
+        "@keyframes mc3a-drift{0%,100%{transform:translate3d(0,0,0) scale(0.95);opacity:0.72}50%{transform:translate3d(0,-10px,0) scale(1.12);opacity:1}}",
+        "@keyframes mc3a-reveal{0%{transform:translate3d(0,12px,0) scale(0.98);opacity:0}100%{transform:translate3d(0,0,0) scale(1);opacity:1}}",
+        "@keyframes mc3a-slime{0%,100%{transform:translate3d(0,0,0) scale(1,1)}50%{transform:translate3d(0,-4px,0) scale(0.92,1.1)}}",
+        "@keyframes mc3a-portal{0%,100%{transform:scale(0.94);filter:brightness(1)}50%{transform:scale(1.08);filter:brightness(1.22)}}",
+        "@keyframes mc3a-start-pulse{0%,100%{transform:scale(1);box-shadow:inset 3px 3px 0 #86f7be,inset -3px -3px 0 #047857,0 6px 0 #2b3a4a,0 0 0 0 rgba(34,211,122,0.55)}50%{transform:scale(1.035);box-shadow:inset 3px 3px 0 #86f7be,inset -3px -3px 0 #047857,0 6px 0 #2b3a4a,0 0 0 12px rgba(34,211,122,0)}}",
+        "#mc-rapor-3a.mc3a-is-start{max-width:100% !important;min-height:92vh !important;margin:0 auto !important;background:#0f172a !important;}",
+        "#mc-rapor-3a.mc3a-is-start .mc3a-wrap{padding:0 !important;min-height:92vh !important;display:flex !important;flex-direction:column !important;}",
+        "#mc-rapor-3a.mc3a-is-start .mc3a-sky,#mc-rapor-3a.mc3a-is-start .mc3a-footer{display:none !important;}",
+        "#mc-rapor-3a .mc3a-start-screen{position:relative !important;width:100% !important;min-height:92vh !important;flex:1 1 auto !important;margin:0 !important;padding:0 !important;display:flex !important;flex-direction:column !important;justify-content:flex-end !important;align-items:center !important;overflow:hidden !important;cursor:pointer !important;background:linear-gradient(180deg,#38bdf8 0%,#7dd3fc 52%,#6ee755 76%,#b87d4b 100%) !important;}",
+        "#mc-rapor-3a .mc3a-start-img{position:absolute !important;inset:0 !important;width:100% !important;height:100% !important;max-width:none !important;max-height:none !important;object-fit:cover !important;object-position:center !important;margin:0 !important;border:0 !important;border-radius:0 !important;z-index:2 !important;opacity:1 !important;}",
+        "#mc-rapor-3a .mc3a-start-fb{display:block !important;position:absolute !important;inset:0 !important;width:100% !important;height:100% !important;overflow:hidden !important;background:linear-gradient(180deg,#56ccff 0%,#99e5ff 55%,#7ce352 75%,#c58f5b 100%) !important;z-index:1 !important;}",
+        "#mc-rapor-3a .mc3a-start-fb svg{width:100% !important;height:100% !important;object-fit:cover !important;}",
+        "#mc-rapor-3a .mc3a-start-overlay{position:relative !important;z-index:3 !important;width:100% !important;padding:56px 20px 30px 20px !important;background:linear-gradient(180deg,rgba(15,23,42,0) 0%,rgba(15,23,42,0.52) 48%,rgba(15,23,42,0.86) 100%) !important;display:flex !important;flex-direction:column !important;align-items:center !important;text-align:center !important;gap:10px !important;}",
+        "#mc-rapor-3a .mc3a-start-badge{display:inline-flex !important;align-items:center !important;justify-content:center !important;gap:6px !important;background:#fef08a !important;color:#713f12 !important;border:3px solid #2b3a4a !important;border-radius:999px !important;padding:5px 15px !important;font-family:'Silkscreen',monospace !important;font-size:11px !important;font-weight:700 !important;box-shadow:0 4px 0 #2b3a4a !important;}",
+        "#mc-rapor-3a .mc3a-start-cta-wrap{display:flex !important;flex-direction:column !important;align-items:center !important;gap:9px !important;}",
+        "#mc-rapor-3a .mc3a-btn-start{position:relative !important;overflow:hidden !important;display:inline-flex !important;align-items:center !important;justify-content:center !important;gap:12px !important;min-width:250px !important;max-width:100% !important;padding:16px 40px !important;font-family:'Silkscreen',monospace !important;font-size:clamp(16px,2.4vw,22px) !important;font-weight:700 !important;color:#ffffff !important;text-shadow:2px 2px 0 #065f46 !important;background:linear-gradient(180deg,#34d399 0%,#10b981 100%) !important;border:4px solid #2b3a4a !important;border-radius:18px !important;cursor:pointer !important;animation:mc3a-start-pulse 2.2s ease-in-out infinite !important;transition:transform 0.12s ease,filter 0.14s ease !important;}",
+        "#mc-rapor-3a .mc3a-btn-start::after{content:'' !important;position:absolute !important;top:0 !important;left:0 !important;width:36% !important;height:100% !important;background:rgba(255,255,255,0.36) !important;animation:mc3a-shimmer 2.8s infinite !important;pointer-events:none !important;}",
+        "#mc-rapor-3a .mc3a-btn-start:hover{filter:brightness(1.07) !important;transform:translateY(-3px) scale(1.03) !important;}",
+        "#mc-rapor-3a .mc3a-btn-start:active{transform:translateY(4px) scale(0.97) !important;}",
+        "#mc-rapor-3a .mc3a-start-hint{font-size:13px !important;font-weight:700 !important;color:#f8fafc !important;text-shadow:0 2px 4px rgba(15,23,42,0.85) !important;}",
+        "#mc-rapor-3a{display:block !important;float:none !important;clear:both !important;position:relative !important;z-index:1 !important;isolation:isolate !important;width:100% !important;max-width:1120px !important;min-width:0 !important;margin:8px auto !important;padding:0 !important;font-family:'Fredoka',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif !important;font-size:14px !important;font-weight:500 !important;color:#243047 !important;line-height:1.48 !important;letter-spacing:normal !important;word-spacing:normal !important;text-transform:none !important;text-align:left !important;background:linear-gradient(180deg,#56ccff 0%,#99e5ff 38%,#dcf6ff 69%,#7ce352 69.5%,#5ec938 75%,#c58f5b 75.5%,#a87444 100%) !important;border:4px solid #2b3a4a !important;border-radius:20px !important;box-shadow:0 14px 32px rgba(43,95,140,0.22) !important;overflow:hidden !important;box-sizing:border-box !important;-webkit-font-smoothing:antialiased !important;}",
+        "#mc-rapor-3a.mc3a-night{background:linear-gradient(180deg,#1b1f4b 0%,#30377a 42%,#4a4e96 69%,#489e47 69.5%,#377d36 75%,#6e4e38 75.5%,#523929 100%) !important;}",
+        "#mc-rapor-3a *,#mc-rapor-3a *::before,#mc-rapor-3a *::after{box-sizing:border-box !important;}",
+        "#mc-rapor-3a div,#mc-rapor-3a span{margin:0;padding:0;border:0;background:transparent;}",
+        "#mc-rapor-3a svg{display:inline-block !important;vertical-align:middle !important;max-width:none !important;margin:0 !important;padding:0 !important;border:0 !important;background:transparent !important;box-shadow:none !important;flex-shrink:0 !important;}",
+        "#mc-rapor-3a img{display:block !important;float:none !important;max-width:100% !important;height:auto !important;padding:0 !important;background:transparent !important;box-shadow:none !important;}",
+        "#mc-rapor-3a button{appearance:none !important;-webkit-appearance:none !important;float:none !important;margin:0 !important;text-transform:none !important;letter-spacing:normal !important;outline:none !important;box-sizing:border-box !important;}",
+        "#mc-rapor-3a select{appearance:auto !important;-webkit-appearance:menulist !important;float:none !important;margin:0 !important;text-transform:none !important;letter-spacing:normal !important;box-sizing:border-box !important;}",
+        "#mc-rapor-3a .mc3a-pixel{font-family:'Silkscreen','Courier New',monospace !important;letter-spacing:0.2px !important;}",
+        "#mc-rapor-3a .mc3a-sky{position:absolute !important;inset:0 !important;pointer-events:none !important;overflow:hidden !important;z-index:0 !important;}",
+        "#mc-rapor-3a .mc3a-cloud{position:absolute !important;background:rgba(255,255,255,0.92) !important;border-radius:6px !important;box-shadow:inset 0 -5px 0 #d6f1ff,4px 4px 0 rgba(56,132,184,0.14) !important;will-change:transform !important;animation:mc3a-cloud linear infinite !important;}",
+        "#mc-rapor-3a.mc3a-night .mc3a-cloud{background:rgba(167,179,240,0.35) !important;box-shadow:inset 0 -4px 0 rgba(92,102,176,0.45) !important;}",
+        "#mc-rapor-3a .mc3a-star{position:absolute !important;width:7px !important;height:7px !important;background:#fff49e !important;border-radius:2px !important;display:none !important;animation:mc3a-twinkle 2.2s ease-in-out infinite !important;}",
+        "#mc-rapor-3a.mc3a-night .mc3a-star{display:block !important;}",
+        "#mc-rapor-3a .mc3a-celestial{position:absolute !important;top:12px !important;right:14px !important;width:40px !important;height:40px !important;background:#ffe066 !important;border:3px solid #f59e0b !important;border-radius:8px !important;box-shadow:0 0 0 6px rgba(255,232,102,0.35),inset 3px 3px 0 #fff9db !important;animation:mc3a-sun 4s ease-in-out infinite !important;}",
+        "#mc-rapor-3a.mc3a-night .mc3a-celestial{background:#fef9c3 !important;border-color:#cbd5e1 !important;box-shadow:0 0 0 7px rgba(224,242,254,0.24),inset -6px -4px 0 #cbd5e1 !important;}",
+        "#mc-rapor-3a .mc3a-charm{position:absolute !important;font-size:16px !important;user-select:none !important;animation:mc3a-drift 3.8s ease-in-out infinite !important;filter:drop-shadow(0 2px 0 rgba(43,58,74,0.25)) !important;}",
+        "#mc-rapor-3a .mc3a-wrap{position:relative !important;z-index:2 !important;padding:16px !important;width:100% !important;}",
+        "#mc-rapor-3a .mc3a-hero{position:relative !important;background:linear-gradient(180deg,#74e354 0%,#5cd13b 26px,#47b528 26px,#47b528 32px,#d99b66 32px,#c4844e 100%) !important;border:4px solid #2b3a4a !important;border-radius:18px !important;box-shadow:inset 0 4px 0 rgba(255,255,255,0.42),inset 0 -6px 0 rgba(120,68,28,0.32),0 7px 0 #2b3a4a !important;padding:42px 18px 20px 18px !important;margin-bottom:16px !important;color:#ffffff !important;overflow:hidden !important;}",
+        "#mc-rapor-3a .mc3a-grass-drip{position:absolute !important;top:26px !important;left:0 !important;right:0 !important;height:12px !important;background-image:linear-gradient(90deg,#5cd13b 0 20px,transparent 20px 36px,#4fc230 36px 60px,transparent 60px 80px,#68d948 80px 98px,transparent 98px 124px) !important;background-size:124px 12px !important;pointer-events:none !important;z-index:1 !important;}",
+        "#mc-rapor-3a .mc3a-bee-wrap{position:absolute !important;top:4px !important;right:18px !important;pointer-events:none !important;animation:mc3a-bee 3.4s ease-in-out infinite !important;z-index:3 !important;opacity:0.96 !important;}",
+        "#mc-rapor-3a .mc3a-hero-top{display:flex !important;flex-wrap:wrap !important;align-items:center !important;justify-content:space-between !important;gap:12px !important;position:relative !important;z-index:2 !important;}",
+        "#mc-rapor-3a .mc3a-brand{display:flex !important;align-items:center !important;gap:14px !important;min-width:0 !important;flex:1 1 280px !important;}",
+        "#mc-rapor-3a .mc3a-brand-text{min-width:0 !important;flex:1 1 auto !important;}",
+        "#mc-rapor-3a .mc3a-logo-box{width:64px !important;height:64px !important;flex-shrink:0 !important;background:#fff9db !important;border:3px solid #2b3a4a !important;border-radius:14px !important;box-shadow:inset 3px 3px 0 #ffffff,inset -3px -3px 0 #f2d588,0 4px 0 #2b3a4a !important;display:flex !important;align-items:center !important;justify-content:center !important;animation:mc3a-float 3s ease-in-out infinite !important;}",
+        "#mc-rapor-3a .mc3a-title{font-family:'Silkscreen',monospace !important;font-size:clamp(16px,2.4vw,24px) !important;font-weight:700 !important;color:#fff8a6 !important;text-shadow:3px 3px 0 #4d2c12,-1px -1px 0 #4d2c12 !important;line-height:1.25 !important;overflow-wrap:break-word !important;}",
+        "#mc-rapor-3a .mc3a-subtitle{font-size:clamp(12.5px,1.7vw,15px) !important;font-weight:700 !important;color:#ffffff !important;text-shadow:1.5px 1.5px 0 rgba(77,44,18,0.65) !important;margin-top:4px !important;}",
+        "#mc-rapor-3a .mc3a-pills{display:flex !important;flex-wrap:wrap !important;gap:6px !important;margin-top:10px !important;}",
+        "#mc-rapor-3a .mc3a-pill{display:inline-flex !important;align-items:center !important;gap:5px !important;background:rgba(255,255,255,0.24) !important;border:2px solid rgba(255,255,255,0.65) !important;border-radius:10px !important;padding:4px 9px !important;font-size:12px !important;font-weight:700 !important;color:#ffffff !important;text-shadow:1px 1px 0 rgba(70,40,14,0.55) !important;}",
+        "#mc-rapor-3a .mc3a-controls{display:flex !important;flex-wrap:wrap !important;gap:8px !important;align-items:center !important;}",
+        "#mc-rapor-3a .mc3a-btn{display:inline-flex !important;align-items:center !important;justify-content:center !important;gap:6px !important;font-family:'Fredoka',sans-serif !important;font-size:13.5px !important;font-weight:700 !important;padding:9px 14px !important;border:3px solid #2b3a4a !important;border-radius:12px !important;cursor:pointer !important;user-select:none !important;transition:transform 0.1s ease,filter 0.15s ease !important;line-height:1.15 !important;min-height:40px !important;width:auto !important;}",
+        "#mc-rapor-3a .mc3a-btn:hover{filter:brightness(1.06) !important;transform:translateY(-2px) !important;}",
+        "#mc-rapor-3a .mc3a-btn:active{transform:translateY(3px) scale(0.97) !important;}",
+        "#mc-rapor-3a .mc3a-btn-mint{background:#22d37a !important;color:#ffffff !important;text-shadow:1px 1px 0 #0d6e3d !important;box-shadow:inset 3px 3px 0 #86f7be,inset -3px -3px 0 #129955,0 4px 0 #2b3a4a !important;}",
+        "#mc-rapor-3a .mc3a-btn-sun{background:#ffd43b !important;color:#4a2e00 !important;box-shadow:inset 3px 3px 0 #fff2a6,inset -3px -3px 0 #e0a800,0 4px 0 #2b3a4a !important;}",
+        "#mc-rapor-3a .mc3a-btn-pink{background:#ff7eb6 !important;color:#ffffff !important;text-shadow:1px 1px 0 #9d174d !important;box-shadow:inset 3px 3px 0 #ffc2de,inset -3px -3px 0 #db2777,0 4px 0 #2b3a4a !important;}",
+        "#mc-rapor-3a .mc3a-btn-cream{background:#f8fafc !important;color:#243047 !important;box-shadow:inset 3px 3px 0 #ffffff,inset -3px -3px 0 #cbd5e1,0 4px 0 #2b3a4a !important;}",
+        "#mc-rapor-3a .mc3a-banner-wrap{position:relative !important;width:100% !important;max-width:740px !important;margin:0 auto 16px auto !important;aspect-ratio:2701 / 1912 !important;border:4px solid #2b3a4a !important;border-radius:18px !important;overflow:hidden !important;background:linear-gradient(135deg,#e0f2fe 0%,#fef9c3 50%,#dcfce7 100%) !important;box-shadow:0 7px 0 #2b3a4a !important;cursor:pointer !important;transition:transform 0.14s ease !important;}",
+        "#mc-rapor-3a .mc3a-banner-wrap:hover{transform:translateY(-2px) !important;}",
+        "#mc-rapor-3a .mc3a-banner-img{position:relative !important;z-index:2 !important;width:100% !important;height:100% !important;max-width:100% !important;object-fit:cover !important;object-position:center !important;margin:0 !important;border:0 !important;border-radius:0 !important;opacity:1 !important;}",
+        "#mc-rapor-3a .mc3a-banner-fb{position:absolute !important;inset:0 !important;z-index:1 !important;width:100% !important;height:100% !important;display:flex !important;align-items:center !important;justify-content:center !important;background:#8ee3ff !important;}",
+        "#mc-rapor-3a .mc3a-banner-fb svg{width:100% !important;height:100% !important;object-fit:cover !important;}",
+        "#mc-rapor-3a .mc3a-hotbar{display:grid !important;grid-template-columns:repeat(5,minmax(0,1fr)) !important;gap:8px !important;background:#e6f4ff !important;border:4px solid #2b3a4a !important;border-radius:16px !important;padding:8px !important;margin-bottom:16px !important;box-shadow:inset 3px 3px 0 #ffffff,inset -3px -3px 0 #b8dbf7,0 6px 0 #2b3a4a !important;}",
+        "#mc-rapor-3a .mc3a-tab{display:flex !important;flex-direction:column !important;align-items:center !important;justify-content:center !important;gap:4px !important;width:100% !important;padding:10px 6px !important;background:#ffffff !important;border:3px solid #94b8d6 !important;border-radius:12px !important;box-shadow:inset 0 -3px 0 #dbeafe !important;color:#2c435c !important;font-family:'Fredoka',sans-serif !important;font-weight:700 !important;font-size:12.5px !important;cursor:pointer !important;transition:transform 0.12s ease,background 0.15s ease !important;min-height:60px !important;text-align:center !important;line-height:1.2 !important;}",
+        "#mc-rapor-3a .mc3a-tab:hover{background:#fffbeb !important;border-color:#f59e0b !important;transform:translateY(-2px) !important;}",
+        "#mc-rapor-3a .mc3a-tab.mc3a-active{background:linear-gradient(180deg,#34d399 0%,#10b981 100%) !important;border-color:#2b3a4a !important;box-shadow:inset 3px 3px 0 #a7f3d0,inset -3px -3px 0 #047857,0 3px 0 #2b3a4a !important;color:#ffffff !important;text-shadow:1px 1px 0 #065f46 !important;transform:translateY(-2px) !important;}",
+        "#mc-rapor-3a .mc3a-tab-icon{font-size:21px !important;line-height:1 !important;}",
+        "#mc-rapor-3a .mc3a-panel{background:#fffdf5 !important;border:4px solid #2b3a4a !important;border-radius:18px !important;box-shadow:inset 4px 4px 0 #ffffff,inset -4px -4px 0 #e6e2cf,0 8px 0 #2b3a4a !important;padding:18px !important;margin-bottom:16px !important;animation:mc3a-pop 0.24s ease-out !important;width:100% !important;}",
+        "#mc-rapor-3a .mc3a-sec-head{display:flex !important;align-items:center !important;flex-wrap:wrap !important;justify-content:space-between !important;gap:10px !important;margin-bottom:14px !important;padding-bottom:10px !important;border-bottom:3px dashed #cbd5e1 !important;}",
+        "#mc-rapor-3a .mc3a-h2{font-family:'Silkscreen',monospace !important;font-size:clamp(13px,1.9vw,16.5px) !important;font-weight:700 !important;color:#1e3a5f !important;line-height:1.35 !important;}",
+        "#mc-rapor-3a .mc3a-picker-single{display:flex !important;flex-wrap:wrap !important;align-items:center !important;gap:10px !important;margin-bottom:16px !important;}",
+        "#mc-rapor-3a .mc3a-picker-single .mc3a-select{flex:1 1 220px !important;min-width:0 !important;}",
+        "#mc-rapor-3a .mc3a-select{width:100% !important;max-width:100% !important;padding:10px 14px !important;font-family:'Fredoka',sans-serif !important;font-size:14.5px !important;font-weight:600 !important;color:#1e293b !important;background:#ffffff !important;border:3px solid #2b3a4a !important;border-radius:12px !important;box-shadow:inset 3px 3px 0 #e2ecf5 !important;outline:none !important;min-height:46px !important;line-height:1.35 !important;}",
+        "#mc-rapor-3a .mc3a-select:focus{border-color:#0ea5e9 !important;box-shadow:inset 3px 3px 0 #e0f2fe,0 0 0 3px rgba(56,189,248,0.25) !important;}",
+        "#mc-rapor-3a .mc3a-welcome-box{position:relative !important;overflow:hidden !important;background:linear-gradient(135deg,#f0f9ff 0%,#fefce8 55%,#fdf2f8 100%) !important;border:3px dashed #38bdf8 !important;border-radius:18px !important;padding:24px 16px !important;text-align:center !important;box-shadow:inset 0 4px 0 rgba(255,255,255,0.85),0 6px 0 #cfe7f7 !important;animation:mc3a-reveal 0.3s ease-out !important;}",
+        "#mc-rapor-3a .mc3a-chest-ico{display:inline-flex !important;align-items:center !important;justify-content:center !important;width:82px !important;height:82px !important;margin:0 auto 12px auto !important;background:#fffbeb !important;border:3px solid #2b3a4a !important;border-radius:18px !important;box-shadow:inset 3px 3px 0 #ffffff,inset -3px -3px 0 #fde68a,0 5px 0 #2b3a4a !important;animation:mc3a-chest 2.8s ease-in-out infinite !important;cursor:pointer !important;}",
+        "#mc-rapor-3a .mc3a-welcome-title{font-family:'Silkscreen',monospace !important;font-size:clamp(13.5px,2.2vw,17.5px) !important;font-weight:700 !important;color:#0369a1 !important;margin-bottom:8px !important;line-height:1.3 !important;}",
+        "#mc-rapor-3a .mc3a-welcome-desc{font-size:14px !important;color:#475569 !important;max-width:520px !important;margin:0 auto 14px auto !important;font-weight:600 !important;line-height:1.55 !important;}",
+        "#mc-rapor-3a .mc3a-welcome-chips{display:flex !important;flex-wrap:wrap !important;justify-content:center !important;gap:8px !important;}",
+        "#mc-rapor-3a .mc3a-welcome-chip{display:inline-flex !important;align-items:center !important;gap:5px !important;padding:6px 12px !important;border-radius:999px !important;background:#ffffff !important;border:2px solid #bae6fd !important;font-size:12.5px !important;font-weight:700 !important;color:#0f172a !important;}",
+        "#mc-rapor-3a .mc3a-student-reveal{animation:mc3a-reveal 0.34s cubic-bezier(0.22,1,0.36,1) !important;}",
+        "#mc-rapor-3a .mc3a-profile{position:relative !important;background:linear-gradient(135deg,#22b8cf 0%,#3b82f6 52%,#7c3aed 100%) !important;border:4px solid #2b3a4a !important;border-radius:18px !important;padding:18px !important;color:#ffffff !important;box-shadow:inset 3px 3px 0 rgba(255,255,255,0.38),inset -3px -3px 0 rgba(30,27,75,0.25),0 6px 0 #2b3a4a !important;margin-bottom:16px !important;overflow:hidden !important;}",
+        "#mc-rapor-3a .mc3a-profile-grid{display:grid !important;grid-template-columns:auto minmax(0,1fr) auto !important;gap:16px !important;align-items:center !important;position:relative !important;z-index:2 !important;}",
+        "#mc-rapor-3a .mc3a-avatar-wrap{display:flex !important;flex-direction:column !important;align-items:center !important;gap:7px !important;}",
+        "#mc-rapor-3a .mc3a-avatar-frame{width:94px !important;height:94px !important;background:#fffbeb !important;border:4px solid #fde047 !important;border-radius:16px !important;box-shadow:0 5px 0 rgba(30,41,59,0.45) !important;display:flex !important;align-items:center !important;justify-content:center !important;cursor:pointer !important;transition:transform 0.14s ease !important;}",
+        "#mc-rapor-3a .mc3a-avatar-frame:hover{transform:scale(1.06) rotate(-2deg) !important;}",
+        "#mc-rapor-3a .mc3a-avatar-frame.mc3a-jelly-on{animation:mc3a-jelly 0.48s ease !important;}",
+        "#mc-rapor-3a .mc3a-tier{display:inline-flex !important;align-items:center !important;gap:5px !important;font-family:'Silkscreen',monospace !important;font-size:10px !important;padding:4px 9px !important;border-radius:999px !important;border:2px solid #2b3a4a !important;font-weight:700 !important;white-space:nowrap !important;}",
+        "#mc-rapor-3a .mc3a-t-dia{background:#a5f3fc !important;color:#083344 !important;}",
+        "#mc-rapor-3a .mc3a-t-eme{background:#86efac !important;color:#052e16 !important;}",
+        "#mc-rapor-3a .mc3a-t-gld{background:#fde047 !important;color:#422006 !important;}",
+        "#mc-rapor-3a .mc3a-t-irn{background:#f1f5f9 !important;color:#1e293b !important;}",
+        "#mc-rapor-3a .mc3a-name{font-family:'Silkscreen',monospace !important;font-size:clamp(15px,2.2vw,21px) !important;font-weight:700 !important;color:#fff9a6 !important;text-shadow:2.5px 2.5px 0 rgba(23,37,84,0.75) !important;line-height:1.25 !important;overflow-wrap:anywhere !important;}",
+        "#mc-rapor-3a .mc3a-meta{font-size:13px !important;color:#f0f9ff !important;margin-top:6px !important;display:flex !important;flex-wrap:wrap !important;gap:8px 11px !important;font-weight:600 !important;}",
+        "#mc-rapor-3a .mc3a-xp-box{margin-top:12px !important;max-width:440px !important;width:100% !important;}",
+        "#mc-rapor-3a .mc3a-xp-top{display:flex !important;justify-content:space-between !important;font-size:12px !important;font-weight:700 !important;color:#d9f99d !important;margin-bottom:4px !important;}",
+        "#mc-rapor-3a .mc3a-xp-track{height:16px !important;background:rgba(15,23,42,0.45) !important;border:2.5px solid #1e293b !important;border-radius:8px !important;overflow:hidden !important;position:relative !important;width:100% !important;}",
+        "#mc-rapor-3a .mc3a-xp-fill{height:100% !important;background:linear-gradient(90deg,#bef264 0%,#4ade80 60%,#22d3ee 100%) !important;transition:width 0.55s cubic-bezier(0.22,1,0.36,1) !important;}",
+        "#mc-rapor-3a .mc3a-stats-trio{display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:8px !important;width:100% !important;}",
+        "#mc-rapor-3a .mc3a-stats-duo{display:grid !important;grid-template-columns:repeat(2,minmax(92px,1fr)) !important;gap:8px !important;}",
+        "#mc-rapor-3a .mc3a-stat{background:rgba(255,255,255,0.95) !important;border:3px solid #2b3a4a !important;border-radius:14px !important;padding:9px 7px !important;text-align:center !important;box-shadow:0 4px 0 rgba(15,23,42,0.28) !important;min-width:0 !important;}",
+        "#mc-rapor-3a .mc3a-stat-lbl{font-size:11px !important;font-weight:700 !important;color:#64748b !important;text-transform:uppercase !important;}",
+        "#mc-rapor-3a .mc3a-stat-v{font-family:'VT323',monospace !important;font-size:31px !important;line-height:1 !important;font-weight:700 !important;margin-top:2px !important;}",
+        "#mc-rapor-3a .mc3a-insight-grid{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;align-items:stretch !important;gap:14px !important;margin-bottom:14px !important;}",
+        "#mc-rapor-3a .mc3a-cute-card{background:#ffffff !important;border:3px solid #cfe3f5 !important;border-radius:18px !important;box-shadow:0 6px 0 #d9eaf7 !important;padding:16px !important;overflow:hidden !important;position:relative !important;display:flex !important;flex-direction:column !important;justify-content:space-between !important;gap:14px !important;height:100% !important;}",
+        "#mc-rapor-3a .mc3a-achieve-foot{display:flex !important;align-items:center !important;justify-content:space-between !important;flex-wrap:wrap !important;gap:8px !important;padding:10px 12px !important;background:#f8fafc !important;border:2px dashed #cbd5e1 !important;border-radius:12px !important;font-size:12.5px !important;font-weight:700 !important;color:#475569 !important;}",
+        "#mc-rapor-3a .mc3a-achieve-title{display:flex !important;align-items:center !important;gap:8px !important;font-size:16px !important;font-weight:700 !important;color:#1e293b !important;margin-bottom:12px !important;}",
+        "#mc-rapor-3a .mc3a-badge-list{display:flex !important;flex-wrap:wrap !important;gap:9px !important;}",
+        "#mc-rapor-3a .mc3a-achieve-pill{position:relative !important;overflow:hidden !important;display:inline-flex !important;align-items:center !important;gap:7px !important;padding:8px 13px !important;border-radius:12px !important;font-size:13.5px !important;font-weight:700 !important;border:2px solid transparent !important;transition:transform 0.14s ease !important;cursor:pointer !important;}",
+        "#mc-rapor-3a .mc3a-achieve-pill:hover{transform:translateY(-2px) scale(1.03) !important;}",
+        "#mc-rapor-3a .mc3a-achieve-pill.mc3a-pill-main::after{content:'' !important;position:absolute !important;top:0 !important;left:0 !important;width:40% !important;height:100% !important;background:rgba(255,255,255,0.45) !important;animation:mc3a-shimmer 3.2s infinite !important;pointer-events:none !important;}",
+        "#mc-rapor-3a .mc3a-eval-card{background:#ffffff !important;border:3px solid #cfe3f5 !important;border-radius:18px !important;box-shadow:0 6px 0 #d9eaf7 !important;overflow:hidden !important;height:100% !important;display:flex !important;flex-direction:column !important;}",
+        "#mc-rapor-3a .mc3a-eval-row{padding:13px 16px !important;border-bottom:1.5px solid #eff6ff !important;}",
+        "#mc-rapor-3a .mc3a-eval-row:last-child{border-bottom:none !important;flex:1 1 auto !important;}",
+        "#mc-rapor-3a .mc3a-eval-head{display:flex !important;align-items:center !important;gap:7px !important;font-size:14px !important;font-weight:700 !important;margin-bottom:4px !important;}",
+        "#mc-rapor-3a .mc3a-eval-val{font-size:15px !important;font-weight:700 !important;color:#1e293b !important;}",
+        "#mc-rapor-3a .mc3a-eval-saran{background:#fffbeb !important;}",
+        "#mc-rapor-3a .mc3a-saran-text{font-size:13.8px !important;font-weight:500 !important;color:#475569 !important;line-height:1.55 !important;margin-top:3px !important;}",
+        "#mc-rapor-3a .mc3a-teacher-box{background:#ffffff !important;border:3px solid #bae6fd !important;border-radius:18px !important;box-shadow:0 6px 0 #cfe7f7 !important;overflow:hidden !important;margin-bottom:18px !important;}",
+        "#mc-rapor-3a .mc3a-pesan-mustafa{background:linear-gradient(135deg,#f0f9ff 0%,#e0f2fe 100%) !important;border-bottom:2.5px dashed #bae6fd !important;padding:16px 18px !important;cursor:pointer !important;transition:filter 0.14s ease !important;}",
+        "#mc-rapor-3a .mc3a-catatan-wali{background:linear-gradient(135deg,#f0fdf4 0%,#dcfce7 100%) !important;padding:16px 18px !important;cursor:pointer !important;transition:filter 0.14s ease !important;}",
+        "#mc-rapor-3a .mc3a-pesan-mustafa:hover,#mc-rapor-3a .mc3a-catatan-wali:hover{filter:brightness(0.99) !important;}",
+        "#mc-rapor-3a .mc3a-pesan-label{font-size:12.5px !important;font-weight:700 !important;letter-spacing:0.4px !important;color:#0369a1 !important;text-transform:uppercase !important;margin-bottom:7px !important;display:inline-flex !important;align-items:center !important;gap:6px !important;background:rgba(255,255,255,0.88) !important;border:2px solid #bae6fd !important;border-radius:10px !important;padding:4px 10px !important;}",
+        "#mc-rapor-3a .mc3a-catatan-label{font-size:12.5px !important;font-weight:700 !important;letter-spacing:0.4px !important;color:#15803d !important;text-transform:uppercase !important;margin-bottom:7px !important;display:inline-flex !important;align-items:center !important;gap:6px !important;background:rgba(255,255,255,0.9) !important;border:2px solid #86efac !important;border-radius:10px !important;padding:4px 10px !important;}",
+        "#mc-rapor-3a .mc3a-pesan-quote{font-size:14.2px !important;font-weight:600 !important;color:#1e293b !important;line-height:1.65 !important;}",
+        "#mc-rapor-3a .mc3a-subj-grid{display:grid !important;grid-template-columns:repeat(auto-fill,minmax(min(100%,176px),1fr)) !important;gap:12px !important;margin-bottom:18px !important;}",
+        "#mc-rapor-3a .mc3a-subj-card{background:#ffffff !important;border:3px solid #2b3a4a !important;border-radius:15px !important;padding:12px !important;box-shadow:inset 3px 3px 0 #ffffff,inset -3px -3px 0 #e6eef5,0 5px 0 #2b3a4a !important;transition:transform 0.14s ease !important;cursor:pointer !important;min-width:0 !important;}",
+        "#mc-rapor-3a .mc3a-subj-card:hover{transform:translateY(-4px) scale(1.015) !important;}",
+        "#mc-rapor-3a .mc3a-subj-card:active{transform:translateY(1px) scale(0.98) !important;}",
+        "#mc-rapor-3a .mc3a-subj-head{display:flex !important;align-items:center !important;justify-content:space-between !important;gap:8px !important;margin-bottom:8px !important;}",
+        "#mc-rapor-3a .mc3a-subj-ico{width:40px !important;height:40px !important;flex-shrink:0 !important;border:2.5px solid #2b3a4a !important;border-radius:10px !important;display:flex !important;align-items:center !important;justify-content:center !important;box-shadow:inset 2px 2px 0 rgba(255,255,255,0.55) !important;}",
+        "#mc-rapor-3a .mc3a-subj-score{font-family:'VT323',monospace !important;font-size:37px !important;line-height:0.85 !important;font-weight:700 !important;color:#1e293b !important;}",
+        "#mc-rapor-3a .mc3a-subj-name{font-size:13.5px !important;font-weight:700 !important;color:#1e293b !important;line-height:1.2 !important;}",
+        "#mc-rapor-3a .mc3a-subj-tag{display:inline-block !important;font-size:10.5px !important;font-weight:700 !important;padding:2px 7px !important;border-radius:6px !important;background:#f1f5f9 !important;color:#475569 !important;margin-top:3px !important;}",
+        "#mc-rapor-3a .mc3a-bar-mini{height:10px !important;background:#e2e8f0 !important;border:2px solid #2b3a4a !important;border-radius:6px !important;overflow:hidden !important;margin:8px 0 6px 0 !important;width:100% !important;}",
+        "#mc-rapor-3a .mc3a-bar-fill{height:100% !important;transition:width 0.5s ease !important;}",
+        "#mc-rapor-3a .mc3a-subj-foot{display:flex !important;justify-content:space-between !important;align-items:center !important;gap:4px !important;flex-wrap:wrap !important;font-size:11.5px !important;font-weight:700 !important;color:#64748b !important;}",
+        "#mc-rapor-3a .mc3a-box-white{background:#ffffff !important;border:3px solid #2b3a4a !important;border-radius:16px !important;padding:15px !important;box-shadow:0 5px 0 #cbd5e1 !important;min-width:0 !important;}",
+        "#mc-rapor-3a .mc3a-bars{display:flex !important;flex-direction:column !important;gap:9px !important;}",
+        "#mc-rapor-3a .mc3a-bar-row{display:grid !important;grid-template-columns:116px minmax(0,1fr) 50px !important;align-items:center !important;gap:9px !important;}",
+        "#mc-rapor-3a .mc3a-bar-lbl{font-size:12px !important;font-weight:700 !important;color:#334155 !important;text-align:right !important;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;}",
+        "#mc-rapor-3a .mc3a-bar-trk{height:20px !important;background:#e2e8f0 !important;border:2px solid #2b3a4a !important;border-radius:8px !important;position:relative !important;overflow:hidden !important;width:100% !important;}",
+        "#mc-rapor-3a .mc3a-bar-st{height:100% !important;border-radius:5px !important;transition:width 0.5s ease !important;}",
+        "#mc-rapor-3a .mc3a-bar-avg{position:absolute !important;top:0 !important;bottom:0 !important;width:3px !important;background:#ef4444 !important;z-index:3 !important;}",
+        "#mc-rapor-3a .mc3a-bar-val{font-family:'VT323',monospace !important;font-size:21px !important;font-weight:700 !important;color:#1e293b !important;text-align:right !important;}",
+        "#mc-rapor-3a .mc3a-tscroll{display:block !important;width:100% !important;overflow-x:auto !important;border:3px solid #2b3a4a !important;border-radius:14px !important;background:#ffffff !important;-webkit-overflow-scrolling:touch !important;}",
+        "#mc-rapor-3a table.mc3a-table{display:table !important;width:100% !important;border-collapse:collapse !important;border-spacing:0 !important;margin:0 !important;font-size:13px !important;color:#1e293b !important;background:#ffffff !important;}",
+        "#mc-rapor-3a table.mc3a-table thead{display:table-header-group !important;}",
+        "#mc-rapor-3a table.mc3a-table tbody{display:table-row-group !important;}",
+        "#mc-rapor-3a table.mc3a-table tfoot{display:table-footer-group !important;}",
+        "#mc-rapor-3a table.mc3a-table tr{display:table-row !important;}",
+        "#mc-rapor-3a table.mc3a-table th{display:table-cell !important;background:#2563eb !important;color:#ffffff !important;font-weight:700 !important;padding:9px 7px !important;border:1.5px solid #1d4ed8 !important;text-align:center !important;vertical-align:middle !important;white-space:nowrap !important;font-size:12px !important;}",
+        "#mc-rapor-3a table.mc3a-table th.mc3a-th-sub{background:#3b82f6 !important;font-size:11.5px !important;}",
+        "#mc-rapor-3a table.mc3a-table td{display:table-cell !important;padding:8px 7px !important;border:1px solid #dbeafe !important;text-align:center !important;vertical-align:middle !important;font-weight:600 !important;white-space:nowrap !important;color:#1e293b !important;}",
+        "#mc-rapor-3a table.mc3a-table td.mc3a-td-name{text-align:left !important;font-weight:700 !important;color:#0f172a !important;min-width:190px !important;}",
+        "#mc-rapor-3a table.mc3a-table tbody tr{cursor:pointer !important;transition:background 0.1s ease !important;}",
+        "#mc-rapor-3a table.mc3a-table tbody tr:nth-child(even){background:#f8fbff !important;}",
+        "#mc-rapor-3a table.mc3a-table tbody tr:hover{background:#fef9c3 !important;}",
+        "#mc-rapor-3a table.mc3a-table tbody tr.mc3a-row-active{background:#dcfce7 !important;box-shadow:inset 4px 0 0 #10b981 !important;}",
+        "#mc-rapor-3a table.mc3a-table tfoot td{background:#bae6fd !important;color:#0c4a6e !important;font-weight:700 !important;border:2px solid #0284c7 !important;padding:10px 7px !important;}",
+        "#mc-rapor-3a .mc3a-two-col{display:grid !important;grid-template-columns:minmax(0,1.15fr) minmax(0,0.85fr) !important;gap:14px !important;}",
+        "#mc-rapor-3a .mc3a-quest-grid{display:grid !important;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr)) !important;gap:10px !important;}",
+        "#mc-rapor-3a .mc3a-quest-item{background:#ffffff !important;border:3px solid #93c5fd !important;border-radius:14px !important;padding:11px 13px !important;}",
+        "#mc-rapor-3a input[type='range'].mc3a-range{width:100% !important;accent-color:#10b981 !important;cursor:pointer !important;margin:7px 0 2px 0 !important;padding:0 !important;border:0 !important;background:transparent !important;}",
+        "#mc-rapor-3a .mc3a-game-modes{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:12px !important;margin-top:12px !important;}",
+        "#mc-rapor-3a .mc3a-mode-card{position:relative !important;display:flex !important;flex-direction:column !important;align-items:center !important;justify-content:space-between !important;gap:10px !important;text-align:center !important;background:#ffffff !important;border:3px solid #2b3a4a !important;border-radius:16px !important;padding:18px 14px !important;box-shadow:inset 3px 3px 0 #ffffff,inset -3px -3px 0 #e2ecf5,0 6px 0 #2b3a4a !important;cursor:pointer !important;transition:transform 0.14s ease !important;}",
+        "#mc-rapor-3a .mc3a-mode-card.mc3a-mode-featured{background:linear-gradient(180deg,#ecfdf5 0%,#fefce8 100%) !important;border-color:#059669 !important;box-shadow:inset 3px 3px 0 #ffffff,inset -3px -3px 0 #a7f3d0,0 6px 0 #065f46 !important;}",
+        "#mc-rapor-3a .mc3a-mode-ribbon{position:absolute !important;top:8px !important;right:8px !important;background:#f43f5e !important;color:#ffffff !important;font-family:'Silkscreen',monospace !important;font-size:9.5px !important;font-weight:700 !important;padding:3px 7px !important;border-radius:8px !important;border:2px solid #2b3a4a !important;}",
+        "#mc-rapor-3a .mc3a-mode-card:hover{transform:translateY(-4px) scale(1.015) !important;}",
+        "#mc-rapor-3a .mc3a-adv-layout{display:grid !important;grid-template-columns:minmax(0,1.25fr) minmax(0,0.85fr) !important;gap:14px !important;align-items:start !important;}",
+        "#mc-rapor-3a .mc3a-adv-board-wrap{background:#3a5a40 !important;border:4px solid #2b3a4a !important;border-radius:18px !important;padding:10px !important;box-shadow:inset 0 3px 0 rgba(255,255,255,0.22),0 6px 0 #2b3a4a !important;}",
+        "#mc-rapor-3a .mc3a-adv-log{background:#fffbeb !important;border:2.5px solid #f59e0b !important;border-radius:12px !important;padding:8px 12px !important;margin-bottom:10px !important;font-size:13px !important;font-weight:700 !important;color:#78350f !important;line-height:1.35 !important;}",
+        "#mc-rapor-3a .mc3a-adv-grid{display:grid !important;grid-template-columns:repeat(7,minmax(0,1fr)) !important;gap:4px !important;width:100% !important;}",
+        "#mc-rapor-3a .mc3a-tile{position:relative !important;aspect-ratio:1 / 1 !important;width:100% !important;border-radius:9px !important;border:2px solid rgba(43,58,74,0.3) !important;display:flex !important;align-items:center !important;justify-content:center !important;font-size:clamp(18px,3.2vw,28px) !important;line-height:1 !important;user-select:none !important;cursor:pointer !important;padding:0 !important;transition:transform 0.1s ease,filter 0.12s ease !important;overflow:hidden !important;}",
+        "#mc-rapor-3a .mc3a-tile:active{transform:scale(0.94) !important;}",
+        "#mc-rapor-3a .mc3a-tile-g1{background:linear-gradient(180deg,#86ef68 0%,#67d94a 100%) !important;box-shadow:inset 0 -3px 0 rgba(34,139,34,0.28) !important;}",
+        "#mc-rapor-3a .mc3a-tile-g2{background:linear-gradient(180deg,#7ce65e 0%,#5ccf40 100%) !important;box-shadow:inset 0 -3px 0 rgba(34,139,34,0.28) !important;}",
+        "#mc-rapor-3a .mc3a-tile-tree{background:linear-gradient(180deg,#3f8f3b 0%,#2d6a2e 100%) !important;border-color:#1b4332 !important;cursor:default !important;}",
+        "#mc-rapor-3a .mc3a-tile-water{background:linear-gradient(180deg,#38bdf8 0%,#0284c7 100%) !important;border-color:#0369a1 !important;box-shadow:inset 0 3px 0 rgba(255,255,255,0.35) !important;cursor:default !important;}",
+        "#mc-rapor-3a .mc3a-tile-bridge{background:repeating-linear-gradient(90deg,#d99b66 0 10px,#b87942 10px 12px) !important;border-color:#78350f !important;box-shadow:inset 0 2px 0 #fde68a !important;}",
+        "#mc-rapor-3a .mc3a-tile-portal-lock{background:linear-gradient(135deg,#cbd5e1 0%,#94a3b8 100%) !important;border-color:#475569 !important;}",
+        "#mc-rapor-3a .mc3a-tile-portal-open{background:linear-gradient(135deg,#a855f7 0%,#06b6d4 100%) !important;border-color:#fde047 !important;box-shadow:0 0 12px rgba(168,85,247,0.65) !important;}",
+        "#mc-rapor-3a .mc3a-tile-near{box-shadow:inset 0 0 0 2.5px rgba(255,255,255,0.78) !important;}",
+        "#mc-rapor-3a .mc3a-hero-spr{display:flex !important;align-items:center !important;justify-content:center !important;width:86% !important;height:86% !important;background:#fffbeb !important;border:2.5px solid #f59e0b !important;border-radius:8px !important;box-shadow:0 3px 0 rgba(30,41,59,0.4) !important;animation:mc3a-float 1.6s ease-in-out infinite !important;}",
+        "#mc-rapor-3a .mc3a-slime-spr{display:inline-block !important;animation:mc3a-slime 1s ease-in-out infinite !important;filter:drop-shadow(0 2px 0 rgba(20,83,45,0.45)) !important;}",
+        "#mc-rapor-3a .mc3a-gem-spr{display:inline-block !important;animation:mc3a-float 1.8s ease-in-out infinite !important;}",
+        "#mc-rapor-3a .mc3a-portal-spr{display:inline-block !important;animation:mc3a-portal 1.5s ease-in-out infinite !important;}",
+        "#mc-rapor-3a .mc3a-adv-side{display:flex !important;flex-direction:column !important;gap:12px !important;}",
+        "#mc-rapor-3a .mc3a-dpad-box{background:#ffffff !important;border:3px solid #2b3a4a !important;border-radius:16px !important;padding:14px !important;text-align:center !important;box-shadow:0 5px 0 #cbd5e1 !important;}",
+        "#mc-rapor-3a .mc3a-dpad-grid{display:grid !important;grid-template-columns:repeat(3,56px) !important;grid-template-rows:repeat(3,48px) !important;gap:7px !important;justify-content:center !important;margin:10px auto 8px auto !important;}",
+        "#mc-rapor-3a .mc3a-dpad-btn{width:100% !important;height:100% !important;display:flex !important;align-items:center !important;justify-content:center !important;font-size:22px !important;background:linear-gradient(180deg,#38bdf8 0%,#0284c7 100%) !important;color:#ffffff !important;border:3px solid #2b3a4a !important;border-radius:12px !important;box-shadow:inset 2px 2px 0 rgba(255,255,255,0.5),0 4px 0 #2b3a4a !important;cursor:pointer !important;transition:transform 0.08s ease !important;}",
+        "#mc-rapor-3a .mc3a-dpad-btn:active{transform:translateY(3px) scale(0.95) !important;}",
+        "#mc-rapor-3a .mc3a-dpad-center{display:flex !important;align-items:center !important;justify-content:center !important;background:#fef9c3 !important;border:2.5px dashed #f59e0b !important;border-radius:12px !important;font-size:19px !important;}",
+        "#mc-rapor-3a .mc3a-legend-grid{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:6px !important;font-size:12px !important;font-weight:700 !important;color:#334155 !important;text-align:left !important;}",
+        "#mc-rapor-3a .mc3a-legend-item{display:flex !important;align-items:center !important;gap:5px !important;background:#f8fafc !important;border:1.5px solid #e2e8f0 !important;border-radius:8px !important;padding:5px 7px !important;}",
+        "#mc-rapor-3a .mc3a-adv-quest-box{background:linear-gradient(135deg,#fffbeb 0%,#f0f9ff 100%) !important;border:4px solid #f59e0b !important;border-radius:18px !important;padding:16px !important;margin-bottom:14px !important;box-shadow:0 6px 0 #d97706 !important;animation:mc3a-reveal 0.24s ease-out !important;}",
+        "#mc-rapor-3a .mc3a-mode-ico{width:64px !important;height:64px !important;border-radius:16px !important;border:3px solid #2b3a4a !important;display:flex !important;align-items:center !important;justify-content:center !important;font-size:32px !important;box-shadow:0 4px 0 rgba(43,58,74,0.22) !important;}",
+        "#mc-rapor-3a .mc3a-mode-title{font-family:'Silkscreen',monospace !important;font-size:13.5px !important;font-weight:700 !important;color:#1e293b !important;line-height:1.3 !important;}",
+        "#mc-rapor-3a .mc3a-mode-desc{font-size:13px !important;color:#475569 !important;font-weight:600 !important;line-height:1.45 !important;}",
+        "#mc-rapor-3a .mc3a-game-hud{display:flex !important;flex-wrap:wrap !important;align-items:center !important;justify-content:space-between !important;gap:10px !important;background:linear-gradient(135deg,#0ea5e9 0%,#6366f1 100%) !important;border:3px solid #2b3a4a !important;border-radius:16px !important;padding:12px 15px !important;color:#ffffff !important;margin-bottom:14px !important;box-shadow:0 5px 0 #2b3a4a !important;}",
+        "#mc-rapor-3a .mc3a-hud-pills{display:flex !important;flex-wrap:wrap !important;gap:7px !important;align-items:center !important;}",
+        "#mc-rapor-3a .mc3a-hud-pill{display:inline-flex !important;align-items:center !important;gap:5px !important;background:rgba(255,255,255,0.22) !important;border:2px solid rgba(255,255,255,0.65) !important;border-radius:10px !important;padding:5px 10px !important;font-size:12.5px !important;font-weight:700 !important;color:#ffffff !important;}",
+        "#mc-rapor-3a .mc3a-q-card{background:#ffffff !important;border:3px solid #2b3a4a !important;border-radius:18px !important;padding:18px !important;box-shadow:0 6px 0 #cfe3f5 !important;animation:mc3a-reveal 0.25s ease-out !important;}",
+        "#mc-rapor-3a .mc3a-q-story{background:linear-gradient(135deg,#f0f9ff 0%,#fefce8 100%) !important;border:2.5px dashed #38bdf8 !important;border-radius:14px !important;padding:13px 15px !important;font-size:14.5px !important;font-weight:600 !important;color:#1e293b !important;line-height:1.58 !important;margin-bottom:13px !important;display:flex !important;align-items:flex-start !important;gap:11px !important;}",
+        "#mc-rapor-3a .mc3a-q-text{font-size:clamp(15px,2.1vw,18px) !important;font-weight:700 !important;color:#0f172a !important;margin-bottom:14px !important;line-height:1.42 !important;}",
+        "#mc-rapor-3a .mc3a-opts-grid{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:10px !important;}",
+        "#mc-rapor-3a .mc3a-opt-btn{display:flex !important;align-items:center !important;gap:10px !important;width:100% !important;text-align:left !important;padding:12px 14px !important;background:#f8fafc !important;border:3px solid #94a3b8 !important;border-radius:14px !important;box-shadow:0 4px 0 #cbd5e1 !important;font-family:'Fredoka',sans-serif !important;font-size:14.5px !important;font-weight:700 !important;color:#1e293b !important;cursor:pointer !important;transition:transform 0.12s ease,background 0.14s ease !important;min-height:54px !important;line-height:1.3 !important;}",
+        "#mc-rapor-3a .mc3a-opt-btn:hover:not(:disabled){background:#fffbeb !important;border-color:#f59e0b !important;transform:translateY(-2px) !important;}",
+        "#mc-rapor-3a .mc3a-opt-btn:disabled{cursor:default !important;}",
+        "#mc-rapor-3a .mc3a-opt-key{width:30px !important;height:30px !important;flex-shrink:0 !important;border-radius:9px !important;background:#e0f2fe !important;border:2px solid #38bdf8 !important;color:#0369a1 !important;display:inline-flex !important;align-items:center !important;justify-content:center !important;font-family:'Silkscreen',monospace !important;font-size:12px !important;}",
+        "#mc-rapor-3a .mc3a-opt-btn.mc3a-opt-ok{background:#dcfce7 !important;border-color:#10b981 !important;box-shadow:0 4px 0 #10b981 !important;color:#065f46 !important;}",
+        "#mc-rapor-3a .mc3a-opt-btn.mc3a-opt-ok .mc3a-opt-key{background:#10b981 !important;border-color:#047857 !important;color:#ffffff !important;}",
+        "#mc-rapor-3a .mc3a-opt-btn.mc3a-opt-no{background:#ffe4e6 !important;border-color:#f43f5e !important;box-shadow:0 4px 0 #f43f5e !important;color:#9f1239 !important;}",
+        "#mc-rapor-3a .mc3a-opt-btn.mc3a-opt-no .mc3a-opt-key{background:#f43f5e !important;border-color:#be123c !important;color:#ffffff !important;}",
+        "#mc-rapor-3a .mc3a-fb-box{margin-top:14px !important;padding:13px 15px !important;border-radius:14px !important;border:3px solid #2b3a4a !important;display:flex !important;flex-wrap:wrap !important;align-items:center !important;justify-content:space-between !important;gap:12px !important;animation:mc3a-pop 0.2s ease-out !important;}",
+        "#mc-rapor-3a .mc3a-fb-ok{background:#ecfdf5 !important;border-color:#10b981 !important;color:#065f46 !important;}",
+        "#mc-rapor-3a .mc3a-fb-no{background:#fff7ed !important;border-color:#fb923c !important;color:#9a3412 !important;}",
+        "#mc-rapor-3a .mc3a-result-box{background:linear-gradient(135deg,#ecfeff 0%,#fef9c3 52%,#fce7f3 100%) !important;border:4px solid #2b3a4a !important;border-radius:18px !important;padding:24px 18px !important;text-align:center !important;box-shadow:0 6px 0 #2b3a4a !important;animation:mc3a-reveal 0.3s ease-out !important;}",
+        "#mc-rapor-3a .mc3a-footer{position:relative !important;z-index:2 !important;background:#2b3a4a !important;color:#e0f2fe !important;text-align:center !important;padding:12px 16px !important;font-size:12.5px !important;font-weight:600 !important;border-top:3px solid #1e293b !important;}",
+        "#mc3a-toast-global{position:fixed !important;bottom:20px !important;left:50% !important;transform:translate3d(-50%,120px,0) !important;background:#1e293b !important;color:#fef08a !important;border:3px solid #fde047 !important;border-radius:14px !important;padding:10px 18px !important;font-family:'Fredoka',sans-serif !important;font-weight:700 !important;font-size:14px !important;box-shadow:0 10px 24px rgba(15,23,42,0.35) !important;z-index:2147483647 !important;opacity:0 !important;pointer-events:none !important;transition:transform 0.28s cubic-bezier(0.22,1,0.36,1),opacity 0.28s ease !important;max-width:calc(100vw - 28px) !important;text-align:center !important;line-height:1.35 !important;}",
+        "#mc3a-toast-global.mc3a-show{transform:translate3d(-50%,0,0) !important;opacity:1 !important;}",
+        ".mc3a-spark-el{position:fixed !important;pointer-events:none !important;font-size:19px !important;z-index:2147483646 !important;user-select:none !important;will-change:transform,opacity !important;animation:mc3a-sparkle 0.82s cubic-bezier(0.16,1,0.3,1) forwards !important;}",
+        /* ADAPTIF BERBASIS LEBAR KONTAINER (PENTING UNTUK KOLOM SEMPIT BLOGGER DI DESKTOP!) */
+        "#mc-rapor-3a.mc3a-w-md .mc3a-profile-grid,#mc-rapor-3a.mc3a-w-md .mc3a-insight-grid,#mc-rapor-3a.mc3a-w-md .mc3a-two-col,#mc-rapor-3a.mc3a-w-md .mc3a-adv-layout{grid-template-columns:1fr !important;}",
+        "#mc-rapor-3a.mc3a-w-md .mc3a-game-modes{grid-template-columns:1fr !important;}",
+        "#mc-rapor-3a.mc3a-w-md .mc3a-profile-grid{text-align:center !important;}",
+        "#mc-rapor-3a.mc3a-w-md .mc3a-meta{justify-content:center !important;}",
+        "#mc-rapor-3a.mc3a-w-md .mc3a-xp-box{margin:12px auto 0 auto !important;}",
+        "#mc-rapor-3a.mc3a-w-md .mc3a-stats-duo{grid-template-columns:repeat(2,minmax(0,1fr)) !important;max-width:340px !important;margin:0 auto !important;width:100% !important;}",
+        "#mc-rapor-3a.mc3a-w-sm{border-radius:14px !important;border-width:3px !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-wrap{padding:10px !important;}",
+        "#mc-rapor-3a.mc3a-w-sm.mc3a-is-start .mc3a-wrap{padding:0 !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-start-overlay{padding:44px 14px 22px 14px !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-btn-start{width:100% !important;max-width:320px !important;min-width:0 !important;padding:14px 22px !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-hero{padding:38px 13px 16px 13px !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-banner-wrap{border-width:3px !important;border-radius:14px !important;margin-bottom:12px !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-bee-wrap,#mc-rapor-3a.mc3a-w-sm .mc3a-celestial{display:none !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-controls{width:100% !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-controls .mc3a-btn{flex:1 1 115px !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-hotbar{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:7px !important;padding:7px !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-hotbar .mc3a-tab:last-child{grid-column:1 / -1 !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-opts-grid{grid-template-columns:1fr !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-tab{font-size:12px !important;padding:8px 4px !important;min-height:54px !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-panel{padding:13px !important;border-radius:14px !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-subj-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:9px !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-bar-row{grid-template-columns:86px minmax(0,1fr) 44px !important;gap:6px !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-bar-lbl{font-size:11px !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-bar-val{font-size:18px !important;}",
+        "#mc-rapor-3a.mc3a-w-sm .mc3a-picker-single .mc3a-btn{width:100% !important;}",
+        "#mc-rapor-3a.mc3a-w-xs .mc3a-brand{flex-direction:column !important;align-items:flex-start !important;gap:10px !important;}",
+        "#mc-rapor-3a.mc3a-w-xs .mc3a-logo-box{width:54px !important;height:54px !important;}",
+        "#mc-rapor-3a.mc3a-w-xs .mc3a-subj-card{padding:10px !important;}",
+        "#mc-rapor-3a.mc3a-w-xs .mc3a-subj-score{font-size:31px !important;}",
+        "#mc-rapor-3a.mc3a-w-xs .mc3a-stat-v{font-size:26px !important;}",
+        "#mc-rapor-3a.mc3a-w-xs .mc3a-bar-row{grid-template-columns:72px minmax(0,1fr) 38px !important;}",
+        "#mc-rapor-3a.mc3a-w-xs .mc3a-achieve-pill{font-size:12.5px !important;padding:7px 11px !important;}",
+        "#mc-rapor-3a.mc3a-w-xxs .mc3a-subj-grid,#mc-rapor-3a.mc3a-w-xxs .mc3a-stats-trio{grid-template-columns:1fr !important;}",
+        "@media (max-width:840px){#mc-rapor-3a .mc3a-profile-grid,#mc-rapor-3a .mc3a-insight-grid,#mc-rapor-3a .mc3a-two-col,#mc-rapor-3a .mc3a-game-modes,#mc-rapor-3a .mc3a-adv-layout{grid-template-columns:1fr !important;}#mc-rapor-3a .mc3a-profile-grid{text-align:center !important;}#mc-rapor-3a .mc3a-meta{justify-content:center !important;}#mc-rapor-3a .mc3a-xp-box{margin:12px auto 0 auto !important;}#mc-rapor-3a .mc3a-stats-duo{grid-template-columns:repeat(2,minmax(0,1fr)) !important;max-width:340px !important;margin:0 auto !important;width:100% !important;}}",
+        "@media (max-width:600px){#mc-rapor-3a{border-radius:14px !important;border-width:3px !important;}#mc-rapor-3a .mc3a-wrap{padding:10px !important;}#mc-rapor-3a .mc3a-bee-wrap,#mc-rapor-3a .mc3a-celestial{display:none !important;}#mc-rapor-3a .mc3a-hotbar{grid-template-columns:repeat(2,minmax(0,1fr)) !important;}#mc-rapor-3a .mc3a-hotbar .mc3a-tab:last-child{grid-column:1 / -1 !important;}#mc-rapor-3a .mc3a-opts-grid{grid-template-columns:1fr !important;}#mc-rapor-3a .mc3a-subj-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;}}",
+        "#mc-rapor-3a .mc3a-hidden,#mc-rapor-3a #mc3a-start-screen.mc3a-hidden,#mc-rapor-3a #mc3a-app-content.mc3a-hidden{display:none !important;visibility:hidden !important;}"
+      ].join("");
+      var stEl = document.createElement("style");
+      stEl.id = STYLE_ID;
+      stEl.type = "text/css";
+      stEl.appendChild(document.createTextNode(css));
+      head.appendChild(stEl);
+    }
+  }
+  function esc(str) {
+    return String(str == null ? "" : str)
+      .split(AMP).join(AMP + "amp;")
+      .split(LT).join(AMP + "lt;")
+      .split(GT).join(AMP + "gt;")
+      .split('"').join(AMP + "quot;");
+  }
+  function fmtComma(num) {
+    return Number(num).toFixed(2).replace(".", ",");
+  }
+  function playSfx(type) {
+    if (!state.sfxOn) return;
+    try {
+      var Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return;
+      if (!audioCtx) audioCtx = new Ctx();
+      if (audioCtx.state === "suspended") audioCtx.resume();
+      var now = audioCtx.currentTime;
+      var notes = type === "levelup"
+        ? [523.25, 659.25, 783.99, 1046.5]
+        : type === "xp"
+          ? [740, 987.77]
+          : [440, 554.37];
+      for (var i = 0; i < notes.length; i++) {
+        var osc = audioCtx.createOscillator();
+        var gain = audioCtx.createGain();
+        osc.type = type === "click" ? "triangle" : "square";
+        osc.frequency.setValueAtTime(notes[i], now + i * 0.065);
+        gain.gain.setValueAtTime(0.06, now + i * 0.065);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.065 + 0.14);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now + i * 0.065);
+        osc.stop(now + i * 0.065 + 0.15);
+      }
+    } catch (e) {}
+  }
+  function ensureToast() {
+    var el = document.getElementById(TOAST_ID);
+    if (!el) {
+      el = document.createElement("div");
+      el.id = TOAST_ID;
+      el.setAttribute("role", "status");
+      el.setAttribute("aria-live", "polite");
+      (document.body || document.documentElement).appendChild(el);
+    }
+    return el;
+  }
+  function showToast(msg) {
+    var el = ensureToast();
+    el.textContent = msg;
+    el.classList.add("mc3a-show");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      el.classList.remove("mc3a-show");
+    }, 2400);
+  }
+  function burstCute(x, y, count) {
+    var host = document.body || document.documentElement;
+    if (!host) return;
+    var icons = [E.star, E.spark, E.dia, E.yHeart, E.flower, E.bolt, E.party, E.pHeart];
+    var total = count || 10;
+    for (var i = 0; i < total; i++) {
+      var sp = document.createElement("span");
+      sp.className = "mc3a-spark-el";
+      sp.textContent = icons[i % icons.length];
+      var ang = (Math.PI * 2 * i) / total + Math.random() * 0.35;
+      var d = 40 + Math.random() * 68;
+      sp.style.left = x + "px";
+      sp.style.top = y + "px";
+      sp.style.setProperty("--dx", Math.round(Math.cos(ang) * d) + "px");
+      sp.style.setProperty("--dy", Math.round(Math.sin(ang) * d - 24) + "px");
+      host.appendChild(sp);
+      (function (node) {
+        setTimeout(function () {
+          if (node && node.parentNode) node.parentNode.removeChild(node);
+        }, 840);
+      })(sp);
+    }
+  }
+  function getStudent(no) {
+    if (!no) return null;
+    for (var i = 0; i < STUDENTS.length; i++) {
+      if (STUDENTS[i].no === no) return STUDENTS[i];
+    }
+    return null;
+  }
+  function getTier(avgNum) {
+    if (avgNum >= 92) return { name: "Diamond Legend", icon: E.dia, cls: "mc3a-t-dia" };
+    if (avgNum >= 88) return { name: "Emerald Master", icon: E.gHeart, cls: "mc3a-t-eme" };
+    if (avgNum >= 82) return { name: "Gold Knight", icon: E.glowStar, cls: "mc3a-t-gld" };
+    return { name: "Iron Explorer", icon: E.shield, cls: "mc3a-t-irn" };
+  }
+  function barGrad(val) {
+    if (val >= 95) return "linear-gradient(90deg, #06b6d4 0%, #3b82f6 100%)";
+    if (val >= 88) return "linear-gradient(90deg, #22c55e 0%, #10b981 100%)";
+    if (val >= 80) return "linear-gradient(90deg, #facc15 0%, #f59e0b 100%)";
+    return "linear-gradient(90deg, #fb923c 0%, #f43f5e 100%)";
+  }
+  function svgBox(w, h, vb, inner) {
+    return '\u003csvg width="' + w + '" height="' + h + '" viewBox="' + vb + '" shape-rendering="crispEdges" aria-hidden="true" style="width:' + w + 'px !important;height:' + h + 'px !important;"\u003e' + inner + '\u003c/svg\u003e';
+  }
+  function renderSubjIcon(type) {
+    var icons = {
+      lantern: '\u003crect x="5" y="2" width="6" height="2" fill="#334155"/\u003e\u003crect x="4" y="4" width="8" height="9" fill="#0f766e"/\u003e\u003crect x="6" y="6" width="4" height="5" fill="#fef08a"/\u003e\u003crect x="5" y="13" width="6" height="2" fill="#334155"/\u003e',
+      shield: '\u003crect x="3" y="2" width="10" height="8" fill="#f43f5e"/\u003e\u003crect x="4" y="10" width="8" height="2" fill="#e11d48"/\u003e\u003crect x="6" y="12" width="4" height="2" fill="#be123c"/\u003e\u003crect x="7" y="4" width="2" height="5" fill="#fde047"/\u003e\u003crect x="5" y="6" width="6" height="2" fill="#fde047"/\u003e',
+      book: '\u003crect x="3" y="2" width="10" height="12" fill="#ea580c"/\u003e\u003crect x="5" y="3" width="7" height="10" fill="#fff7ed"/\u003e\u003crect x="6" y="5" width="5" height="1" fill="#fb923c"/\u003e\u003crect x="6" y="7" width="5" height="1" fill="#fb923c"/\u003e\u003crect x="6" y="9" width="4" height="1" fill="#fb923c"/\u003e',
+      diamond: '\u003crect x="6" y="2" width="4" height="2" fill="#67e8f9"/\u003e\u003crect x="4" y="4" width="8" height="3" fill="#22d3ee"/\u003e\u003crect x="3" y="7" width="10" height="2" fill="#06b6d4"/\u003e\u003crect x="5" y="9" width="6" height="3" fill="#0891b2"/\u003e\u003crect x="7" y="12" width="2" height="2" fill="#0e7490"/\u003e',
+      grass: '\u003crect x="2" y="4" width="12" height="4" fill="#65a30d"/\u003e\u003crect x="3" y="7" width="3" height="2" fill="#4d7c0f"/\u003e\u003crect x="9" y="7" width="3" height="2" fill="#4d7c0f"/\u003e\u003crect x="2" y="8" width="12" height="6" fill="#a16207"/\u003e\u003crect x="6" y="2" width="4" height="2" fill="#84cc16"/\u003e',
+      paint: '\u003crect x="3" y="3" width="10" height="10" fill="#e9d5ff"/\u003e\u003crect x="5" y="5" width="2" height="2" fill="#f43f5e"/\u003e\u003crect x="9" y="5" width="2" height="2" fill="#3b82f6"/\u003e\u003crect x="5" y="9" width="2" height="2" fill="#eab308"/\u003e\u003crect x="9" y="9" width="2" height="2" fill="#22c55e"/\u003e',
+      apple: '\u003crect x="7" y="2" width="2" height="3" fill="#65a30d"/\u003e\u003crect x="4" y="5" width="8" height="7" fill="#ef4444"/\u003e\u003crect x="5" y="12" width="6" height="2" fill="#dc2626"/\u003e\u003crect x="5" y="6" width="2" height="2" fill="#fecaca"/\u003e',
+      compass: '\u003crect x="3" y="3" width="10" height="10" fill="#2563eb"/\u003e\u003crect x="5" y="5" width="6" height="6" fill="#eff6ff"/\u003e\u003crect x="7" y="5" width="2" height="3" fill="#ef4444"/\u003e\u003crect x="7" y="8" width="2" height="3" fill="#1e293b"/\u003e',
+      emerald: '\u003crect x="6" y="2" width="4" height="2" fill="#5eead4"/\u003e\u003crect x="4" y="4" width="8" height="8" fill="#14b8a6"/\u003e\u003crect x="6" y="6" width="4" height="4" fill="#99f6e4"/\u003e\u003crect x="6" y="12" width="4" height="2" fill="#0f766e"/\u003e',
+      boat: '\u003crect x="2" y="8" width="12" height="4" fill="#b45309"/\u003e\u003crect x="4" y="12" width="8" height="2" fill="#78350f"/\u003e\u003crect x="7" y="3" width="2" height="5" fill="#334155"/\u003e\u003crect x="9" y="3" width="4" height="3" fill="#fde047"/\u003e'
+    };
+    return svgBox(26, 26, "0 0 16 16", icons[type] || icons.diamond);
+  }
+  function renderAvatar(st, size) {
+    var palettes = [
+      { hair: "#5b3a29", skin: "#fbd1b7", eye: "#1e3a8a", shirt: "#38bdf8", cheek: "#fda4af" },
+      { hair: "#c2410c", skin: "#fde0c8", eye: "#065f46", shirt: "#34d399", cheek: "#f9a8d4" },
+      { hair: "#312e81", skin: "#fce1cc", eye: "#7c3aed", shirt: "#f472b6", cheek: "#fb7185" },
+      { hair: "#713f12", skin: "#f8caa8", eye: "#0369a1", shirt: "#facc15", cheek: "#fda4af" },
+      { hair: "#1e293b", skin: "#fbd6bc", eye: "#0f766e", shirt: "#818cf8", cheek: "#f9a8d4" },
+      { hair: "#831843", skin: "#fde4d2", eye: "#1d4ed8", shirt: "#2dd4bf", cheek: "#fb7185" }
+    ];
+    var p = palettes[(st.no + state.avatarStyleIdx) % palettes.length];
+    return svgBox(size, size, "0 0 16 16",
+      '\u003crect x="3" y="2" width="10" height="3" fill="' + p.hair + '"/\u003e' +
+      '\u003crect x="2" y="3" width="2" height="4" fill="' + p.hair + '"/\u003e' +
+      '\u003crect x="12" y="3" width="2" height="4" fill="' + p.hair + '"/\u003e' +
+      '\u003crect x="3" y="5" width="10" height="7" fill="' + p.skin + '"/\u003e' +
+      '\u003crect x="4" y="7" width="2" height="2" fill="' + p.eye + '"/\u003e' +
+      '\u003crect x="4" y="7" width="1" height="1" fill="#ffffff"/\u003e' +
+      '\u003crect x="10" y="7" width="2" height="2" fill="' + p.eye + '"/\u003e' +
+      '\u003crect x="10" y="7" width="1" height="1" fill="#ffffff"/\u003e' +
+      '\u003crect x="3" y="9" width="2" height="1" fill="' + p.cheek + '"/\u003e' +
+      '\u003crect x="11" y="9" width="2" height="1" fill="' + p.cheek + '"/\u003e' +
+      '\u003crect x="6" y="10" width="4" height="1" fill="#9a3412"/\u003e' +
+      '\u003crect x="3" y="12" width="10" height="4" fill="' + p.shirt + '"/\u003e' +
+      '\u003crect x="6" y="12" width="4" height="2" fill="#ffffff" opacity="0.65"/\u003e'
+    );
+  }
+  function analyzeStudent(st) {
+    var bestVal = -1;
+    var lowVal = 101;
+    var i;
+    for (i = 0; i < st.s.length; i++) {
+      if (st.s[i] > bestVal) bestVal = st.s[i];
+      if (st.s[i] < lowVal) lowVal = st.s[i];
+    }
+    var bestList = [];
+    var lowList = [];
+    var firstLowIdx = 0;
+    for (i = 0; i < st.s.length; i++) {
+      if (st.s[i] === bestVal) bestList.push(SUBJECTS[i].short);
+      if (st.s[i] === lowVal) {
+        if (lowList.length === 0) firstLowIdx = i;
+        lowList.push(SUBJECTS[i].short);
+      }
+    }
+    var badges = [];
+    if (st.rataNum >= 90) {
+      badges.push({ main: true, icon: E.trophy, text: "Sangat Memuaskan", bg: "#fef3c7", fg: "#92400e", bd: "#fde68a" });
+    } else if (st.rataNum >= 84) {
+      badges.push({ main: true, icon: E.glowStar, text: "Prestasi Hebat", bg: "#fef3c7", fg: "#92400e", bd: "#fde68a" });
+    } else {
+      badges.push({ main: true, icon: E.rocket, text: "Semangat Hebat", bg: "#e0f2fe", fg: "#075985", bd: "#bae6fd" });
+    }
+    if (st.s[3] >= 92) badges.push({ icon: E.bolt, text: "Logika Tajam", bg: "#f3e8ff", fg: "#6b21a8", bd: "#e9d5ff" });
+    if (st.s[5] >= 95) badges.push({ icon: E.paint, text: "Bakat Seni", bg: "#fce7f3", fg: "#9d174d", bd: "#fbcfe8" });
+    if (st.s[1] >= 93) badges.push({ icon: E.shield, text: "Bintang Pancasila", bg: "#ffe4e6", fg: "#9f1239", bd: "#fecdd3" });
+    if (st.s[2] >= 90 || st.s[7] >= 90) badges.push({ icon: E.books, text: "Jago Bahasa", bg: "#dbeafe", fg: "#1e40af", bd: "#bfdbfe" });
+    if (st.s[0] >= 85 || st.s[8] >= 85) badges.push({ icon: E.moon, text: "Religius Teladan", bg: "#d1fae5", fg: "#065f46", bd: "#a7f3d0" });
+    if (st.s[9] >= 92) badges.push({ icon: E.boat, text: "Cinta Budaya Banjar", bg: "#fef9c3", fg: "#854d0e", bd: "#fef08a" });
+    if (st.s[6] >= 82) badges.push({ icon: E.run, text: "Bugar & Aktif", bg: "#ecfccb", fg: "#3f6212", bd: "#d9f99d" });
+    badges = badges.slice(0, 4);
+    var pesanMustafa = st.rataNum >= 90
+      ? '"Teruslah berkarya, pertahankan semangat hebatmu di Semester 2 Kelas 3A, dan jadilah kebanggaan orang tua!"'
+      : st.rataNum >= 84
+        ? '"Kamu sudah melangkah sangat baik! Teruslah rajin belajar, persiapkan dirimu di Semester 2 Kelas 3A, dan jadilah kebanggaan orang tua!"'
+        : '"Jangan pernah berhenti mencoba! Teruslah semangat berlatih di Semester 2 Kelas 3A, Bapak yakin kamu pasti bisa jadi kebanggaan orang tua!"';
+    return {
+      bestText: bestList.slice(0, 3).join(", "),
+      bestVal: bestVal,
+      lowText: lowList.slice(0, 2).join(", "),
+      lowVal: lowVal,
+      saran: SUBJECTS[firstLowIdx].saran,
+      badges: badges,
+      pesanMustafa: pesanMustafa,
+      catatanWali: '"' + st.catatan + '"'
+    };
+  }
+  function renderWelcomeBox(title, desc) {
+    var chestSvg = svgBox(54, 54, "0 0 16 16",
+      '\u003crect x="2" y="3" width="12" height="10" fill="#c97a2b"/\u003e' +
+      '\u003crect x="2" y="3" width="12" height="4" fill="#e69a3e"/\u003e' +
+      '\u003crect x="2" y="7" width="12" height="1" fill="#3b2314"/\u003e' +
+      '\u003crect x="2" y="3" width="12" height="1" fill="#3b2314"/\u003e' +
+      '\u003crect x="2" y="12" width="12" height="1" fill="#3b2314"/\u003e' +
+      '\u003crect x="2" y="3" width="1" height="10" fill="#3b2314"/\u003e' +
+      '\u003crect x="13" y="3" width="1" height="10" fill="#3b2314"/\u003e' +
+      '\u003crect x="7" y="6" width="2" height="3" fill="#fde047"/\u003e' +
+      '\u003crect x="7" y="6" width="2" height="1" fill="#fef9c3"/\u003e' +
+      '\u003crect x="4" y="1" width="1" height="1" fill="#38bdf8"/\u003e' +
+      '\u003crect x="11" y="1" width="1" height="1" fill="#ff7eb6"/\u003e' +
+      '\u003crect x="8" y="0" width="1" height="1" fill="#facc15"/\u003e'
+    );
+    return '\u003cdiv class="mc3a-welcome-box"\u003e' +
+      '\u003cdiv class="mc3a-chest-ico" data-spark="1" title="Klik peti untuk efek bintang!"\u003e' + chestSvg + '\u003c/div\u003e' +
+      '\u003cdiv class="mc3a-welcome-title"\u003e' + esc(title) + '\u003c/div\u003e' +
+      '\u003cdiv class="mc3a-welcome-desc"\u003e' + esc(desc) + '\u003c/div\u003e' +
+      '\u003cdiv class="mc3a-welcome-chips"\u003e' +
+        '\u003cspan class="mc3a-welcome-chip"\u003e' + E.lock + ' Privasi Terjaga\u003c/span\u003e' +
+        '\u003cspan class="mc3a-welcome-chip"\u003e' + E.star + ' Lencana Pencapaian\u003c/span\u003e' +
+        '\u003cspan class="mc3a-welcome-chip"\u003e' + E.bHeart + ' Pesan Bapak Mustafa\u003c/span\u003e' +
+      '\u003c/div\u003e' +
+    '\u003c/div\u003e';
+  }
+  /* BANGUN KERANGKA UTAMA VIA JS (ANTI STRIP SVG & ANTI <br> BLOGGER) */
+  function mountShell(root) {
+    var beeSvg = svgBox(42, 32, "0 0 18 14",
+      '\u003crect x="6" y="1" width="4" height="3" fill="#e0f7ff" opacity="0.9"/\u003e' +
+      '\u003crect x="11" y="2" width="3" height="2" fill="#e0f7ff" opacity="0.9"/\u003e' +
+      '\u003crect x="3" y="4" width="11" height="7" fill="#ffd43b"/\u003e' +
+      '\u003crect x="6" y="4" width="2" height="7" fill="#4a2e16"/\u003e' +
+      '\u003crect x="10" y="4" width="2" height="7" fill="#4a2e16"/\u003e' +
+      '\u003crect x="13" y="5" width="2" height="5" fill="#4a2e16"/\u003e' +
+      '\u003crect x="2" y="6" width="1" height="2" fill="#4a2e16"/\u003e' +
+      '\u003crect x="4" y="6" width="2" height="2" fill="#1e293b"/\u003e' +
+      '\u003crect x="4" y="6" width="1" height="1" fill="#38bdf8"/\u003e' +
+      '\u003crect x="3" y="8" width="1" height="1" fill="#ff8fab"/\u003e' +
+      '\u003crect x="5" y="11" width="1" height="2" fill="#4a2e16"/\u003e' +
+      '\u003crect x="8" y="11" width="1" height="2" fill="#4a2e16"/\u003e' +
+      '\u003crect x="11" y="11" width="1" height="2" fill="#4a2e16"/\u003e'
+    );
+    var logoSvg = svgBox(46, 46, "0 0 16 16",
+      '\u003crect x="1" y="5" width="14" height="4" fill="#6ee755"/\u003e' +
+      '\u003crect x="2" y="8" width="3" height="2" fill="#4cd137"/\u003e' +
+      '\u003crect x="7" y="8" width="3" height="2" fill="#4cd137"/\u003e' +
+      '\u003crect x="12" y="8" width="2" height="2" fill="#4cd137"/\u003e' +
+      '\u003crect x="1" y="9" width="14" height="6" fill="#c58f5b"/\u003e' +
+      '\u003crect x="3" y="11" width="2" height="2" fill="#9c6838"/\u003e' +
+      '\u003crect x="10" y="11" width="2" height="2" fill="#9c6838"/\u003e' +
+      '\u003crect x="7" y="3" width="2" height="3" fill="#22c55e"/\u003e' +
+      '\u003crect x="6" y="1" width="4" height="3" fill="#ff7eb6"/\u003e' +
+      '\u003crect x="7" y="2" width="2" height="1" fill="#fde047"/\u003e'
+    );
+    var bannerFbSvg = '\u003csvg class="mc3a-banner-svg" viewBox="0 0 660 164" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" role="img" aria-label="Ilustrasi Dunia Minecraft Kelas 3A"\u003e' +
+      '\u003crect x="0" y="0" width="660" height="118" fill="#8ee3ff"/\u003e' +
+      '\u003crect x="0" y="64" width="660" height="54" fill="#c7f2ff"/\u003e' +
+      '\u003crect x="588" y="16" width="36" height="36" fill="#ffe066"/\u003e' +
+      '\u003crect x="594" y="22" width="24" height="24" fill="#fff3a1"/\u003e' +
+      '\u003crect x="48" y="20" width="76" height="18" fill="#ffffff"/\u003e' +
+      '\u003crect x="64" y="12" width="44" height="10" fill="#ffffff"/\u003e' +
+      '\u003crect x="456" y="24" width="84" height="18" fill="#ffffff"/\u003e' +
+      '\u003crect x="476" y="16" width="46" height="10" fill="#ffffff"/\u003e' +
+      '\u003crect x="36" y="72" width="16" height="46" fill="#9c6838"/\u003e' +
+      '\u003crect x="16" y="42" width="56" height="34" fill="#4cd137"/\u003e' +
+      '\u003crect x="24" y="30" width="40" height="14" fill="#6ee755"/\u003e' +
+      '\u003crect x="600" y="76" width="16" height="42" fill="#9c6838"/\u003e' +
+      '\u003crect x="580" y="48" width="56" height="32" fill="#4cd137"/\u003e' +
+      '\u003crect x="588" y="36" width="40" height="14" fill="#6ee755"/\u003e' +
+      '\u003crect x="108" y="102" width="6" height="16" fill="#22c55e"/\u003e' +
+      '\u003crect x="104" y="96" width="14" height="8" fill="#ff7eb6"/\u003e' +
+      '\u003crect x="108" y="98" width="6" height="4" fill="#fde047"/\u003e' +
+      '\u003crect x="542" y="102" width="6" height="16" fill="#22c55e"/\u003e' +
+      '\u003crect x="538" y="96" width="14" height="8" fill="#facc15"/\u003e' +
+      '\u003crect x="542" y="98" width="6" height="4" fill="#fb923c"/\u003e' +
+      '\u003crect x="0" y="116" width="660" height="14" fill="#6ee755"/\u003e' +
+      '\u003crect x="0" y="126" width="660" height="8" fill="#4cd137"/\u003e' +
+      '\u003crect x="0" y="134" width="660" height="30" fill="#c58f5b"/\u003e' +
+      '\u003crect x="40" y="142" width="18" height="10" fill="#a87444"/\u003e' +
+      '\u003crect x="190" y="146" width="22" height="10" fill="#a87444"/\u003e' +
+      '\u003crect x="370" y="140" width="20" height="10" fill="#a87444"/\u003e' +
+      '\u003crect x="520" y="146" width="24" height="10" fill="#a87444"/\u003e' +
+      '\u003crect x="148" y="28" width="364" height="74" rx="12" fill="#fffdf5" stroke="#2b3a4a" stroke-width="4"/\u003e' +
+      '\u003crect x="164" y="44" width="34" height="34" rx="6" fill="#cffafe" stroke="#2b3a4a" stroke-width="3"/\u003e' +
+      '\u003crect x="176" y="51" width="10" height="4" fill="#67e8f9"/\u003e' +
+      '\u003crect x="172" y="55" width="18" height="6" fill="#22d3ee"/\u003e' +
+      '\u003crect x="170" y="61" width="22" height="4" fill="#06b6d4"/\u003e' +
+      '\u003crect x="175" y="65" width="12" height="6" fill="#0891b2"/\u003e' +
+      '\u003crect x="462" y="44" width="34" height="34" rx="6" fill="#fef3c7" stroke="#2b3a4a" stroke-width="3"/\u003e' +
+      '\u003crect x="476" y="49" width="6" height="24" fill="#f59e0b"/\u003e' +
+      '\u003crect x="467" y="58" width="24" height="6" fill="#f59e0b"/\u003e' +
+      '\u003crect x="471" y="53" width="16" height="16" fill="#fde047"/\u003e' +
+      '\u003ctext x="330" y="60" text-anchor="middle" font-family="Silkscreen, monospace" font-size="16" font-weight="700" fill="#1e3a5f"\u003eDUNIA BELAJAR KELAS 3A\u003c/text\u003e' +
+      '\u003ctext x="330" y="84" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="14" font-weight="700" fill="#059669"\u003eSD Negeri 2 Landasan Ulin Barat \u2022 Sem. 1\u003c/text\u003e' +
+    '\u003c/svg\u003e';
+    root.setAttribute("role", "application");
+    root.setAttribute("aria-label", "Rapor Interaktif Minecraft Kelas 3A");
+    root.classList.add("mc3a-is-start");
+    root.innerHTML = '' +
+      '\u003cdiv class="mc3a-sky" aria-hidden="true"\u003e' +
+        '\u003cdiv class="mc3a-celestial"\u003e\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-cloud" style="top:22px;left:4%;width:96px;height:24px;animation-duration:44s;"\u003e\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-cloud" style="top:60px;left:42%;width:124px;height:26px;animation-duration:58s;animation-delay:-16s;"\u003e\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-cloud" style="top:34px;left:74%;width:82px;height:22px;animation-duration:50s;animation-delay:-28s;"\u003e\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-charm" style="top:16px;left:22%;animation-delay:0.2s;"\u003e' + E.spark + '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-charm" style="top:46px;left:64%;animation-delay:1.4s;"\u003e' + E.yHeart + '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-charm" style="top:24px;left:84%;animation-delay:2.1s;"\u003e' + E.flower + '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-star" style="top:18px;left:15%;animation-delay:0.2s;"\u003e\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-star" style="top:44px;left:33%;animation-delay:1.0s;"\u003e\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-star" style="top:24px;left:58%;animation-delay:0.5s;"\u003e\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-star" style="top:54px;left:78%;animation-delay:1.4s;"\u003e\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-star" style="top:28px;left:90%;animation-delay:0.8s;"\u003e\u003c/div\u003e' +
+      '\u003c/div\u003e' +
+      '\u003cdiv class="mc3a-wrap"\u003e' +
+        '\u003cdiv id="mc3a-start-screen" class="mc3a-start-screen" data-action="start-app" role="region" aria-label="Halaman Awal Rapor Interaktif Kelas 3A"\u003e' +
+          '\u003cdiv id="mc3a-start-fb" class="mc3a-start-fb"\u003e' + bannerFbSvg + '\u003c/div\u003e' +
+          '\u003cimg id="mc3a-start-img" src="' + START_IMG_FAST + '" alt="Halaman Pembuka Rapor Interaktif Kelas 3A SD Negeri 2 Landasan Ulin Barat" class="mc3a-start-img" loading="eager" decoding="sync" fetchpriority="high" /\u003e' +
+          '\u003cdiv class="mc3a-start-overlay"\u003e' +
+            '\u003cdiv class="mc3a-start-badge"\u003e' + E.spark + ' KELAS 3A ' + E.dot + ' SD NEGERI 2 LANDASAN ULIN BARAT ' + E.spark + '\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-start-cta-wrap"\u003e' +
+              '\u003cbutton type="button" id="mc3a-btn-start" class="mc3a-btn-start" data-action="start-app"\u003e' +
+                '\u003cspan\u003e' + E.play + '\u003c/span\u003e \u003cspan\u003eMULAI\u003c/span\u003e' +
+              '\u003c/button\u003e' +
+              '\u003cdiv class="mc3a-start-hint"\u003e' + E.spark + ' Klik tombol MULAI untuk membuka Rapor dan Game Liburan!\u003c/div\u003e' +
+            '\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv id="mc3a-app-content" class="mc3a-hidden"\u003e' +
+          '\u003cdiv class="mc3a-hero"\u003e' +
+            '\u003cdiv class="mc3a-grass-drip" aria-hidden="true"\u003e\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-bee-wrap" aria-hidden="true"\u003e' + beeSvg + '\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-hero-top"\u003e' +
+              '\u003cdiv class="mc3a-brand"\u003e' +
+                '\u003cdiv class="mc3a-logo-box" data-spark="1" title="Klik untuk efek bintang!"\u003e' + logoSvg + '\u003c/div\u003e' +
+                '\u003cdiv class="mc3a-brand-text"\u003e' +
+                  '\u003cdiv class="mc3a-title"\u003eRAPOR INTERAKTIF KELAS 3A\u003c/div\u003e' +
+                  '\u003cdiv class="mc3a-subtitle"\u003eSD Negeri 2 Landasan Ulin Barat ' + E.dot + ' Semester 1 TP 2026/2027\u003c/div\u003e' +
+                  '\u003cdiv class="mc3a-pills"\u003e' +
+                    '\u003cspan class="mc3a-pill"\u003e' + E.school + ' Kelas 3A\u003c/span\u003e' +
+                    '\u003cspan class="mc3a-pill"\u003e' + E.blueBook + ' 10 Mapel\u003c/span\u003e' +
+                    '\u003cspan class="mc3a-pill"\u003e' + E.cal + ' 26 Siswa\u003c/span\u003e' +
+                  '\u003c/div\u003e' +
+                '\u003c/div\u003e' +
+              '\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-controls"\u003e' +
+                '\u003cbutton type="button" id="mc3a-btn-theme" class="mc3a-btn mc3a-btn-sun"\u003e\u003cspan id="mc3a-theme-icon"\u003e' + E.sun + '\u003c/span\u003e\u003cspan id="mc3a-theme-text"\u003eSiang\u003c/span\u003e\u003c/button\u003e' +
+                '\u003cbutton type="button" id="mc3a-btn-sfx" class="mc3a-btn mc3a-btn-pink"\u003e\u003cspan id="mc3a-sfx-icon"\u003e' + E.spkOn + '\u003c/span\u003e\u003cspan id="mc3a-sfx-text"\u003eSuara: ON\u003c/span\u003e\u003c/button\u003e' +
+              '\u003c/div\u003e' +
+            '\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-banner-wrap" data-spark="1" title="Ilustrasi Kelas 3A - Klik untuk efek bintang!"\u003e' +
+          '\u003cdiv id="mc3a-banner-fb" class="mc3a-banner-fb"\u003e' + bannerFbSvg + '\u003c/div\u003e' +
+          '\u003cimg id="mc3a-banner-img" src="' + BANNER_IMG_FAST + '" alt="Ilustrasi Kelas 3A SD Negeri 2 Landasan Ulin Barat" width="' + BANNER_IMG_W + '" height="' + BANNER_IMG_H + '" class="mc3a-banner-img" loading="eager" decoding="async" fetchpriority="high" /\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-hotbar" role="navigation" aria-label="Menu Rapor Interaktif"\u003e' +
+          '\u003cbutton type="button" class="mc3a-tab mc3a-active" data-tab="rapor"\u003e\u003cspan class="mc3a-tab-icon"\u003e' + E.bag + '\u003c/span\u003e\u003cspan\u003eRapor Siswa\u003c/span\u003e\u003c/button\u003e' +
+          '\u003cbutton type="button" class="mc3a-tab" data-tab="rekap"\u003e\u003cspan class="mc3a-tab-icon"\u003e' + E.clip + '\u003c/span\u003e\u003cspan\u003eRekap Kelas\u003c/span\u003e\u003c/button\u003e' +
+          '\u003cbutton type="button" class="mc3a-tab" data-tab="statistik"\u003e\u003cspan class="mc3a-tab-icon"\u003e' + E.chart + '\u003c/span\u003e\u003cspan\u003eStatistik\u003c/span\u003e\u003c/button\u003e' +
+          '\u003cbutton type="button" class="mc3a-tab" data-tab="misi"\u003e\u003cspan class="mc3a-tab-icon"\u003e' + E.swords + '\u003c/span\u003e\u003cspan\u003eMisi Sem. 2\u003c/span\u003e\u003c/button\u003e' +
+          '\u003cbutton type="button" class="mc3a-tab" data-tab="game"\u003e\u003cspan class="mc3a-tab-icon"\u003e' + E.game + '\u003c/span\u003e\u003cspan\u003eGame Liburan\u003c/span\u003e\u003c/button\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv id="mc3a-main-view" role="main"\u003e\u003c/div\u003e' +
+        '\u003c/div\u003e' +
+      '\u003c/div\u003e' +
+      '\u003cdiv class="mc3a-footer" role="contentinfo"\u003e' + E.flower + ' Data 100% Sesuai Rekap Resmi Nilai Siswa Kelas 3A ' + E.dot + ' SD Negeri 2 Landasan Ulin Barat ' + E.dot + ' Semester 1 TP 2026/2027\u003c/div\u003e';
+    var startImgEl = document.getElementById("mc3a-start-img");
+    var startFbEl = document.getElementById("mc3a-start-fb");
+    if (startImgEl && startFbEl) {
+      var triedOrigStart = false;
+      var hideStartFb = function () {
+        startFbEl.style.setProperty("display", "none", "important");
+      };
+      var showStartFallback = function () {
+        if (!triedOrigStart && startImgEl.src !== START_IMG_ORIG) {
+          triedOrigStart = true;
+          startImgEl.src = START_IMG_ORIG;
+          return;
+        }
+        startImgEl.style.setProperty("display", "none", "important");
+        startFbEl.style.setProperty("display", "block", "important");
+      };
+      startImgEl.addEventListener("load", hideStartFb);
+      startImgEl.addEventListener("error", showStartFallback);
+      if (startImgEl.complete) {
+        if (startImgEl.naturalWidth > 0) hideStartFb();
+        else showStartFallback();
+      }
+    }
+    var bannerImgEl = document.getElementById("mc3a-banner-img");
+    var bannerFbEl = document.getElementById("mc3a-banner-fb");
+    if (bannerImgEl && bannerFbEl) {
+      var triedOrigBanner = false;
+      var hideBannerFb = function () {
+        bannerFbEl.style.setProperty("display", "none", "important");
+      };
+      var showBannerFallback = function () {
+        if (!triedOrigBanner && bannerImgEl.src !== BANNER_IMG_ORIG) {
+          triedOrigBanner = true;
+          bannerImgEl.src = BANNER_IMG_ORIG;
+          return;
+        }
+        bannerImgEl.style.setProperty("display", "none", "important");
+        bannerFbEl.style.setProperty("display", "flex", "important");
+      };
+      bannerImgEl.addEventListener("load", hideBannerFb);
+      bannerImgEl.addEventListener("error", showBannerFallback);
+      if (bannerImgEl.complete) {
+        if (bannerImgEl.naturalWidth > 0) hideBannerFb();
+        else showBannerFallback();
+      }
+    }
+  }
+  function renderRapor() {
+    var st = getStudent(state.selectedNo);
+    var opts = '\u003coption value=""\u003e-- Pilih Nama Siswa Kelas 3A --\u003c/option\u003e';
+    for (var i = 0; i < STUDENTS.length; i++) {
+      var sItem = STUDENTS[i];
+      opts += '\u003coption value="' + sItem.no + '"' + (st && st.no === sItem.no ? ' selected' : '') + '\u003e' +
+        sItem.no + '. ' + esc(sItem.nama) + '\u003c/option\u003e';
+    }
+    var clearBtn = st
+      ? '\u003cbutton type="button" class="mc3a-btn mc3a-btn-cream" data-action="clear-student"\u003e' + E.lock + ' Tutup Rapor\u003c/button\u003e'
+      : '';
+    var bodyHtml = "";
+    if (!st) {
+      bodyHtml = renderWelcomeBox(
+        "BUKA PETI RAPOR SISWA!",
+        "Pilih nama siswa pada kotak pilihan di atas untuk melihat nilai 10 mata pelajaran, lencana pencapaian, evaluasi belajar, dan pesan khusus dari Bapak Mustafa."
+      );
+    } else {
+      var tier = getTier(st.rataNum);
+      var info = analyzeStudent(st);
+      var xpPct = Math.max(10, Math.min(100, Math.round(st.rataNum)));
+      var badgesHtml = "";
+      for (var b = 0; b < info.badges.length; b++) {
+        var bgObj = info.badges[b];
+        badgesHtml += '\u003cspan class="mc3a-achieve-pill' + (bgObj.main ? ' mc3a-pill-main' : '') + '" data-spark="1" style="background:' + bgObj.bg + ' !important;color:' + bgObj.fg + ' !important;border-color:' + bgObj.bd + ' !important;"\u003e' +
+          '\u003cspan\u003e' + bgObj.icon + '\u003c/span\u003e\u003cspan\u003e' + esc(bgObj.text) + '\u003c/span\u003e' +
+        '\u003c/span\u003e';
+      }
+      var subjCardsHtml = "";
+      var barRowsHtml = "";
+      var aboveCount = 0;
+      for (var m = 0; m < SUBJECTS.length; m++) {
+        var sub = SUBJECTS[m];
+        var val = st.s[m];
+        var diff = val - sub.avgNum;
+        if (diff >= 0) aboveCount++;
+        var diffText = diff >= 0
+          ? E.triUp + " +" + fmtComma(diff) + " dr kelas"
+          : fmtComma(diff) + " dr kelas";
+        var diffColor = diff >= 0 ? "#059669" : "#d97706";
+        subjCardsHtml += '\u003cdiv class="mc3a-subj-card" data-spark="1" title="Klik untuk efek bintang!"\u003e' +
+          '\u003cdiv class="mc3a-subj-head"\u003e' +
+            '\u003cdiv class="mc3a-subj-ico" style="background:' + sub.bg + ' !important;"\u003e' + renderSubjIcon(sub.icon) + '\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-subj-score"\u003e' + val + '\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-subj-name"\u003e' + esc(sub.full) + '\u003c/div\u003e' +
+          '\u003cspan class="mc3a-subj-tag"\u003e' + esc(sub.group) + '\u003c/span\u003e' +
+          '\u003cdiv class="mc3a-bar-mini"\u003e\u003cdiv class="mc3a-bar-fill" style="width:' + val + '%;background:' + barGrad(val) + ' !important;"\u003e\u003c/div\u003e\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-subj-foot"\u003e' +
+            '\u003cspan\u003eRata kelas: ' + sub.avgStr + '\u003c/span\u003e' +
+            '\u003cspan style="color:' + diffColor + ' !important;"\u003e' + diffText + '\u003c/span\u003e' +
+          '\u003c/div\u003e' +
+        '\u003c/div\u003e';
+        barRowsHtml += '\u003cdiv class="mc3a-bar-row"\u003e' +
+          '\u003cdiv class="mc3a-bar-lbl"\u003e' + esc(sub.short) + '\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-bar-trk"\u003e' +
+            '\u003cdiv class="mc3a-bar-st" style="width:' + val + '%;background:' + barGrad(val) + ' !important;"\u003e\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-bar-avg" style="left:' + Math.min(99, sub.avgNum) + '%;" title="Rata-rata kelas: ' + sub.avgStr + '"\u003e\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-bar-val"\u003e' + val + '\u003c/div\u003e' +
+        '\u003c/div\u003e';
+      }
+      bodyHtml = '\u003cdiv class="mc3a-student-reveal"\u003e' +
+        '\u003cdiv class="mc3a-profile"\u003e' +
+          '\u003cdiv class="mc3a-profile-grid"\u003e' +
+            '\u003cdiv class="mc3a-avatar-wrap"\u003e' +
+              '\u003cdiv id="mc3a-avatar-box" class="mc3a-avatar-frame" data-action="avatar" title="Klik avatar untuk ganti gaya!"\u003e' + renderAvatar(st, 72) + '\u003c/div\u003e' +
+              '\u003cspan class="mc3a-tier ' + tier.cls + '"\u003e' + tier.icon + ' ' + esc(tier.name) + '\u003c/span\u003e' +
+            '\u003c/div\u003e' +
+            '\u003cdiv style="min-width:0;"\u003e' +
+              '\u003cdiv class="mc3a-name"\u003e' + esc(st.nama) + '\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-meta"\u003e' +
+                '\u003cspan\u003e' + E.nums + ' Absen: ' + st.no + '\u003c/span\u003e' +
+                '\u003cspan\u003e' + E.badgeId + ' NISN: ' + esc(st.nisn) + '\u003c/span\u003e' +
+                '\u003cspan\u003e' + E.idBtn + ' NIS: ' + esc(st.nis) + '\u003c/span\u003e' +
+              '\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-xp-box"\u003e' +
+                '\u003cdiv class="mc3a-xp-top"\u003e\u003cspan\u003e' + E.spark + ' Progress Belajar Sem. 1\u003c/span\u003e\u003cspan\u003e' + st.rata + ' / 100\u003c/span\u003e\u003c/div\u003e' +
+                '\u003cdiv class="mc3a-xp-track"\u003e\u003cdiv class="mc3a-xp-fill" style="width:' + xpPct + '%;"\u003e\u003c/div\u003e\u003c/div\u003e' +
+              '\u003c/div\u003e' +
+            '\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-stats-duo"\u003e' +
+              '\u003cdiv class="mc3a-stat"\u003e\u003cdiv class="mc3a-stat-lbl"\u003eJumlah\u003c/div\u003e\u003cdiv class="mc3a-stat-v" style="color:#0284c7;"\u003e' + st.jumlah + '\u003c/div\u003e\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-stat"\u003e\u003cdiv class="mc3a-stat-lbl"\u003eRata-rata\u003c/div\u003e\u003cdiv class="mc3a-stat-v" style="color:#059669;"\u003e' + st.rata + '\u003c/div\u003e\u003c/div\u003e' +
+            '\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-insight-grid"\u003e' +
+          '\u003cdiv class="mc3a-cute-card"\u003e' +
+            '\u003cdiv\u003e' +
+              '\u003cdiv class="mc3a-achieve-title"\u003e' + E.trophy + ' Lencana Pencapaian\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-badge-list"\u003e' + badgesHtml + '\u003c/div\u003e' +
+            '\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-achieve-foot"\u003e' +
+              '\u003cspan\u003e' + E.check + ' Di atas rata-rata kelas: ' + aboveCount + '/10 mapel\u003c/span\u003e' +
+              '\u003cspan\u003e' + E.spark + ' Klik avatar untuk ganti gaya!\u003c/span\u003e' +
+            '\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-eval-card"\u003e' +
+            '\u003cdiv class="mc3a-eval-row"\u003e' +
+              '\u003cdiv class="mc3a-eval-head" style="color:#059669;"\u003e' + E.glowStar + ' Mapel Paling Menonjol\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-eval-val"\u003e' + esc(info.bestText) + ' (Nilai ' + info.bestVal + ')\u003c/div\u003e' +
+            '\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-eval-row"\u003e' +
+              '\u003cdiv class="mc3a-eval-head" style="color:#d97706;"\u003e' + E.target + ' Fokus Latihan Semester 2\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-eval-val"\u003e' + esc(info.lowText) + ' (Nilai ' + info.lowVal + ')\u003c/div\u003e' +
+            '\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-eval-row mc3a-eval-saran"\u003e' +
+              '\u003cdiv class="mc3a-eval-head" style="color:#b45309;"\u003e' + E.bulb + ' Saran Belajar Ringan\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-saran-text"\u003e' + esc(info.saran) + '\u003c/div\u003e' +
+            '\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-teacher-box"\u003e' +
+          '\u003cdiv class="mc3a-pesan-mustafa" data-spark="1"\u003e' +
+            '\u003cdiv class="mc3a-pesan-label"\u003e' + E.bHeart + ' Pesan Bapak Mustafa\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-pesan-quote"\u003e' + esc(info.pesanMustafa) + '\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-catatan-wali" data-spark="1"\u003e' +
+            '\u003cdiv class="mc3a-catatan-label"\u003e' + E.memo + ' Catatan Wali Kelas\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-pesan-quote"\u003e' + esc(info.catatanWali) + '\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-sec-head"\u003e' +
+          '\u003cdiv class="mc3a-h2"\u003e' + E.books + ' KARTU NILAI 10 MATA PELAJARAN\u003c/div\u003e' +
+          '\u003cspan style="font-size:12px;font-weight:700;color:#0284c7;"\u003e' + E.spark + ' Klik kartu untuk bintang XP!\u003c/span\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-subj-grid"\u003e' + subjCardsHtml + '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-box-white"\u003e' +
+          '\u003cdiv style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;"\u003e' +
+            '\u003cdiv class="mc3a-pixel" style="font-size:13px;font-weight:700;color:#1e3a5f;"\u003e' + E.chart + ' GRAFIK NILAI VS RATA-RATA KELAS\u003c/div\u003e' +
+            '\u003cspan style="font-size:12px;font-weight:700;color:#ef4444;"\u003eGaris merah = Rata-rata kelas\u003c/span\u003e' +
+          '\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-bars"\u003e' + barRowsHtml + '\u003c/div\u003e' +
+        '\u003c/div\u003e' +
+      '\u003c/div\u003e';
+    }
+    return '' +
+      '\u003cdiv class="mc3a-panel" role="region"\u003e' +
+        '\u003cdiv class="mc3a-sec-head"\u003e' +
+          '\u003cdiv class="mc3a-h2"\u003e' + E.bag + ' RAPOR PERSONAL SISWA KELAS 3A\u003c/div\u003e' +
+          '\u003cspan style="font-size:12px;font-weight:700;color:#059669;"\u003e' + E.pointDown + ' Pilih nama siswa di bawah\u003c/span\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-picker-single"\u003e' +
+          '\u003cselect id="mc3a-select" class="mc3a-select" aria-label="Pilih Nama Siswa"\u003e' + opts + '\u003c/select\u003e' +
+          clearBtn +
+        '\u003c/div\u003e' +
+        bodyHtml +
+      '\u003c/div\u003e';
+  }
+  function renderRekap() {
+    var headCols = "";
+    var footCols = "";
+    for (var m = 0; m < SUBJECTS.length; m++) {
+      headCols += '\u003cth class="mc3a-th-sub"\u003e' + esc(SUBJECTS[m].short) + '\u003c/th\u003e';
+      footCols += '\u003ctd\u003e' + SUBJECTS[m].avgStr + '\u003c/td\u003e';
+    }
+    var rowsHtml = "";
+    for (var i = 0; i < STUDENTS.length; i++) {
+      var st = STUDENTS[i];
+      var isAct = state.selectedNo === st.no;
+      var sCells = "";
+      for (var k = 0; k < st.s.length; k++) {
+        sCells += '\u003ctd\u003e' + st.s[k] + '\u003c/td\u003e';
+      }
+      rowsHtml += '\u003ctr data-open-rapor="' + st.no + '"' + (isAct ? ' class="mc3a-row-active"' : '') + ' title="Klik untuk membuka rapor ' + esc(st.nama) + '"\u003e' +
+        '\u003ctd\u003e' + st.no + '\u003c/td\u003e' +
+        '\u003ctd class="mc3a-td-name"\u003e' + esc(st.nama) + '\u003c/td\u003e' +
+        '\u003ctd\u003e' + esc(st.nisn) + '\u003c/td\u003e' +
+        '\u003ctd\u003e' + esc(st.nis) + '\u003c/td\u003e' +
+        sCells +
+        '\u003ctd style="color:#0284c7 !important;font-weight:700 !important;"\u003e' + st.jumlah + '\u003c/td\u003e' +
+        '\u003ctd style="color:#059669 !important;font-weight:700 !important;"\u003e' + st.rata + '\u003c/td\u003e' +
+      '\u003c/tr\u003e';
+    }
+    return '' +
+      '\u003cdiv class="mc3a-panel" role="region"\u003e' +
+        '\u003cdiv class="mc3a-sec-head"\u003e' +
+          '\u003cdiv class="mc3a-h2"\u003e' + E.clip + ' REKAP NILAI RESMI KELAS 3A\u003c/div\u003e' +
+          '\u003cspan style="font-size:12px;font-weight:700;color:#0284c7;"\u003e' + E.spark + ' Klik baris nama untuk buka Rapor Siswa\u003c/span\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-tscroll"\u003e' +
+          '\u003ctable class="mc3a-table"\u003e' +
+            '\u003cthead\u003e' +
+              '\u003ctr\u003e' +
+                '\u003cth\u003eNo\u003c/th\u003e' +
+                '\u003cth\u003eNama Siswa\u003c/th\u003e' +
+                '\u003cth\u003eNISN\u003c/th\u003e' +
+                '\u003cth\u003eNIS\u003c/th\u003e' +
+                headCols +
+                '\u003cth\u003eJumlah\u003c/th\u003e' +
+                '\u003cth\u003eRata-rata\u003c/th\u003e' +
+              '\u003c/tr\u003e' +
+            '\u003c/thead\u003e' +
+            '\u003ctbody\u003e' + rowsHtml + '\u003c/tbody\u003e' +
+            '\u003ctfoot\u003e' +
+              '\u003ctr\u003e' +
+                '\u003ctd colspan="4" style="text-align:right !important;"\u003eRATA-RATA KELAS\u003c/td\u003e' +
+                footCols +
+                '\u003ctd\u003e853,65\u003c/td\u003e' +
+                '\u003ctd\u003e85,37\u003c/td\u003e' +
+              '\u003c/tr\u003e' +
+            '\u003c/tfoot\u003e' +
+          '\u003c/table\u003e' +
+        '\u003c/div\u003e' +
+      '\u003c/div\u003e';
+  }
+  function renderStatistik() {
+    var total = STUDENTS.length;
+    var sumRata = 0;
+    var cDia = 0, cEme = 0, cGld = 0, cIrn = 0;
+    for (var i = 0; i < total; i++) {
+      var r = STUDENTS[i].rataNum;
+      sumRata += r;
+      if (r >= 92) cDia++;
+      else if (r >= 88) cEme++;
+      else if (r >= 82) cGld++;
+      else cIrn++;
+    }
+    var avgClass = fmtComma(sumRata / total);
+    var bestSub = SUBJECTS[0];
+    var mapelBars = "";
+    for (var m = 0; m < SUBJECTS.length; m++) {
+      var sub = SUBJECTS[m];
+      if (sub.avgNum > bestSub.avgNum) bestSub = sub;
+      mapelBars += '\u003cdiv class="mc3a-bar-row"\u003e' +
+        '\u003cdiv class="mc3a-bar-lbl"\u003e' + esc(sub.short) + '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-bar-trk"\u003e' +
+          '\u003cdiv class="mc3a-bar-st" style="width:' + sub.avgNum + '%;background:' + barGrad(sub.avgNum) + ' !important;"\u003e\u003c/div\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-bar-val"\u003e' + sub.avgStr + '\u003c/div\u003e' +
+      '\u003c/div\u003e';
+    }
+    var tiers = [
+      { label: E.dia + " Diamond Legend (" + E.gte + " 92)", count: cDia, bg: "#ecfeff", bd: "#38bdf8", fg: "#0369a1", bar: "#06b6d4" },
+      { label: E.gHeart + " Emerald Master (88 " + E.ndash + " 91,99)", count: cEme, bg: "#f0fdf4", bd: "#4ade80", fg: "#15803d", bar: "#22c55e" },
+      { label: E.glowStar + " Gold Knight (82 " + E.ndash + " 87,99)", count: cGld, bg: "#fefce8", bd: "#facc15", fg: "#a16207", bar: "#eab308" },
+      { label: E.shield + " Iron Explorer (Di bawah 82)", count: cIrn, bg: "#f8fafc", bd: "#94a3b8", fg: "#334155", bar: "#64748b" }
+    ];
+    var tiersHtml = "";
+    for (var t = 0; t < tiers.length; t++) {
+      var ti = tiers[t];
+      var pct = Math.round((ti.count / total) * 100);
+      tiersHtml += '\u003cdiv style="background:' + ti.bg + ' !important;border:2.5px solid ' + ti.bd + ' !important;border-radius:14px;padding:11px 13px;margin-bottom:10px;"\u003e' +
+        '\u003cdiv style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;font-weight:700;color:' + ti.fg + ';margin-bottom:6px;"\u003e' +
+          '\u003cspan\u003e' + ti.label + '\u003c/span\u003e' +
+          '\u003cspan\u003e' + ti.count + ' Siswa (' + pct + '%)\u003c/span\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv style="height:10px;background:#e2e8f0;border:2px solid #2b3a4a;border-radius:6px;overflow:hidden;"\u003e' +
+          '\u003cdiv style="width:' + pct + '%;height:100%;background:' + ti.bar + ';"\u003e\u003c/div\u003e' +
+        '\u003c/div\u003e' +
+      '\u003c/div\u003e';
+    }
+    return '' +
+      '\u003cdiv class="mc3a-panel" role="region"\u003e' +
+        '\u003cdiv class="mc3a-sec-head"\u003e' +
+          '\u003cdiv class="mc3a-h2"\u003e' + E.chart + ' STATISTIK CAPAIAN KELAS 3A\u003c/div\u003e' +
+          '\u003cspan style="font-size:12px;font-weight:700;color:#0284c7;"\u003e' + E.lock + ' Data Agregat Kelas (Privasi Aman)\u003c/span\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-stats-trio" style="margin-bottom:14px;"\u003e' +
+          '\u003cdiv class="mc3a-stat"\u003e\u003cdiv class="mc3a-stat-lbl"\u003eTotal Siswa\u003c/div\u003e\u003cdiv class="mc3a-stat-v" style="color:#0284c7;"\u003e' + total + '\u003c/div\u003e\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-stat"\u003e\u003cdiv class="mc3a-stat-lbl"\u003eRata-rata Kelas\u003c/div\u003e\u003cdiv class="mc3a-stat-v" style="color:#059669;"\u003e' + avgClass + '\u003c/div\u003e\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-stat"\u003e\u003cdiv class="mc3a-stat-lbl"\u003eMapel Tertinggi\u003c/div\u003e\u003cdiv class="mc3a-stat-v" style="color:#9333ea;font-size:24px !important;line-height:1.25 !important;"\u003e' + esc(bestSub.short) + '\u003c/div\u003e\u003c/div\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-two-col"\u003e' +
+          '\u003cdiv class="mc3a-box-white"\u003e' +
+            '\u003cdiv class="mc3a-pixel" style="font-size:13px;font-weight:700;color:#1e3a5f;margin-bottom:12px;"\u003e' + E.trend + ' RATA-RATA KELAS PER MAPEL\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-bars"\u003e' + mapelBars + '\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-box-white"\u003e' +
+            '\u003cdiv class="mc3a-pixel" style="font-size:13px;font-weight:700;color:#1e3a5f;margin-bottom:12px;"\u003e' + E.medal + ' SEBARAN LEVEL PETUALANG\u003c/div\u003e' +
+            tiersHtml +
+          '\u003c/div\u003e' +
+        '\u003c/div\u003e' +
+      '\u003c/div\u003e';
+  }
+  function renderMisi() {
+    var st = getStudent(state.selectedNo);
+    var opts = '\u003coption value=""\u003e-- Pilih Nama Siswa untuk Simulasi Target --\u003c/option\u003e';
+    for (var i = 0; i < STUDENTS.length; i++) {
+      var sItem = STUDENTS[i];
+      opts += '\u003coption value="' + sItem.no + '"' + (st && st.no === sItem.no ? ' selected' : '') + '\u003e' +
+        sItem.no + '. ' + esc(sItem.nama) + '\u003c/option\u003e';
+    }
+    var bodyHtml = "";
+    if (!st) {
+      bodyHtml = renderWelcomeBox(
+        "ATUR MISI TARGET SEMESTER 2!",
+        "Pilih nama siswa di atas untuk mencoba simulasi peningkatan nilai Semester 2 secara interaktif."
+      );
+    } else {
+      if (!state.simScores || state.simScores.length !== st.s.length) {
+        state.simScores = st.s.slice();
+      }
+      var simSum = 0;
+      for (var k = 0; k < state.simScores.length; k++) simSum += state.simScores[k];
+      var simAvg = simSum / state.simScores.length;
+      var delta = simAvg - st.rataNum;
+      var deltaStr = (delta >= 0 ? "+" : "") + fmtComma(delta);
+      var newTier = getTier(simAvg);
+      var slidersHtml = "";
+      for (var m = 0; m < SUBJECTS.length; m++) {
+        var sub = SUBJECTS[m];
+        var origV = st.s[m];
+        var curV = state.simScores[m];
+        var dSub = curV - origV;
+        slidersHtml += '\u003cdiv class="mc3a-quest-item"\u003e' +
+          '\u003cdiv style="display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:13px;font-weight:700;color:#1e293b;"\u003e' +
+            '\u003cspan\u003e' + esc(sub.short) + '\u003c/span\u003e' +
+            '\u003cspan style="color:#059669;"\u003e' + origV + ' ' + E.arrowR + ' ' + curV + (dSub > 0 ? ' (+' + dSub + ')' : dSub < 0 ? ' (' + dSub + ')' : '') + '\u003c/span\u003e' +
+          '\u003c/div\u003e' +
+          '\u003cinput type="range" min="60" max="100" value="' + curV + '" data-sim-idx="' + m + '" class="mc3a-range" aria-label="Target ' + esc(sub.short) + '" /\u003e' +
+        '\u003c/div\u003e';
+      }
+      bodyHtml = '' +
+        '\u003cdiv class="mc3a-stats-trio" style="margin-bottom:14px;"\u003e' +
+          '\u003cdiv class="mc3a-stat"\u003e\u003cdiv class="mc3a-stat-lbl"\u003eSem. 1 Sekarang\u003c/div\u003e\u003cdiv class="mc3a-stat-v" style="color:#64748b;"\u003e' + st.rata + '\u003c/div\u003e\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-stat"\u003e\u003cdiv class="mc3a-stat-lbl"\u003eTarget Sem. 2\u003c/div\u003e\u003cdiv class="mc3a-stat-v" style="color:#059669;"\u003e' + fmtComma(simAvg) + '\u003c/div\u003e\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-stat"\u003e\u003cdiv class="mc3a-stat-lbl"\u003ePeningkatan\u003c/div\u003e\u003cdiv class="mc3a-stat-v" style="color:#0284c7;"\u003e' + deltaStr + '\u003c/div\u003e\u003c/div\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;background:#f0f9ff;border:2.5px dashed #38bdf8;border-radius:14px;padding:12px 14px;margin-bottom:14px;"\u003e' +
+          '\u003cdiv style="font-size:13.5px;font-weight:700;color:#0369a1;"\u003e' + E.target + ' Level Target: ' + newTier.icon + ' ' + esc(newTier.name) + '\u003c/div\u003e' +
+          '\u003cdiv style="display:flex;flex-wrap:wrap;gap:8px;"\u003e' +
+            '\u003cbutton type="button" class="mc3a-btn mc3a-btn-mint" data-action="boost"\u003e' + E.bolt + ' Naikkan +5 Semua\u003c/button\u003e' +
+            '\u003cbutton type="button" class="mc3a-btn mc3a-btn-cream" data-action="reset"\u003e' + E.reset + ' Reset Sem. 1\u003c/button\u003e' +
+          '\u003c/div\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-quest-grid"\u003e' + slidersHtml + '\u003c/div\u003e';
+    }
+    return '' +
+      '\u003cdiv class="mc3a-panel" role="region"\u003e' +
+        '\u003cdiv class="mc3a-sec-head"\u003e' +
+          '\u003cdiv class="mc3a-h2"\u003e' + E.swords + ' MISI TARGET SEMESTER 2\u003c/div\u003e' +
+          '\u003cspan style="font-size:12px;font-weight:700;color:#7c3aed;"\u003e' + E.pick + ' Geser slider untuk simulasi nilai\u003c/span\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-picker-single"\u003e' +
+          '\u003cselect id="mc3a-misi-select" class="mc3a-select" aria-label="Pilih Siswa Simulasi"\u003e' + opts + '\u003c/select\u003e' +
+        '\u003c/div\u003e' +
+        bodyHtml +
+      '\u003c/div\u003e';
+  }
+  function shuffleArr(arr) {
+    var out = arr.slice();
+    for (var i = out.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = out[i];
+      out[i] = out[j];
+      out[j] = tmp;
+    }
+    return out;
+  }
+  function nextAdvQuestion() {
+    var a = state.adv;
+    if (!a.qPool || a.qPool.length === 0 || a.qCursor >= a.qPool.length) {
+      a.qPool = shuffleArr(GAME_LITERASI.concat(GAME_NUMERASI));
+      a.qCursor = 0;
+    }
+    return a.qPool[a.qCursor++];
+  }
+  function slimeAt(x, y) {
+    var sl = state.adv.slimes || [];
+    for (var i = 0; i < sl.length; i++) {
+      if (sl[i].x === x && sl[i].y === y) return sl[i];
+    }
+    return null;
+  }
+  function stepAdvSlimes() {
+    var a = state.adv;
+    var sl = a.slimes || [];
+    for (var i = 0; i < sl.length; i++) {
+      var s = sl[i];
+      var nx = s.axis === "x" ? s.x + s.dir : s.x;
+      var ny = s.axis === "y" ? s.y + s.dir : s.y;
+      var outRange = s.axis === "x" ? (nx < s.min || nx > s.max) : (ny < s.min || ny > s.max);
+      var blocked = outRange || ny < 0 || ny >= a.grid.length || nx < 0 || nx >= a.grid[0].length;
+      if (!blocked) {
+        var ch = a.grid[ny][nx];
+        if (ch === "T" || ch === "W" || ch === "C" || ch === "E") blocked = true;
+      }
+      if (blocked) {
+        s.dir = -s.dir;
+        nx = s.axis === "x" ? s.x + s.dir : s.x;
+        ny = s.axis === "y" ? s.y + s.dir : s.y;
+        if (ny >= 0 && ny < a.grid.length && nx >= 0 && nx < a.grid[0].length) {
+          var ch2 = a.grid[ny][nx];
+          if (ch2 !== "T" && ch2 !== "W" && ch2 !== "C" && ch2 !== "E") {
+            s.x = nx;
+            s.y = ny;
+          }
+        }
+      } else {
+        s.x = nx;
+        s.y = ny;
+      }
+    }
+  }
+  function loadAdvLevel(lvl, resetAll) {
+    var map = ADV_MAPS[lvl] || ADV_MAPS[0];
+    var a = state.adv;
+    a.level = lvl;
+    a.hp = 3;
+    a.facing = "right";
+    a.chestsOpened = 0;
+    a.chestsTotal = 0;
+    a.modalQ = null;
+    a.stageClear = false;
+    a.victory = false;
+    a.gameOver = false;
+    if (resetAll) {
+      a.xp = 0;
+      a.gems = 0;
+      a.steps = 0;
+    }
+    var grid = [];
+    for (var y = 0; y < map.rows.length; y++) {
+      var row = map.rows[y].split("");
+      for (var x = 0; x < row.length; x++) {
+        if (row[x] === "P") {
+          a.px = x;
+          a.py = y;
+          row[x] = ".";
+        } else if (row[x] === "C") {
+          a.chestsTotal++;
+        }
+      }
+      grid.push(row);
+    }
+    a.grid = grid;
+    a.slimes = [];
+    for (var s = 0; s < map.slimes.length; s++) {
+      var sm = map.slimes[s];
+      a.slimes.push({ x: sm.x, y: sm.y, axis: sm.axis, dir: sm.dir, min: sm.min, max: sm.max });
+    }
+    a.log = E.compass + " " + map.hint;
+  }
+  function startAdventure() {
+    state.game.mode = "petualangan";
+    state.game.finished = false;
+    state.adv.qPool = shuffleArr(GAME_LITERASI.concat(GAME_NUMERASI));
+    state.adv.qCursor = 0;
+    loadAdvLevel(0, true);
+    playSfx("levelup");
+    renderApp();
+  }
+  function moveAdvHero(dx, dy) {
+    var a = state.adv;
+    if (state.game.mode !== "petualangan" || a.modalQ || a.stageClear || a.victory || a.gameOver) return;
+    if (dx < 0) a.facing = "left";
+    if (dx > 0) a.facing = "right";
+    var nx = a.px + dx;
+    var ny = a.py + dy;
+    if (ny < 0 || ny >= a.grid.length || nx < 0 || nx >= a.grid[0].length) {
+      playSfx("click");
+      a.log = E.barrier + " Ujung pulau! Ayo belok ke arah lain!";
+      renderApp();
+      return;
+    }
+    var tile = a.grid[ny][nx];
+    if (tile === "T" || tile === "W") {
+      playSfx("click");
+      a.log = tile === "T" ? E.tree + " Ada pohon ek besar di situ! Cari jalan memutar ya." : E.wave + " Air sungai dalam! Gunakan jembatan kayu untuk menyeberang.";
+      renderApp();
+      return;
+    }
+    if (slimeAt(nx, ny)) {
+      a.hp = Math.max(0, a.hp - 1);
+      playSfx("click");
+      a.log = E.slime + " Boing! Kamu menabrak Slime hijau! (-1 Nyawa)";
+      showToast(E.slime + " Awas Slime hijau! -1 " + E.rHeart);
+      if (a.hp <= 0) {
+        a.gameOver = true;
+        a.log = E.dizzy + " Nyawa habis! Tenang, kamu bisa ulangi pulau ini dengan 3 " + E.rHeart + " penuh!";
+      }
+      renderApp();
+      return;
+    }
+    a.px = nx;
+    a.py = ny;
+    a.steps++;
+    if (tile === "G") {
+      a.grid[ny][nx] = ".";
+      a.gems++;
+      a.xp += 10;
+      playSfx("xp");
+      a.log = E.dia + " Keren! Kamu menemukan Berlian Liburan! (+10 XP)";
+      burstCute(window.innerWidth / 2, Math.min(280, window.innerHeight / 2), 10);
+    } else if (tile === "H") {
+      a.grid[ny][nx] = ".";
+      if (a.hp < 3) {
+        a.hp++;
+        a.log = E.apple + " Nyam! Apel merah memulihkan +1 " + E.rHeart + " Nyawa!";
+      } else {
+        a.xp += 15;
+        a.log = E.apple + " Nyam! Nyawamu sudah penuh, kamu dapat bonus +15 XP!";
+      }
+      playSfx("levelup");
+      burstCute(window.innerWidth / 2, Math.min(280, window.innerHeight / 2), 10);
+    } else if (tile === "C") {
+      playSfx("xp");
+      a.modalQ = {
+        q: nextAdvQuestion(),
+        chestX: nx,
+        chestY: ny,
+        answered: false,
+        picked: -1,
+        isCorrect: false
+      };
+      a.log = E.gift + " Peti Harta Karun ditemukan! Jawab kuncinya untuk membuka peti!";
+      renderApp();
+      return;
+    } else if (tile === "E") {
+      if (a.chestsOpened >= a.chestsTotal) {
+        a.xp += 50;
+        playSfx("levelup");
+        burstCute(window.innerWidth / 2, Math.min(260, window.innerHeight / 2), 18);
+        if (a.level + 1 >= ADV_MAPS.length) {
+          a.victory = true;
+          a.log = E.trophy + " SELAMAT! Kamu menaklukkan seluruh 3 Pulau Petualangan!";
+          showToast(E.trophy + " JUARA PETUALANGAN DUNIA BLOK!");
+        } else {
+          a.stageClear = true;
+          a.log = E.portal + " Portal terbuka! Bonus +50 XP! Siap berlayar ke pulau berikutnya!";
+          showToast(E.portal + " Pulau selesai! +50 XP!");
+        }
+        renderApp();
+        return;
+      } else {
+        var sisa = a.chestsTotal - a.chestsOpened;
+        playSfx("click");
+        a.log = E.lock + " Portal masih terkunci! Buka " + sisa + " Peti Harta lagi ya!";
+      }
+    } else {
+      playSfx("click");
+      a.log = a.chestsOpened >= a.chestsTotal
+        ? E.portal + " Semua Peti sudah terbuka! Ayo lari ke Portal ungu yang bersinar!"
+        : E.steps + " Terus jelajahi pulau! Sisa Peti Harta: " + (a.chestsTotal - a.chestsOpened);
+    }
+    stepAdvSlimes();
+    if (slimeAt(a.px, a.py)) {
+      a.hp = Math.max(0, a.hp - 1);
+      playSfx("click");
+      a.log = E.slime + " Ups! Slime melompat ke arahmu! (-1 Nyawa)";
+      showToast(E.slime + " Ups! Terkena Slime! -1 " + E.rHeart);
+      if (a.hp <= 0) {
+        a.gameOver = true;
+        a.log = E.dizzy + " Nyawa habis! Ayo coba ulangi pulau ini dengan 3 " + E.rHeart + " penuh!";
+      }
+    }
+    renderApp();
+  }
+  function renderAdventure() {
+    var a = state.adv;
+    var map = ADV_MAPS[a.level] || ADV_MAPS[0];
+    var st = getStudent(state.selectedNo);
+    var heroStub = st || { no: 1 };
+    var playerName = st ? st.nama : "Petualang Kelas 3A";
+    var hearts = "";
+    for (var h = 0; h < 3; h++) hearts += h < a.hp ? E.rHeart : E.wHeart;
+    var portalReady = a.chestsOpened >= a.chestsTotal;
+    if (a.victory) {
+      return '' +
+        '\u003cdiv class="mc3a-panel" role="region"\u003e' +
+          '\u003cdiv class="mc3a-sec-head"\u003e' +
+            '\u003cdiv class="mc3a-h2"\u003e' + E.trophy + ' TAMAT! LEGENDA PULAU BLOK\u003c/div\u003e' +
+            '\u003cbutton type="button" class="mc3a-btn mc3a-btn-cream" data-action="game-menu"\u003e' + E.left + ' Menu Game\u003c/button\u003e' +
+          '\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-result-box"\u003e' +
+            '\u003cdiv style="font-size:60px;line-height:1.1;margin-bottom:8px;" data-spark="1"\u003e' + E.crown + '\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-pixel" style="font-size:clamp(14px,2.3vw,19px);font-weight:700;color:#0369a1;margin-bottom:6px;"\u003ePENJELAJAH SUPER DIAMOND!\u003c/div\u003e' +
+            '\u003cdiv style="font-size:14.5px;font-weight:700;color:#334155;margin-bottom:14px;"\u003eHebat sekali, ' + esc(playerName) + '! Semua 3 Pulau berhasil ditaklukkan!\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-stats-trio" style="max-width:460px;margin:0 auto 16px auto;"\u003e' +
+              '\u003cdiv class="mc3a-stat"\u003e\u003cdiv class="mc3a-stat-lbl"\u003eTotal XP\u003c/div\u003e\u003cdiv class="mc3a-stat-v" style="color:#0284c7;"\u003e' + a.xp + '\u003c/div\u003e\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-stat"\u003e\u003cdiv class="mc3a-stat-lbl"\u003eBerlian\u003c/div\u003e\u003cdiv class="mc3a-stat-v" style="color:#059669;"\u003e' + a.gems + ' ' + E.dia + '\u003c/div\u003e\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-stat"\u003e\u003cdiv class="mc3a-stat-lbl"\u003eLangkah\u003c/div\u003e\u003cdiv class="mc3a-stat-v" style="color:#9333ea;"\u003e' + a.steps + '\u003c/div\u003e\u003c/div\u003e' +
+            '\u003c/div\u003e' +
+            '\u003cdiv style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;"\u003e' +
+              '\u003cbutton type="button" class="mc3a-btn mc3a-btn-mint" data-game-start="petualangan"\u003e' + E.retry + ' Petualangan Baru\u003c/button\u003e' +
+              '\u003cbutton type="button" class="mc3a-btn mc3a-btn-sun" data-action="game-menu"\u003e' + E.target + ' Pilih Game Lain\u003c/button\u003e' +
+            '\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+        '\u003c/div\u003e';
+    }
+    var bannerOverlay = "";
+    if (a.stageClear) {
+      bannerOverlay = '\u003cdiv class="mc3a-adv-quest-box" style="text-align:center;"\u003e' +
+        '\u003cdiv style="font-size:44px;margin-bottom:6px;"\u003e' + E.portal + E.spark + '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-pixel" style="font-size:15px;font-weight:700;color:#059669;margin-bottom:6px;"\u003e' + esc(map.name) + ' SELESAI!\u003c/div\u003e' +
+        '\u003cdiv style="font-size:14px;font-weight:600;color:#334155;margin-bottom:12px;"\u003eKamu mendapatkan bonus +50 XP! Ayo berlayar menuju \u003cstrong\u003e' + esc(ADV_MAPS[a.level + 1].name) + '\u003c/strong\u003e!\u003c/div\u003e' +
+        '\u003cbutton type="button" class="mc3a-btn mc3a-btn-mint" data-action="adv-next-level"\u003e' + E.boat + ' Lanjut ke Pulau Berikutnya ' + E.right + '\u003c/button\u003e' +
+      '\u003c/div\u003e';
+    } else if (a.gameOver) {
+      bannerOverlay = '\u003cdiv class="mc3a-adv-quest-box" style="text-align:center;border-color:#f43f5e !important;"\u003e' +
+        '\u003cdiv style="font-size:42px;margin-bottom:6px;"\u003e' + E.gHeart + E.shield + '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-pixel" style="font-size:15px;font-weight:700;color:#be123c;margin-bottom:6px;"\u003eISTIRAHAT SEBENTAR YA!\u003c/div\u003e' +
+        '\u003cdiv style="font-size:14px;font-weight:600;color:#475569;margin-bottom:12px;"\u003eSlime hijau berhasil mengejutkanmu. Yuk ulangi pulau ini dengan 3 ' + E.rHeart + ' nyawa penuh!\u003c/div\u003e' +
+        '\u003cbutton type="button" class="mc3a-btn mc3a-btn-sun" data-action="adv-retry-level"\u003e' + E.retry + ' Ulangi ' + esc(map.name) + '\u003c/button\u003e' +
+      '\u003c/div\u003e';
+    } else if (a.modalQ) {
+      var mq = a.modalQ;
+      var qObj = mq.q;
+      var keys = ["A", "B", "C", "D"];
+      var qOpts = "";
+      for (var k = 0; k < qObj.opts.length; k++) {
+        var oCls = "mc3a-opt-btn";
+        if (mq.answered) {
+          if (k === qObj.ans) oCls += " mc3a-opt-ok";
+          else if (k === mq.picked) oCls += " mc3a-opt-no";
+        }
+        qOpts += '\u003cbutton type="button" class="' + oCls + '" data-adv-ans="' + k + '"' + (mq.answered ? ' disabled' : '') + '\u003e' +
+          '\u003cspan class="mc3a-opt-key"\u003e' + keys[k] + '\u003c/span\u003e' +
+          '\u003cspan\u003e' + esc(qObj.opts[k]) + '\u003c/span\u003e' +
+        '\u003c/button\u003e';
+      }
+      var qFoot = "";
+      if (mq.answered && !mq.isCorrect) {
+        qFoot = '\u003cdiv class="mc3a-fb-box mc3a-fb-no"\u003e' +
+          '\u003cdiv style="flex:1 1 200px;min-width:0;"\u003e' +
+            '\u003cdiv style="font-size:14.5px;font-weight:700;margin-bottom:3px;"\u003e' + E.key + ' Peti belum terbuka! Yuk baca penjelasannya:\u003c/div\u003e' +
+            '\u003cdiv style="font-size:13px;font-weight:600;"\u003e' + esc(qObj.exp) + '\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+          '\u003cbutton type="button" class="mc3a-btn mc3a-btn-sun" data-action="adv-retry-chest"\u003e' + E.retry + ' Coba Soal Baru\u003c/button\u003e' +
+        '\u003c/div\u003e';
+      }
+      bannerOverlay = '\u003cdiv class="mc3a-adv-quest-box"\u003e' +
+        '\u003cdiv style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;"\u003e' +
+          '\u003cspan class="mc3a-pixel" style="font-size:13px;font-weight:700;color:#b45309;"\u003e' + E.gift + ' KUNCI PETI HARTA KARUN (+30 XP)\u003c/span\u003e' +
+          '\u003cspan class="mc3a-subj-tag" style="background:#fef3c7 !important;color:#92400e !important;"\u003e' + qObj.ico + ' ' + esc(qObj.cat) + '\u003c/span\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-q-story"\u003e\u003cspan style="font-size:24px;line-height:1;flex-shrink:0;"\u003e' + qObj.ico + '\u003c/span\u003e\u003cspan\u003e' + esc(qObj.story) + '\u003c/span\u003e\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-q-text"\u003e' + esc(qObj.q) + '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-opts-grid"\u003e' + qOpts + '\u003c/div\u003e' +
+        qFoot +
+      '\u003c/div\u003e';
+    }
+    var tilesHtml = "";
+    for (var y = 0; y < a.grid.length; y++) {
+      for (var x = 0; x < a.grid[y].length; x++) {
+        var ch = a.grid[y][x];
+        var isHero = a.px === x && a.py === y;
+        var hasSlime = slimeAt(x, y) != null;
+        var isNear = (Math.abs(a.px - x) + Math.abs(a.py - y)) === 1;
+        var tCls = "mc3a-tile ";
+        if (ch === "T") tCls += "mc3a-tile-tree";
+        else if (ch === "W") tCls += "mc3a-tile-water";
+        else if (ch === "B") tCls += "mc3a-tile-bridge";
+        else if (ch === "E") tCls += portalReady ? "mc3a-tile-portal-open" : "mc3a-tile-portal-lock";
+        else tCls += ((x + y) % 2 === 0 ? "mc3a-tile-g1" : "mc3a-tile-g2");
+        if (isNear && ch !== "T" && ch !== "W") tCls += " mc3a-tile-near";
+        var content = "";
+        if (isHero) {
+          var flip = a.facing === "left" ? "transform:scaleX(-1);" : "";
+          content = '\u003cspan class="mc3a-hero-spr" style="' + flip + '"\u003e' + renderAvatar(heroStub, 28) + '\u003c/span\u003e';
+        } else if (hasSlime) {
+          content = '\u003cspan class="mc3a-slime-spr"\u003e' + E.slime + '\u003c/span\u003e';
+        } else if (ch === "T") {
+          content = E.tree;
+        } else if (ch === "W") {
+          content = E.wave;
+        } else if (ch === "C") {
+          content = '\u003cspan class="mc3a-gem-spr"\u003e' + E.gift + '\u003c/span\u003e';
+        } else if (ch === "G") {
+          content = '\u003cspan class="mc3a-gem-spr"\u003e' + E.dia + '\u003c/span\u003e';
+        } else if (ch === "H") {
+          content = '\u003cspan class="mc3a-gem-spr"\u003e' + E.apple + '\u003c/span\u003e';
+        } else if (ch === "E") {
+          content = portalReady ? '\u003cspan class="mc3a-portal-spr"\u003e' + E.portal + '\u003c/span\u003e' : E.lock;
+        } else if (ch === "." && (x * 7 + y * 13) % 11 === 0) {
+          content = '\u003cspan style="font-size:13px;opacity:0.75;"\u003e' + E.daisy + '\u003c/span\u003e';
+        }
+        tilesHtml += '\u003cbutton type="button" class="' + tCls + '" data-adv-tile="' + x + ',' + y + '" aria-label="Petak ' + x + ',' + y + '"\u003e' + content + '\u003c/button\u003e';
+      }
+    }
+    return '' +
+      '\u003cdiv class="mc3a-panel" role="region"\u003e' +
+        '\u003cdiv class="mc3a-sec-head"\u003e' +
+          '\u003cdiv class="mc3a-h2"\u003e' + E.compass + ' ' + esc(map.name) + '\u003c/div\u003e' +
+          '\u003cdiv style="display:flex;gap:7px;flex-wrap:wrap;"\u003e' +
+            '\u003cbutton type="button" class="mc3a-btn mc3a-btn-sun" data-action="adv-retry-level"\u003e' + E.retry + ' Ulang Pulau\u003c/button\u003e' +
+            '\u003cbutton type="button" class="mc3a-btn mc3a-btn-cream" data-action="game-menu"\u003e' + E.left + ' Menu Game\u003c/button\u003e' +
+          '\u003c/div\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-game-hud"\u003e' +
+          '\u003cdiv class="mc3a-hud-pills"\u003e' +
+            '\u003cspan class="mc3a-hud-pill"\u003e' + hearts + '\u003c/span\u003e' +
+            '\u003cspan class="mc3a-hud-pill"\u003e' + E.gift + ' Peti: ' + a.chestsOpened + '/' + a.chestsTotal + '\u003c/span\u003e' +
+            '\u003cspan class="mc3a-hud-pill"\u003e' + E.dia + ' ' + a.xp + ' XP\u003c/span\u003e' +
+            '\u003cspan class="mc3a-hud-pill"\u003e' + E.island + ' Pulau ' + (a.level + 1) + '/' + ADV_MAPS.length + '\u003c/span\u003e' +
+          '\u003c/div\u003e' +
+          '\u003cspan class="mc3a-hud-pill" style="background:' + (portalReady ? 'rgba(168,85,247,0.55)' : 'rgba(255,255,255,0.2)') + ' !important;"\u003e' + (portalReady ? E.portal + ' Portal Siap!' : E.lock + ' Portal Terkunci') + '\u003c/span\u003e' +
+        '\u003c/div\u003e' +
+        bannerOverlay +
+        '\u003cdiv class="mc3a-adv-layout"\u003e' +
+          '\u003cdiv class="mc3a-adv-board-wrap"\u003e' +
+            '\u003cdiv class="mc3a-adv-log"\u003e' + esc(a.log) + '\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-adv-grid"\u003e' + tilesHtml + '\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-adv-side"\u003e' +
+            '\u003cdiv class="mc3a-dpad-box"\u003e' +
+              '\u003cdiv class="mc3a-pixel" style="font-size:12.5px;font-weight:700;color:#1e3a5f;"\u003e' + E.joy + ' KONTROL PETUALANG\u003c/div\u003e' +
+              '\u003cdiv style="font-size:12px;color:#64748b;font-weight:600;margin-top:3px;"\u003eKlik petak sekitar, tombol panah, atau keyboard (WASD/Panah)\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-dpad-grid"\u003e' +
+                '\u003cdiv\u003e\u003c/div\u003e' +
+                '\u003cbutton type="button" class="mc3a-dpad-btn" data-adv-move="0,-1" aria-label="Jalan Atas"\u003e' + E.up + '\u003c/button\u003e' +
+                '\u003cdiv\u003e\u003c/div\u003e' +
+                '\u003cbutton type="button" class="mc3a-dpad-btn" data-adv-move="-1,0" aria-label="Jalan Kiri"\u003e' + E.left + '\u003c/button\u003e' +
+                '\u003cdiv class="mc3a-dpad-center"\u003e' + E.compass + '\u003c/div\u003e' +
+                '\u003cbutton type="button" class="mc3a-dpad-btn" data-adv-move="1,0" aria-label="Jalan Kanan"\u003e' + E.right + '\u003c/button\u003e' +
+                '\u003cdiv\u003e\u003c/div\u003e' +
+                '\u003cbutton type="button" class="mc3a-dpad-btn" data-adv-move="0,1" aria-label="Jalan Bawah"\u003e' + E.down + '\u003c/button\u003e' +
+                '\u003cdiv\u003e\u003c/div\u003e' +
+              '\u003c/div\u003e' +
+            '\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-box-white"\u003e' +
+              '\u003cdiv class="mc3a-pixel" style="font-size:12px;font-weight:700;color:#1e3a5f;margin-bottom:8px;"\u003e' + E.map + ' PETUNJUK PETA\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-legend-grid"\u003e' +
+                '\u003cdiv class="mc3a-legend-item"\u003e' + E.gift + ' Peti (+30 XP)\u003c/div\u003e' +
+                '\u003cdiv class="mc3a-legend-item"\u003e' + E.dia + ' Berlian (+10 XP)\u003c/div\u003e' +
+                '\u003cdiv class="mc3a-legend-item"\u003e' + E.apple + ' Apel (+1 ' + E.rHeart + ')\u003c/div\u003e' +
+                '\u003cdiv class="mc3a-legend-item"\u003e' + E.slime + ' Slime (Hindari!)\u003c/div\u003e' +
+                '\u003cdiv class="mc3a-legend-item"\u003e' + E.portal + ' Portal Akhir\u003c/div\u003e' +
+                '\u003cdiv class="mc3a-legend-item"\u003e' + E.wood + ' Jembatan Kayu\u003c/div\u003e' +
+              '\u003c/div\u003e' +
+            '\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+        '\u003c/div\u003e' +
+      '\u003c/div\u003e';
+  }
+  function startGame(mode) {
+    if (mode === "petualangan") {
+      startAdventure();
+      return;
+    }
+    var pool = [];
+    if (mode === "literasi") {
+      pool = shuffleArr(GAME_LITERASI).slice(0, 8);
+    } else if (mode === "numerasi") {
+      pool = shuffleArr(GAME_NUMERASI).slice(0, 8);
+    } else {
+      var litPick = shuffleArr(GAME_LITERASI).slice(0, 4);
+      var numPick = shuffleArr(GAME_NUMERASI).slice(0, 4);
+      pool = shuffleArr(litPick.concat(numPick));
+    }
+    state.game = {
+      mode: mode,
+      questions: pool,
+      idx: 0,
+      score: 0,
+      correct: 0,
+      streak: 0,
+      bestStreak: 0,
+      answered: false,
+      picked: -1,
+      finished: false
+    };
+    playSfx("levelup");
+    renderApp();
+  }
+  function renderGame() {
+    var g = state.game;
+    if (g.mode === "petualangan") return renderAdventure();
+    var st = getStudent(state.selectedNo);
+    var playerName = st ? st.nama : "Petualang Kelas 3A";
+    if (!g.mode) {
+      return '' +
+        '\u003cdiv class="mc3a-panel" role="region"\u003e' +
+          '\u003cdiv class="mc3a-sec-head"\u003e' +
+            '\u003cdiv class="mc3a-h2"\u003e' + E.game + ' GAME LIBURAN LITERASI DAN NUMERASI\u003c/div\u003e' +
+            '\u003cspan style="font-size:12.5px;font-weight:700;color:#7c3aed;background:#f3e8ff !important;padding:4px 10px;border-radius:8px;border:2px solid #c084fc !important;"\u003e' + E.palm + ' Khusus Kelas 3 SD\u003c/span\u003e' +
+          '\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-welcome-box" style="margin-bottom:14px;padding:18px 14px !important;"\u003e' +
+            '\u003cdiv class="mc3a-welcome-title"\u003eHALO, ' + esc(playerName) + '! YUK MAIN SAMBIL BELAJAR!\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-welcome-desc" style="margin-bottom:6px !important;"\u003ePilih game petualangan menjelajahi pulau Minecraft atau kuis seru Literasi dan Numerasi ringan khas Kelas 3 SD!\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-game-modes"\u003e' +
+            '\u003cdiv class="mc3a-mode-card mc3a-mode-featured" data-game-start="petualangan"\u003e' +
+              '\u003cspan class="mc3a-mode-ribbon"\u003eSERU!\u003c/span\u003e' +
+              '\u003cdiv class="mc3a-mode-ico" style="background:#bbf7d0 !important;"\u003e' + E.compass + '\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-mode-title"\u003ePETUALANGAN PULAU BLOK\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-mode-desc"\u003eJalan keliling 3 pulau, hindari Slime hijau, ambil berlian, buka Peti Harta, dan nyalakan Portal!\u003c/div\u003e' +
+              '\u003cspan class="mc3a-btn mc3a-btn-mint" style="width:100% !important;"\u003e' + E.play + ' Mulai Petualangan\u003c/span\u003e' +
+            '\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-mode-card" data-game-start="literasi"\u003e' +
+              '\u003cdiv class="mc3a-mode-ico" style="background:#dbeafe !important;"\u003e' + E.openBook + '\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-mode-title"\u003eKUIS LITERASI\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-mode-desc"\u003eMembaca cerita singkat, lawan kata, tanda baca, dan kalimat sopan.\u003c/div\u003e' +
+              '\u003cspan class="mc3a-btn mc3a-btn-sun" style="width:100% !important;"\u003e' + E.play + ' Main Literasi\u003c/span\u003e' +
+            '\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-mode-card" data-game-start="numerasi"\u003e' +
+              '\u003cdiv class="mc3a-mode-ico" style="background:#fef3c7 !important;"\u003e' + E.nums + '\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-mode-title"\u003eKUIS NUMERASI\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-mode-desc"\u003eHitung tambah, kurang, kali, bagi, pecahan, uang, dan jam sederhana.\u003c/div\u003e' +
+              '\u003cspan class="mc3a-btn mc3a-btn-sun" style="width:100% !important;"\u003e' + E.play + ' Main Numerasi\u003c/span\u003e' +
+            '\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-mode-card" data-game-start="campuran"\u003e' +
+              '\u003cdiv class="mc3a-mode-ico" style="background:#fce7f3 !important;"\u003e' + E.rainbow + '\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-mode-title"\u003eKUIS CAMPURAN SERU\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-mode-desc"\u003eGabungan acak 4 soal Literasi dan 4 soal Numerasi. Tantangan liburan!\u003c/div\u003e' +
+              '\u003cspan class="mc3a-btn mc3a-btn-pink" style="width:100% !important;"\u003e' + E.play + ' Main Campuran\u003c/span\u003e' +
+            '\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+        '\u003c/div\u003e';
+    }
+    var modeLabel = g.mode === "literasi" ? E.openBook + " Literasi" : g.mode === "numerasi" ? E.nums + " Numerasi" : E.rainbow + " Campuran";
+    if (g.finished) {
+      var totalQ = g.questions.length;
+      var pct = Math.round((g.correct / totalQ) * 100);
+      var trophy = pct >= 90 ? E.dia : pct >= 75 ? E.trophy : pct >= 50 ? E.glowStar : E.rocket;
+      var rankTitle = pct >= 90 ? "JUARA LIBURAN DIAMOND!" : pct >= 75 ? "PETUALANG CERDAS EMERALD!" : pct >= 50 ? "BINTANG LIBURAN GOLD!" : "PEMBELAJAR HEBAT SEMANGAT!";
+      var msg = pct >= 90
+        ? "Luar biasa! Kamu sangat teliti dan siap menyongsong Semester 2 dengan penuh percaya diri!"
+        : pct >= 75
+          ? "Hebat sekali! Pemahamanmu sudah sangat bagus. Terus berlatih santai saat liburan ya!"
+          : "Bagus sudah berani mencoba! Yuk main lagi untuk mengumpulkan lebih banyak bintang XP!";
+      return '' +
+        '\u003cdiv class="mc3a-panel" role="region"\u003e' +
+          '\u003cdiv class="mc3a-sec-head"\u003e' +
+            '\u003cdiv class="mc3a-h2"\u003e' + E.trophy + ' HASIL PETUALANGAN LIBURAN\u003c/div\u003e' +
+            '\u003cspan style="font-size:12.5px;font-weight:700;color:#0284c7;"\u003e' + modeLabel + '\u003c/span\u003e' +
+          '\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-result-box"\u003e' +
+            '\u003cdiv style="font-size:58px;line-height:1.1;margin-bottom:8px;" data-spark="1"\u003e' + trophy + '\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-pixel" style="font-size:clamp(14px,2.3vw,19px);font-weight:700;color:#0369a1;margin-bottom:6px;"\u003e' + rankTitle + '\u003c/div\u003e' +
+            '\u003cdiv style="font-size:14.5px;font-weight:700;color:#334155;margin-bottom:14px;"\u003eSelamat, ' + esc(playerName) + '!\u003c/div\u003e' +
+            '\u003cdiv class="mc3a-stats-trio" style="max-width:460px;margin:0 auto 16px auto;"\u003e' +
+              '\u003cdiv class="mc3a-stat"\u003e\u003cdiv class="mc3a-stat-lbl"\u003eBenar\u003c/div\u003e\u003cdiv class="mc3a-stat-v" style="color:#059669;"\u003e' + g.correct + '/' + totalQ + '\u003c/div\u003e\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-stat"\u003e\u003cdiv class="mc3a-stat-lbl"\u003eTotal XP\u003c/div\u003e\u003cdiv class="mc3a-stat-v" style="color:#0284c7;"\u003e' + g.score + '\u003c/div\u003e\u003c/div\u003e' +
+              '\u003cdiv class="mc3a-stat"\u003e\u003cdiv class="mc3a-stat-lbl"\u003eNilai\u003c/div\u003e\u003cdiv class="mc3a-stat-v" style="color:#9333ea;"\u003e' + pct + '\u003c/div\u003e\u003c/div\u003e' +
+            '\u003c/div\u003e' +
+            '\u003cdiv style="max-width:520px;margin:0 auto 18px auto;font-size:14px;font-weight:600;color:#475569;line-height:1.55;"\u003e"' + msg + '"\u003c/div\u003e' +
+            '\u003cdiv style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;"\u003e' +
+              '\u003cbutton type="button" class="mc3a-btn mc3a-btn-mint" data-game-start="' + esc(g.mode) + '"\u003e' + E.retry + ' Main Lagi (Soal Acak)\u003c/button\u003e' +
+              '\u003cbutton type="button" class="mc3a-btn mc3a-btn-sun" data-action="game-menu"\u003e' + E.target + ' Pilih Mode Lain\u003c/button\u003e' +
+            '\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+        '\u003c/div\u003e';
+    }
+    var curQ = g.questions[g.idx];
+    var keys = ["A", "B", "C", "D"];
+    var optsHtml = "";
+    for (var k = 0; k < curQ.opts.length; k++) {
+      var cls = "mc3a-opt-btn";
+      if (g.answered) {
+        if (k === curQ.ans) cls += " mc3a-opt-ok";
+        else if (k === g.picked) cls += " mc3a-opt-no";
+      }
+      optsHtml += '\u003cbutton type="button" class="' + cls + '" data-game-ans="' + k + '"' + (g.answered ? ' disabled' : '') + '\u003e' +
+        '\u003cspan class="mc3a-opt-key"\u003e' + keys[k] + '\u003c/span\u003e' +
+        '\u003cspan\u003e' + esc(curQ.opts[k]) + '\u003c/span\u003e' +
+      '\u003c/button\u003e';
+    }
+    var fbHtml = "";
+    if (g.answered) {
+      var isRight = g.picked === curQ.ans;
+      var isLast = g.idx + 1 >= g.questions.length;
+      fbHtml = '\u003cdiv class="mc3a-fb-box ' + (isRight ? 'mc3a-fb-ok' : 'mc3a-fb-no') + '"\u003e' +
+        '\u003cdiv style="flex:1 1 220px;min-width:0;"\u003e' +
+          '\u003cdiv style="font-size:15px;font-weight:700;margin-bottom:3px;"\u003e' + (isRight ? E.party + ' Hebat! Jawabanmu Benar!' : E.bulb + ' Belum tepat, yuk lihat cara mudahnya!') + '\u003c/div\u003e' +
+          '\u003cdiv style="font-size:13.5px;font-weight:600;line-height:1.45;"\u003e' + esc(curQ.exp) + '\u003c/div\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cbutton type="button" class="mc3a-btn ' + (isLast ? 'mc3a-btn-sun' : 'mc3a-btn-mint') + '" data-action="game-next"\u003e' + (isLast ? E.trophy + ' Lihat Hasil' : 'Lanjut ' + E.right) + '\u003c/button\u003e' +
+      '\u003c/div\u003e';
+    }
+    var progPct = Math.round(((g.idx + (g.answered ? 1 : 0)) / g.questions.length) * 100);
+    return '' +
+      '\u003cdiv class="mc3a-panel" role="region"\u003e' +
+        '\u003cdiv class="mc3a-sec-head"\u003e' +
+          '\u003cdiv class="mc3a-h2"\u003e' + E.game + ' ' + modeLabel + ' ' + E.dot + ' KELAS 3\u003c/div\u003e' +
+          '\u003cbutton type="button" class="mc3a-btn mc3a-btn-cream" data-action="game-menu"\u003e' + E.left + ' Menu Game\u003c/button\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-game-hud"\u003e' +
+          '\u003cdiv class="mc3a-hud-pills"\u003e' +
+            '\u003cspan class="mc3a-hud-pill"\u003e' + E.pin + ' Soal ' + (g.idx + 1) + ' / ' + g.questions.length + '\u003c/span\u003e' +
+            '\u003cspan class="mc3a-hud-pill"\u003e' + E.dia + ' ' + g.score + ' XP\u003c/span\u003e' +
+            (g.streak >= 2 ? '\u003cspan class="mc3a-hud-pill" style="background:rgba(253,224,71,0.35) !important;"\u003e' + E.fire + ' ' + g.streak + 'x Beruntun!\u003c/span\u003e' : '') +
+          '\u003c/div\u003e' +
+          '\u003cdiv style="flex:1 1 160px;min-width:120px;max-width:240px;"\u003e' +
+            '\u003cdiv class="mc3a-xp-track"\u003e\u003cdiv class="mc3a-xp-fill" style="width:' + progPct + '%;"\u003e\u003c/div\u003e\u003c/div\u003e' +
+          '\u003c/div\u003e' +
+        '\u003c/div\u003e' +
+        '\u003cdiv class="mc3a-q-card"\u003e' +
+          '\u003cdiv style="margin-bottom:10px;"\u003e\u003cspan class="mc3a-subj-tag" style="background:#e0f2fe !important;color:#0369a1 !important;font-size:12px !important;padding:4px 10px !important;"\u003e' + curQ.ico + ' Soal ' + esc(curQ.cat) + '\u003c/span\u003e\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-q-story"\u003e\u003cspan style="font-size:28px;line-height:1;flex-shrink:0;"\u003e' + curQ.ico + '\u003c/span\u003e\u003cspan\u003e' + esc(curQ.story) + '\u003c/span\u003e\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-q-text"\u003e' + esc(curQ.q) + '\u003c/div\u003e' +
+          '\u003cdiv class="mc3a-opts-grid"\u003e' + optsHtml + '\u003c/div\u003e' +
+          fbHtml +
+        '\u003c/div\u003e' +
+      '\u003c/div\u003e';
+  }
+  function updateContainerBreakpoint(root) {
+    if (!root) return;
+    var w = root.clientWidth || root.getBoundingClientRect().width || window.innerWidth;
+    root.classList.toggle("mc3a-w-md", w <= 840);
+    root.classList.toggle("mc3a-w-sm", w <= 600);
+    root.classList.toggle("mc3a-w-xs", w <= 420);
+    root.classList.toggle("mc3a-w-xxs", w <= 330);
+  }
+  function renderApp() {
+    var rootEl = document.getElementById(ROOT_ID);
+    if (rootEl) rootEl.classList.toggle("mc3a-is-start", !state.started);
+    var startEl = document.getElementById("mc3a-start-screen");
+    var appEl = document.getElementById("mc3a-app-content");
+    if (startEl) {
+      if (state.started) {
+        startEl.classList.add("mc3a-hidden");
+        startEl.style.setProperty("display", "none", "important");
+        if (startEl.parentNode) startEl.parentNode.removeChild(startEl);
+      } else {
+        startEl.classList.remove("mc3a-hidden");
+      }
+    }
+    if (appEl) {
+      appEl.classList.toggle("mc3a-hidden", !state.started);
+    }
+    if (state.started && rootEl) updateContainerBreakpoint(rootEl);
+    var main = document.getElementById("mc3a-main-view");
+    if (!main) return;
+    var tabs = document.querySelectorAll("#mc-rapor-3a .mc3a-tab");
+    for (var i = 0; i < tabs.length; i++) {
+      tabs[i].classList.toggle("mc3a-active", tabs[i].getAttribute("data-tab") === state.activeTab);
+    }
+    if (state.activeTab === "rapor") main.innerHTML = renderRapor();
+    else if (state.activeTab === "rekap") main.innerHTML = renderRekap();
+    else if (state.activeTab === "statistik") main.innerHTML = renderStatistik();
+    else if (state.activeTab === "game") main.innerHTML = renderGame();
+    else main.innerHTML = renderMisi();
+  }
+  function selectStudent(no, fx) {
+    var parsed = parseInt(no, 10);
+    if (!parsed || isNaN(parsed)) {
+      state.selectedNo = null;
+      state.simScores = [];
+      renderApp();
+      if (fx) playSfx("click");
+      return;
+    }
+    var st = getStudent(parsed);
+    if (!st) return;
+    state.selectedNo = st.no;
+    state.simScores = st.s.slice();
+    renderApp();
+    if (fx) {
+      playSfx("levelup");
+      var av = document.getElementById("mc3a-avatar-box");
+      if (av) {
+        av.classList.add("mc3a-jelly-on");
+        var rc = av.getBoundingClientRect();
+        burstCute(rc.left + rc.width / 2, rc.top + rc.height / 2, 14);
+      } else {
+        burstCute(window.innerWidth / 2, Math.min(260, window.innerHeight / 2), 12);
+      }
+      showToast(E.party + " Rapor " + st.nama + " terbuka!");
+    }
+  }
+  function init() {
+    var root = document.getElementById(ROOT_ID);
+    if (!root || root.getAttribute("data-mc3a-ready") === "1") return;
+    root.setAttribute("data-mc3a-ready", "1");
+    injectAssets();
+    mountShell(root);
+    updateContainerBreakpoint(root);
+    try {
+      if (typeof ResizeObserver === "function") {
+        var ro = new ResizeObserver(function () { updateContainerBreakpoint(root); });
+        ro.observe(root);
+      }
+    } catch (e) {}
+    window.addEventListener("resize", function () { updateContainerBreakpoint(root); });
+    setTimeout(function () { updateContainerBreakpoint(root); }, 180);
+    var main = document.getElementById("mc3a-main-view");
+    if (!main) return;
+    root.addEventListener("click", function (e) {
+      var target = e.target;
+      var tabBtn = target.closest ? target.closest(".mc3a-tab") : null;
+      if (tabBtn) {
+        playSfx("click");
+        state.activeTab = tabBtn.getAttribute("data-tab");
+        renderApp();
+        return;
+      }
+      if (target.closest && target.closest("#mc3a-btn-theme")) {
+        playSfx("click");
+        state.nightMode = !state.nightMode;
+        root.classList.toggle("mc3a-night", state.nightMode);
+        document.getElementById("mc3a-theme-icon").textContent = state.nightMode ? E.moon : E.sun;
+        document.getElementById("mc3a-theme-text").textContent = state.nightMode ? "Malam" : "Siang";
+        showToast(state.nightMode ? E.moon + " Mode Malam Berbintang aktif!" : E.sun + " Mode Siang Cerah aktif!");
+        return;
+      }
+      if (target.closest && target.closest("#mc3a-btn-sfx")) {
+        state.sfxOn = !state.sfxOn;
+        document.getElementById("mc3a-sfx-icon").textContent = state.sfxOn ? E.spkOn : E.spkOff;
+        document.getElementById("mc3a-sfx-text").textContent = state.sfxOn ? "Suara: ON" : "Suara: OFF";
+        if (state.sfxOn) { playSfx("xp"); showToast(E.spkOn + " Suara 8-bit dinyalakan!"); }
+        else showToast(E.spkOff + " Suara dimatikan.");
+        return;
+      }
+      var openEl = target.closest ? target.closest("[data-open-rapor]") : null;
+      if (openEl) {
+        state.activeTab = "rapor";
+        selectStudent(parseInt(openEl.getAttribute("data-open-rapor"), 10), true);
+        if (root.scrollIntoView) root.scrollIntoView({ behavior: "smooth", block: "start" });
+        return;
+      }
+      var gameStartEl = target.closest ? target.closest("[data-game-start]") : null;
+      if (gameStartEl) {
+        startGame(gameStartEl.getAttribute("data-game-start"));
+        burstCute(e.clientX || 200, e.clientY || 200, 12);
+        return;
+      }
+      var advMoveEl = target.closest ? target.closest("[data-adv-move]") : null;
+      if (advMoveEl) {
+        var parts = advMoveEl.getAttribute("data-adv-move").split(",");
+        moveAdvHero(parseInt(parts[0], 10), parseInt(parts[1], 10));
+        return;
+      }
+      var advTileEl = target.closest ? target.closest("[data-adv-tile]") : null;
+      if (advTileEl) {
+        var tp = advTileEl.getAttribute("data-adv-tile").split(",");
+        var tx = parseInt(tp[0], 10);
+        var ty = parseInt(tp[1], 10);
+        var dx = tx - state.adv.px;
+        var dy = ty - state.adv.py;
+        if (dx !== 0 || dy !== 0) {
+          if (Math.abs(dx) >= Math.abs(dy)) moveAdvHero(dx > 0 ? 1 : -1, 0);
+          else moveAdvHero(0, dy > 0 ? 1 : -1);
+        }
+        return;
+      }
+      var advAnsEl = target.closest ? target.closest("[data-adv-ans]") : null;
+      if (advAnsEl) {
+        var mq = state.adv.modalQ;
+        if (!mq || mq.answered) return;
+        var pick = parseInt(advAnsEl.getAttribute("data-adv-ans"), 10);
+        mq.answered = true;
+        mq.picked = pick;
+        mq.isCorrect = pick === mq.q.ans;
+        if (mq.isCorrect) {
+          var adv = state.adv;
+          adv.grid[mq.chestY][mq.chestX] = ".";
+          adv.chestsOpened++;
+          adv.xp += 30;
+          adv.modalQ = null;
+          playSfx("levelup");
+          burstCute(e.clientX || 200, e.clientY || 200, 16);
+          if (adv.chestsOpened >= adv.chestsTotal) {
+            adv.log = E.party + " Semua Peti Harta terbuka! Portal ungu kini menyala, ayo masuk!";
+            showToast(E.portal + " Portal Akhir sudah menyala! +30 XP!");
+          } else {
+            adv.log = E.gift + " Peti terbuka! (+30 XP) Sisa " + (adv.chestsTotal - adv.chestsOpened) + " peti lagi!";
+            showToast(E.gift + " Peti terbuka! +30 XP!");
+          }
+        } else {
+          playSfx("click");
+          showToast(E.bulb + " Coba soal baru untuk membuka petinya ya!");
+        }
+        renderApp();
+        return;
+      }
+      var gameAnsEl = target.closest ? target.closest("[data-game-ans]") : null;
+      if (gameAnsEl) {
+        var g = state.game;
+        if (!g.mode || g.answered || g.finished) return;
+        var picked = parseInt(gameAnsEl.getAttribute("data-game-ans"), 10);
+        var qObj = g.questions[g.idx];
+        g.answered = true;
+        g.picked = picked;
+        if (picked === qObj.ans) {
+          g.correct++;
+          g.streak++;
+          if (g.streak > g.bestStreak) g.bestStreak = g.streak;
+          var bonus = g.streak >= 3 ? 5 : 0;
+          g.score += 10 + bonus;
+          playSfx("levelup");
+          burstCute(e.clientX || 200, e.clientY || 200, 14);
+          showToast(bonus > 0 ? E.fire + " Keren! Benar +15 XP (Bonus Beruntun)!" : E.star + " Benar! +10 XP Bintang!");
+        } else {
+          g.streak = 0;
+          playSfx("click");
+          showToast(E.bulb + " Tidak apa-apa, yuk lihat pembahasannya!");
+        }
+        renderApp();
+        return;
+      }
+      var actEl = target.closest ? target.closest("[data-action]") : null;
+      if (actEl) {
+        var act = actEl.getAttribute("data-action");
+        if (act === "start-app") {
+          state.started = true;
+          state.activeTab = "rapor";
+          playSfx("levelup");
+          burstCute(e.clientX || window.innerWidth / 2, e.clientY || 260, 18);
+          renderApp();
+          var appBox = document.getElementById("mc3a-app-content");
+          if (appBox) {
+            appBox.classList.remove("mc3a-student-reveal");
+            void appBox.offsetWidth;
+            appBox.classList.add("mc3a-student-reveal");
+          }
+          if (root.scrollIntoView) root.scrollIntoView({ behavior: "smooth", block: "start" });
+          showToast(E.party + " Selamat datang di Rapor Interaktif Kelas 3A!");
+        } else if (act === "clear-student") {
+          selectStudent(null, true);
+          showToast(E.lock + " Data siswa disembunyikan kembali.");
+        } else if (act === "avatar") {
+          state.avatarStyleIdx = (state.avatarStyleIdx + 1) % 6;
+          playSfx("levelup");
+          burstCute(e.clientX || 200, e.clientY || 200, 12);
+          renderApp();
+          showToast(E.spark + " Gaya Avatar baru! +100 XP Semangat!");
+        } else if (act === "boost") {
+          var stCur = getStudent(state.selectedNo);
+          if (!stCur) return;
+          playSfx("levelup");
+          var orig = stCur.s;
+          for (var b = 0; b < orig.length; b++) state.simScores[b] = Math.min(100, orig[b] + 5);
+          burstCute(e.clientX || 200, e.clientY || 200, 14);
+          renderApp();
+          showToast(E.bolt + " Target +5 aktif! Yuk wujudkan di Semester 2!");
+        } else if (act === "reset") {
+          var stRes = getStudent(state.selectedNo);
+          if (!stRes) return;
+          playSfx("click");
+          state.simScores = stRes.s.slice();
+          renderApp();
+          showToast(E.reset + " Simulasi dikembalikan ke nilai Semester 1.");
+        } else if (act === "game-menu") {
+          playSfx("click");
+          state.game.mode = null;
+          state.game.finished = false;
+          renderApp();
+        } else if (act === "adv-next-level") {
+          loadAdvLevel(state.adv.level + 1, false);
+          playSfx("levelup");
+          burstCute(e.clientX || 200, e.clientY || 200, 14);
+          renderApp();
+        } else if (act === "adv-retry-level") {
+          loadAdvLevel(state.adv.level, false);
+          playSfx("click");
+          renderApp();
+        } else if (act === "adv-retry-chest") {
+          if (state.adv.modalQ) {
+            state.adv.modalQ.q = nextAdvQuestion();
+            state.adv.modalQ.answered = false;
+            state.adv.modalQ.picked = -1;
+            state.adv.modalQ.isCorrect = false;
+            playSfx("click");
+            renderApp();
+          }
+        } else if (act === "game-next") {
+          var gm = state.game;
+          if (gm.idx + 1 >= gm.questions.length) {
+            gm.finished = true;
+            playSfx("levelup");
+            burstCute(window.innerWidth / 2, Math.min(260, window.innerHeight / 2), 18);
+            showToast(E.trophy + " Yeay! Petualangan liburan selesai!");
+          } else {
+            gm.idx++;
+            gm.answered = false;
+            gm.picked = -1;
+            playSfx("click");
+          }
+          renderApp();
+        }
+        return;
+      }
+      var spEl = target.closest ? target.closest("[data-spark]") : null;
+      if (spEl) {
+        playSfx("xp");
+        burstCute(e.clientX || 200, e.clientY || 200, 10);
+      }
+    });
+    main.addEventListener("input", function (e) {
+      var t = e.target;
+      if (t.hasAttribute("data-sim-idx")) {
+        var idx = parseInt(t.getAttribute("data-sim-idx"), 10);
+        state.simScores[idx] = parseInt(t.value, 10);
+        renderApp();
+      }
+    });
+    main.addEventListener("change", function (e) {
+      var t = e.target;
+      if (t.id === "mc3a-select" || t.id === "mc3a-misi-select") {
+        selectStudent(t.value, true);
+      }
+    });
+    window.addEventListener("keydown", function (e) {
+      if (state.activeTab !== "game" || state.game.mode !== "petualangan") return;
+      if (state.adv.modalQ || state.adv.stageClear || state.adv.victory || state.adv.gameOver) return;
+      var k = e.key;
+      if (k === "ArrowUp" || k === "w" || k === "W") { e.preventDefault(); moveAdvHero(0, -1); }
+      else if (k === "ArrowDown" || k === "s" || k === "S") { e.preventDefault(); moveAdvHero(0, 1); }
+      else if (k === "ArrowLeft" || k === "a" || k === "A") { e.preventDefault(); moveAdvHero(-1, 0); }
+      else if (k === "ArrowRight" || k === "d" || k === "D") { e.preventDefault(); moveAdvHero(1, 0); }
+    });
+    renderApp();
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+</script>
+<!-- AKHIR AREA SALIN UNTUK BLOGGER -->
+</body>
+</html>
